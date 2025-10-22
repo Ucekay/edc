@@ -6,7 +6,7 @@ SC_LLM=mistralai/Mistral-7B-Instruct-v0.2
 SC_EMBEDDER=intfloat/e5-mistral-7b-instruct
 DATASET=example
 
-python run.py \
+uv run python run.py \
     --oie_llm $OIE_LLM \
     --oie_few_shot_example_file_path "./few_shot_examples/${DATASET}/oie_few_shot_examples.txt" \
     --sd_llm $SD_LLM \

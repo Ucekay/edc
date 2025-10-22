@@ -39,9 +39,22 @@ python collect_schema_retrieval_data.py \
 to prepare a dataset and refer to [this repository](https://github.com/kamalkraj/e5-mistral-7b-instruct) for how to finetune the model.
 
 ## Dependencies
+
+### Option 1: Using uv (Recommended)
+
+Install uv and create the virtual environment:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+export PATH="$HOME/.local/bin:$PATH"  # Add to PATH or restart terminal
+uv sync
+```
+
+### Option 2: Using conda (Legacy)
+
 Install requirements using a conda environment:
 
-```
+```bash
 conda env create -f environment.yml
 conda activate edc
 ```
