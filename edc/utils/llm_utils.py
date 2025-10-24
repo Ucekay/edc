@@ -3,6 +3,7 @@ import openai
 import time
 from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 import ast
+import re
 from sentence_transformers import SentenceTransformer
 from typing import List
 import gc
@@ -38,11 +39,19 @@ def get_embedding_e5mistral(model, tokenizer, sentence, task=None):
     max_length = 4096
     # Tokenize the input texts
     batch_dict = tokenizer(
-        sentence, max_length=max_length - 1, return_attention_mask=False, padding=False, truncation=True
+        sentence,
+        max_length=max_length - 1,
+        return_attention_mask=False,
+        padding=False,
+        truncation=True,
     )
     # append eos_token_id to every input_ids
-    batch_dict["input_ids"] = [input_ids + [tokenizer.eos_token_id] for input_ids in batch_dict["input_ids"]]
-    batch_dict = tokenizer.pad(batch_dict, padding=True, return_attention_mask=True, return_tensors="pt")
+    batch_dict["input_ids"] = [
+        input_ids + [tokenizer.eos_token_id] for input_ids in batch_dict["input_ids"]
+    ]
+    batch_dict = tokenizer.pad(
+        batch_dict, padding=True, return_attention_mask=True, return_tensors="pt"
+    )
 
     batch_dict.to(device)
 
@@ -57,19 +66,48 @@ def get_detailed_instruct(task_description: str, query: str) -> str:
     return f"Instruct: {task_description}\nQuery: {query}"
 
 
-def get_embedding_sts(model: SentenceTransformer, text: str, prompt_name=None, prompt=None):
+def get_embedding_sts(
+    model: SentenceTransformer, text: str, prompt_name=None, prompt=None
+):
     embedding = model.encode(text, prompt_name=prompt_name, prompt=prompt)
     return embedding
 
 
 def parse_raw_entities(raw_entities: str):
     parsed_entities = []
-    left_bracket_idx = raw_entities.index("[")
-    right_bracket_idx = raw_entities.index("]")
     try:
-        parsed_entities = ast.literal_eval(raw_entities[left_bracket_idx : right_bracket_idx + 1])
-    except Exception as e:
-        pass
+        left_bracket_idx = raw_entities.index("[")
+        right_bracket_idx = raw_entities.index("]")
+        try:
+            parsed_entities = ast.literal_eval(
+                raw_entities[left_bracket_idx : right_bracket_idx + 1]
+            )
+        except Exception as e:
+            logging.warning(f"Failed to parse entities with ast.literal_eval: {e}")
+            pass
+    except ValueError as e:
+        logging.warning(
+            f"No brackets found in LLM output for entities: {raw_entities[:100]}..."
+        )
+        # Try to parse as comma-separated list or single entity
+        entities_str = raw_entities.strip()
+        if entities_str:
+            # Remove common prefixes like "Entities:"
+            entities_str = re.sub(
+                r"^(Entities?[:\s]*)", "", entities_str, flags=re.IGNORECASE
+            )
+            # Split by common delimiters
+            for delimiter in [",", ";", "\n"]:
+                if delimiter in entities_str:
+                    parsed_entities = [
+                        e.strip().strip("\"'")
+                        for e in entities_str.split(delimiter)
+                        if e.strip()
+                    ]
+                    break
+            else:
+                # Single entity case
+                parsed_entities = [entities_str.strip().strip("\"'")]
     logging.debug(f"Entities {raw_entities} parsed as {parsed_entities}")
     return parsed_entities
 
@@ -93,7 +131,9 @@ def parse_raw_triplets(raw_triplets: str):
         bracketed_str = raw_triplets[l : r + 1]
         try:
             parsed_triple = ast.literal_eval(bracketed_str)
-            if len(parsed_triple) == 3 and all([isinstance(t, str) for t in parsed_triple]):
+            if len(parsed_triple) == 3 and all(
+                [isinstance(t, str) for t in parsed_triple]
+            ):
                 if all([e != "" and e != "_" for e in parsed_triple]):
                     collected_triples.append(parsed_triple)
             elif not all([type(x) == type(parsed_triple[0]) for x in parsed_triple]):
@@ -123,7 +163,9 @@ def parse_relation_definition(raw_definitions: str):
             continue
 
         relation_definition_dict[relation] = relation_description
-    logger.debug(f"Relation Definitions {raw_definitions} parsed as {relation_definition_dict}")
+    logger.debug(
+        f"Relation Definitions {raw_definitions} parsed as {relation_definition_dict}"
+    )
     return relation_definition_dict
 
 
@@ -141,9 +183,14 @@ def generate_completion_transformers(
     device = model.device
     tokenizer.pad_token = tokenizer.eos_token
 
-    messages = tokenizer.apply_chat_template(input, add_generation_prompt=True, tokenize=False) + answer_prepend
+    messages = (
+        tokenizer.apply_chat_template(input, add_generation_prompt=True, tokenize=False)
+        + answer_prepend
+    )
 
-    model_inputs = tokenizer(messages, return_tensors="pt", padding=True, add_special_tokens=False).to(device)
+    model_inputs = tokenizer(
+        messages, return_tensors="pt", padding=True, add_special_tokens=False
+    ).to(device)
 
     generation_config = GenerationConfig(
         do_sample=False,
@@ -155,13 +202,17 @@ def generate_completion_transformers(
     generation = model.generate(**model_inputs, generation_config=generation_config)
     sequences = generation["sequences"]
     generated_ids = sequences[:, model_inputs["input_ids"].shape[1] :]
-    generated_texts = tokenizer.batch_decode(generated_ids, skip_special_tokens=True)[0].strip()
+    generated_texts = tokenizer.batch_decode(generated_ids, skip_special_tokens=True)[
+        0
+    ].strip()
 
     logging.debug(f"Prompt:\n {messages}\n Result: {generated_texts}")
     return generated_texts
 
 
-def openai_chat_completion(model, system_prompt, history, temperature=0, max_tokens=512):
+def openai_chat_completion(
+    model, system_prompt, history, temperature=0, max_tokens=512
+):
     openai.api_key = os.environ["OPENAI_KEY"]
     response = None
     if system_prompt is not None:
@@ -171,9 +222,14 @@ def openai_chat_completion(model, system_prompt, history, temperature=0, max_tok
     while response is None:
         try:
             response = openai.chat.completions.create(
-                model=model, messages=messages, temperature=temperature, max_tokens=max_tokens
+                model=model,
+                messages=messages,
+                temperature=temperature,
+                max_tokens=max_tokens,
             )
         except Exception as e:
             time.sleep(5)
-    logging.debug(f"Model: {model}\nPrompt:\n {messages}\n Result: {response.choices[0].message.content}")
+    logging.debug(
+        f"Model: {model}\nPrompt:\n {messages}\n Result: {response.choices[0].message.content}"
+    )
     return response.choices[0].message.content

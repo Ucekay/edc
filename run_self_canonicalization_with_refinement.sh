@@ -6,14 +6,14 @@
 # Use uv run (no need to activate environment manually)
 
 # Model configurations
-OIE_LLM=mistralai/Mistral-7B-Instruct-v0.2
-SD_LLM=mistralai/Mistral-7B-Instruct-v0.2
-SC_LLM=mistralai/Mistral-7B-Instruct-v0.2
-EE_LLM=mistralai/Mistral-7B-Instruct-v0.2
+OIE_LLM=google/gemma-3-4b-it
+SD_LLM=google/gemma-3-4b-it
+SC_LLM=google/gemma-3-4b-it
+EE_LLM=google/gemma-3-4b-it
 SC_EMBEDDER=intfloat/e5-mistral-7b-instruct
 
 # Dataset configuration
-DATASET=example
+DATASET=rebel
 
 # Refinement settings
 REFINEMENT_ITERATIONS=3  # Number of refinement iterations
@@ -38,7 +38,6 @@ uv run python run.py \
     --ee_few_shot_example_file_path "./few_shot_examples/${DATASET}/ee_few_shot_examples.txt" \
     --oie_refine_few_shot_example_file_path "./few_shot_examples/${DATASET}/oie_few_shot_refine_examples.txt" \
     --sr_embedder $SR_EMBEDDER \
-    # --sr_adapter_path $SR_ADAPTER_PATH \
     --input_text_file_path "./datasets/${DATASET}.txt" \
     --enrich_schema \
     --refinement_iterations $REFINEMENT_ITERATIONS \
