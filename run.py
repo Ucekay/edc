@@ -3,6 +3,11 @@ from edc.edc_framework import EDC
 import os
 import logging
 
+# logging設定
+logging.basicConfig(
+    level=logging.WARNING, format="%(asctime)s - %(levelname)s - %(message)s"
+)
+
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
 if __name__ == "__main__":

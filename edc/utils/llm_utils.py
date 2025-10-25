@@ -83,31 +83,12 @@ def parse_raw_entities(raw_entities: str):
                 raw_entities[left_bracket_idx : right_bracket_idx + 1]
             )
         except Exception as e:
-            logging.warning(f"Failed to parse entities with ast.literal_eval: {e}")
-            pass
+            print(f"Parse error (ast.literal_eval): {e}")
+            print(f"Raw output: {raw_entities[:100]}...")
     except ValueError as e:
-        logging.warning(
-            f"No brackets found in LLM output for entities: {raw_entities[:100]}..."
-        )
-        # Try to parse as comma-separated list or single entity
-        entities_str = raw_entities.strip()
-        if entities_str:
-            # Remove common prefixes like "Entities:"
-            entities_str = re.sub(
-                r"^(Entities?[:\s]*)", "", entities_str, flags=re.IGNORECASE
-            )
-            # Split by common delimiters
-            for delimiter in [",", ";", "\n"]:
-                if delimiter in entities_str:
-                    parsed_entities = [
-                        e.strip().strip("\"'")
-                        for e in entities_str.split(delimiter)
-                        if e.strip()
-                    ]
-                    break
-            else:
-                # Single entity case
-                parsed_entities = [entities_str.strip().strip("\"'")]
+        print(f"Parse error (no brackets found): {e}")
+        print(f"Raw output: {raw_entities[:100]}...")
+
     logging.debug(f"Entities {raw_entities} parsed as {parsed_entities}")
     return parsed_entities
 

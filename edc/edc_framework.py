@@ -196,7 +196,7 @@ class EDC:
             logger.info(f"Loading model {model_name}")
             if model_type == "hf":
                 model, tokenizer = (
-                    Gemma3ForConditionalGeneration.from_pretrained(
+                    Gemma3nForConditionalGeneration.from_pretrained(
                         model_name,
                         device_map="cuda",
                         dtype=torch.bfloat16,
@@ -208,7 +208,7 @@ class EDC:
                 model = SentenceTransformer(
                     model_name,
                     trust_remote_code=True,
-                    model_kwargs={"dtype": torch.bfloat16},
+                    model_kwargs={"torch_dtype": torch.bfloat16},
                 )
                 self.loaded_model_dict[model_name] = model
         return self.loaded_model_dict[model_name]
