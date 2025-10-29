@@ -196,7 +196,7 @@ class EDC:
             logger.info(f"Loading model {model_name}")
             if model_type == "hf":
                 model, tokenizer = (
-                    Gemma3nForConditionalGeneration.from_pretrained(
+                    AutoModelForCausalLM.from_pretrained(
                         model_name,
                         device_map="cuda",
                         dtype=torch.bfloat16,
@@ -325,15 +325,19 @@ class EDC:
             sd_dict = schema_definition_dict_list[idx]
             canon_candidate_dict_list = []
             for oie_triplet in oie_triplets:
-                canonicalized_triplet, canon_candidate_dict = (
-                    schema_canonicalizer.canonicalize(
-                        input_text,
-                        oie_triplet,
-                        sd_dict,
-                        sc_verify_prompt_template_str,
-                        self.enrich_schema,
-                    )
+                result = schema_canonicalizer.canonicalize(
+                    input_text,
+                    oie_triplet,
+                    sd_dict,
+                    sc_verify_prompt_template_str,
+                    self.enrich_schema,
                 )
+                if result is not None:
+                    canonicalized_triplet, canon_candidate_dict = result
+                else:
+                    # Handle None return - skip this triplet or use original
+                    canonicalized_triplet = oie_triplet
+                    canon_candidate_dict = {}
                 canonicalized_triplets.append(canonicalized_triplet)
                 canon_candidate_dict_list.append(canon_candidate_dict)
 
@@ -343,7 +347,9 @@ class EDC:
             logger.debug(
                 f"{input_text}\n, {oie_triplets} ->\n {canonicalized_triplets}"
             )
-            logger.debug(f"Retrieved candidate relations {canon_candidate_dict}")
+            logger.debug(
+                f"Retrieved candidate relations {canon_candidate_dict_list[-1] if canon_candidate_dict_list else {}}"
+            )
         logger.info("Schema Canonicalization finished.")
 
         if free_model:
@@ -351,8 +357,9 @@ class EDC:
                 f"Freeing model {self.sc_embedder_name, self.sc_llm_name} as it is no longer needed"
             )
             llm_utils.free_model(sc_embedder)
-            llm_utils.free_model(sc_verify_model, sc_verify_tokenizer)
-            del self.loaded_model_dict[self.sc_llm_name]
+            if not llm_utils.is_model_openai(self.sc_llm_name):
+                llm_utils.free_model(sc_verify_model, sc_verify_tokenizer)
+                del self.loaded_model_dict[self.sc_llm_name]
 
         return canonicalized_triplets_list, canon_candidate_dict_per_entry_list
 

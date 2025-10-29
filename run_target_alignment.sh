@@ -4,16 +4,16 @@
 # README.mdに記載のコマンドを元に作成
 
 # 設定可能な変数
-OIE_LLM="${1:-google/gemma-3n-E4B-it}"
+OIE_LLM="${1:-google/gemma-3-4b-it-qat-q4_0-unquantized}"
 DATASET="${2:-rebel}"
 SC_EMBEDDER="${3:-intfloat/e5-mistral-7b-instruct}"
 SR_ADAPTER_PATH="${4:-}"
 REFINEMENT_ITERATIONS="${5:-3}"
 
 # 必要に応じて変更するパラメータ
-SD_LLM="google/gemma-3n-E4B-it"
-SC_LLM="google/gemma-3n-E4B-it"
-EE_LLM="google/gemma-3n-E4B-it"
+SD_LLM="google/gemma-3-4b-it-qat-q4_0-unquantized"
+SC_LLM="google/gemma-3-4b-it-qat-q4_0-unquantized"
+EE_LLM="google/gemma-3-4b-it-qat-q4_0-unquantized"
 
 # refinementオプションの構築
 REFINEMENT_OPTIONS=""

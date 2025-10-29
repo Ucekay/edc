@@ -27,7 +27,9 @@ class SchemaCanonicalizer:
         # The canonicalizer uses an embedding model to first fetch candidates from the target schema, then uses a verifier schema to decide which one to canonicalize to or not
         # canonoicalize at all.
 
-        assert verify_openai_model is not None or (verify_model is not None and verify_tokenizer is not None)
+        assert verify_openai_model is not None or (
+            verify_model is not None and verify_tokenizer is not None
+        )
         self.verifier_model = verify_model
         self.verifier_tokenizer = verify_tokenizer
         self.verifier_openai_model = verify_openai_model
@@ -47,11 +49,15 @@ class SchemaCanonicalizer:
         target_relation_list = list(self.schema_embedding_dict.keys())
         target_relation_embedding_list = list(self.schema_embedding_dict.values())
         if "sts_query" in self.embedder.prompts:
-            query_embedding = self.embedder.encode(query_relation_definition, prompt_name="sts_query")
+            query_embedding = self.embedder.encode(
+                query_relation_definition, prompt_name="sts_query"
+            )
         else:
             query_embedding = self.embedder.encode(query_relation_definition)
 
-        scores = np.array([query_embedding]) @ np.array(target_relation_embedding_list).T
+        scores = (
+            np.array([query_embedding]) @ np.array(target_relation_embedding_list).T
+        )
 
         scores = scores[0]
         highest_score_indices = np.argsort(-scores)
@@ -74,14 +80,18 @@ class SchemaCanonicalizer:
         choice_letters_list = []
         choices = ""
         candidate_relations = list(candidate_relation_definition_dict.keys())
-        candidate_relation_descriptions = list(candidate_relation_definition_dict.values())
+        candidate_relation_descriptions = list(
+            candidate_relation_definition_dict.values()
+        )
         for idx, rel in enumerate(candidate_relations):
             choice_letter = chr(ord("@") + idx + 1)
             choice_letters_list.append(choice_letter)
-            choices += f"{choice_letter}. '{rel}': {candidate_relation_descriptions[idx]}\n"
+            choices += (
+                f"{choice_letter}. '{rel}': {candidate_relation_descriptions[idx]}\n"
+            )
             if relation_example_dict is not None:
                 choices += f"Example: '{relation_example_dict[candidate_relations[idx]]['triple']}' can be extracted from '{candidate_relations[idx]['sentence']}'\n"
-        choices += f"{chr(ord('@')+idx+2)}. None of the above.\n"
+        choices += f"{chr(ord('@') + idx + 2)}. None of the above.\n"
 
         verification_prompt = prompt_template_str.format_map(
             {
@@ -97,15 +107,21 @@ class SchemaCanonicalizer:
         if self.verifier_openai_model is None:
             # llm_utils.generate_completion_transformers([messages], self.model, self.tokenizer, device=self.device)
             verification_result = llm_utils.generate_completion_transformers(
-                messages, self.verifier_model, self.verifier_tokenizer, answer_prepend="Answer: ", max_new_token=5
+                messages,
+                self.verifier_model,
+                self.verifier_tokenizer,
+                answer_prepend="Answer: ",
+                max_new_token=5,
             )
         else:
             verification_result = llm_utils.openai_chat_completion(
-                self.verifier_openai_model, None, messages, max_tokens=1
+                self.verifier_openai_model, None, messages, max_tokens=50
             )
 
         if verification_result[0] in choice_letters_list:
-            canonicalized_triplet[1] = candidate_relations[choice_letters_list.index(verification_result[0])]
+            canonicalized_triplet[1] = candidate_relations[
+                choice_letters_list.index(verification_result[0])
+            ]
         else:
             return None
 
@@ -119,7 +135,6 @@ class SchemaCanonicalizer:
         verify_prompt_template: str,
         enrich=False,
     ):
-
         open_relation = open_triplet[1]
 
         if open_relation in self.schema_dict:
@@ -153,13 +168,18 @@ class SchemaCanonicalizer:
         if canonicalized_triplet is None:
             # Cannot be canonicalized
             if enrich:
-                self.schema_dict[open_relation] = open_relation_definition_dict[open_relation]
+                self.schema_dict[open_relation] = open_relation_definition_dict[
+                    open_relation
+                ]
                 if "sts_query" in self.embedder.prompts:
                     embedding = self.embedder.encode(
-                        open_relation_definition_dict[open_relation], prompt_name="sts_query"
+                        open_relation_definition_dict[open_relation],
+                        prompt_name="sts_query",
                     )
                 else:
-                    embedding = self.embedder.encode(open_relation_definition_dict[open_relation])
+                    embedding = self.embedder.encode(
+                        open_relation_definition_dict[open_relation]
+                    )
                 self.schema_embedding_dict[open_relation] = embedding
                 canonicalized_triplet = open_triplet
         return canonicalized_triplet, dict(zip(candidate_relations, candidate_scores))

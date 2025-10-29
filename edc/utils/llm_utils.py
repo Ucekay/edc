@@ -200,13 +200,23 @@ def openai_chat_completion(
         messages = [{"role": "system", "content": system_prompt}] + history
     else:
         messages = history
+
+    # GPT-5シリーズではmax_completion_tokensを使用
+    if model.startswith("gpt-5"):
+        param_name = "max_completion_tokens"
+        # GPT-5ではtemperature=0をサポートしない
+        temp_param = 1 if temperature == 0 else temperature
+    else:
+        param_name = "max_tokens"
+        temp_param = temperature
+
     while response is None:
         try:
             response = openai.chat.completions.create(
                 model=model,
                 messages=messages,
-                temperature=temperature,
-                max_tokens=max_tokens,
+                temperature=temp_param,
+                **{param_name: max_tokens},
             )
         except Exception as e:
             time.sleep(5)

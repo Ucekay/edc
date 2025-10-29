@@ -1,0 +1,1313 @@
+Evaluating gpt-4.1-nano results for rebel...
+Starting evaluation of 998 documents...
+Processing document 0/998...
+Processing document 10/998...
+Processing document 20/998...
+Processing document 30/998...
+Processing document 40/998...
+Processing document 50/998...
+Processing document 60/998...
+Processing document 70/998...
+Processing document 80/998...
+Processing document 90/998...
+Processing document 100/998...
+Processing document 110/998...
+Processing document 120/998...
+Processing document 130/998...
+Processing document 140/998...
+Processing document 150/998...
+Processing document 160/998...
+Processing document 170/998...
+Processing document 180/998...
+Processing document 190/998...
+Processing document 200/998...
+Processing document 210/998...
+Processing document 220/998...
+Processing document 230/998...
+Processing document 240/998...
+Processing document 250/998...
+Processing document 260/998...
+Processing document 270/998...
+Processing document 280/998...
+Processing document 290/998...
+Processing document 300/998...
+Processing document 310/998...
+Processing document 320/998...
+Processing document 330/998...
+Processing document 340/998...
+Processing document 350/998...
+Processing document 360/998...
+Processing document 370/998...
+Processing document 380/998...
+Processing document 390/998...
+Processing document 400/998...
+Processing document 410/998...
+Processing document 420/998...
+Processing document 430/998...
+Processing document 440/998...
+Processing document 450/998...
+Processing document 460/998...
+Processing document 470/998...
+Processing document 480/998...
+Processing document 490/998...
+Processing document 500/998...
+Processing document 510/998...
+Processing document 520/998...
+Processing document 530/998...
+Processing document 540/998...
+Processing document 550/998...
+Processing document 560/998...
+Processing document 570/998...
+Processing document 580/998...
+Processing document 590/998...
+Processing document 600/998...
+Processing document 610/998...
+Processing document 620/998...
+Processing document 630/998...
+Processing document 640/998...
+Processing document 650/998...
+Processing document 660/998...
+Processing document 670/998...
+Processing document 680/998...
+Processing document 690/998...
+Processing document 700/998...
+Processing document 710/998...
+Processing document 720/998...
+Processing document 730/998...
+Processing document 740/998...
+Processing document 750/998...
+Processing document 760/998...
+Processing document 770/998...
+Processing document 780/998...
+Processing document 790/998...
+Processing document 800/998...
+Processing document 810/998...
+Processing document 820/998...
+Processing document 830/998...
+Processing document 840/998...
+Processing document 850/998...
+Processing document 860/998...
+Processing document 870/998...
+Processing document 880/998...
+Processing document 890/998...
+Processing document 900/998...
+Processing document 910/998...
+Processing document 920/998...
+Processing document 930/998...
+Processing document 940/998...
+Processing document 950/998...
+Processing document 960/998...
+Processing document 970/998...
+Processing document 980/998...
+Processing document 990/998...
+  Document 0: 4 candidates vs 4 references
+  Document 1: 5 candidates vs 5 references
+  Document 2: 5 candidates vs 5 references
+  Document 3: 4 candidates vs 4 references
+  Document 4: 7 candidates vs 7 references
+  Document 5: 10 candidates vs 10 references
+  Document 6: 7 candidates vs 7 references
+  Document 7: 6 candidates vs 6 references
+  Document 8: 5 candidates vs 5 references
+  Document 9: 7 candidates vs 7 references
+  Document 10: 5 candidates vs 5 references
+  Document 11: 7 candidates vs 7 references
+  Document 12: 5 candidates vs 5 references
+  Document 13: 4 candidates vs 4 references
+  Document 14: 6 candidates vs 6 references
+  Document 15: 7 candidates vs 7 references
+  Document 16: 6 candidates vs 6 references
+  Document 17: 9 candidates vs 9 references
+  Document 18: 4 candidates vs 4 references
+  Document 19: 5 candidates vs 5 references
+  Document 20: 4 candidates vs 4 references
+  Document 21: 4 candidates vs 4 references
+  Document 22: 5 candidates vs 5 references
+  Document 23: 4 candidates vs 4 references
+  Document 24: 10 candidates vs 10 references
+  Document 25: 4 candidates vs 4 references
+  Document 26: 5 candidates vs 5 references
+  Document 27: 4 candidates vs 4 references
+  Document 28: 6 candidates vs 6 references
+  Document 29: 6 candidates vs 6 references
+  Document 30: 4 candidates vs 4 references
+  Document 31: 6 candidates vs 6 references
+  Document 32: 5 candidates vs 5 references
+  Document 33: 6 candidates vs 6 references
+  Document 34: 9 candidates vs 9 references
+  Document 35: 5 candidates vs 5 references
+  Document 36: 9 candidates vs 9 references
+  Document 37: 7 candidates vs 7 references
+  Document 38: 6 candidates vs 6 references
+  Document 39: 4 candidates vs 4 references
+  Document 40: 5 candidates vs 5 references
+  Document 41: 5 candidates vs 5 references
+  Document 42: 4 candidates vs 4 references
+  Document 43: 6 candidates vs 6 references
+  Document 44: 5 candidates vs 5 references
+  Document 45: 6 candidates vs 6 references
+  Document 46: 9 candidates vs 9 references
+  Document 47: 4 candidates vs 4 references
+  Document 48: 5 candidates vs 5 references
+  Document 49: 7 candidates vs 7 references
+  Document 50: 4 candidates vs 4 references
+  Document 51: 5 candidates vs 5 references
+  Document 52: 4 candidates vs 4 references
+  Document 53: 6 candidates vs 6 references
+  Document 54: 7 candidates vs 7 references
+  Document 55: 5 candidates vs 5 references
+  Document 56: 6 candidates vs 6 references
+  Document 57: 4 candidates vs 4 references
+  Document 58: 4 candidates vs 4 references
+  Document 59: 7 candidates vs 7 references
+  Document 60: 4 candidates vs 4 references
+  Document 61: 6 candidates vs 6 references
+  Document 62: 4 candidates vs 4 references
+  Document 63: 7 candidates vs 7 references
+  Document 64: 5 candidates vs 5 references
+  Document 65: 5 candidates vs 5 references
+  Document 66: 6 candidates vs 6 references
+  Document 67: 4 candidates vs 4 references
+  Document 68: 5 candidates vs 5 references
+  Document 69: 5 candidates vs 5 references
+  Document 70: 6 candidates vs 6 references
+  Document 71: 4 candidates vs 4 references
+  Document 72: 5 candidates vs 5 references
+  Document 73: 5 candidates vs 5 references
+  Document 74: 6 candidates vs 6 references
+  Document 75: 6 candidates vs 6 references
+  Document 76: 4 candidates vs 4 references
+  Document 77: 4 candidates vs 4 references
+  Document 78: 7 candidates vs 7 references
+  Document 79: 7 candidates vs 7 references
+  Document 80: 5 candidates vs 5 references
+  Document 81: 6 candidates vs 6 references
+  Document 82: 7 candidates vs 7 references
+  Document 83: 6 candidates vs 6 references
+  Document 84: 6 candidates vs 6 references
+  Document 85: 12 candidates vs 12 references
+  Document 86: 6 candidates vs 6 references
+  Document 87: 4 candidates vs 4 references
+  Document 88: 7 candidates vs 7 references
+  Document 89: 6 candidates vs 6 references
+  Document 90: 7 candidates vs 7 references
+  Document 91: 8 candidates vs 8 references
+  Document 92: 5 candidates vs 5 references
+  Document 93: 5 candidates vs 5 references
+  Document 94: 4 candidates vs 4 references
+  Document 95: 7 candidates vs 7 references
+  Document 96: 4 candidates vs 4 references
+  Document 97: 5 candidates vs 5 references
+  Document 98: 4 candidates vs 4 references
+  Document 99: 6 candidates vs 6 references
+  Document 100: 7 candidates vs 7 references
+  Document 101: 5 candidates vs 5 references
+  Document 102: 5 candidates vs 5 references
+  Document 103: 6 candidates vs 6 references
+  Document 104: 5 candidates vs 5 references
+  Document 105: 10 candidates vs 10 references
+  Document 106: 5 candidates vs 5 references
+  Document 107: 4 candidates vs 4 references
+  Document 108: 6 candidates vs 6 references
+  Document 109: 5 candidates vs 5 references
+  Document 110: 6 candidates vs 6 references
+  Document 111: 6 candidates vs 6 references
+  Document 112: 7 candidates vs 7 references
+  Document 113: 8 candidates vs 8 references
+  Document 114: 6 candidates vs 6 references
+  Document 115: 6 candidates vs 6 references
+  Document 116: 9 candidates vs 9 references
+  Document 117: 7 candidates vs 7 references
+  Document 118: 5 candidates vs 5 references
+  Document 119: 8 candidates vs 8 references
+  Document 120: 7 candidates vs 7 references
+  Document 121: 4 candidates vs 4 references
+  Document 122: 7 candidates vs 7 references
+  Document 123: 7 candidates vs 7 references
+  Document 124: 6 candidates vs 6 references
+  Document 125: 9 candidates vs 9 references
+  Document 126: 4 candidates vs 4 references
+  Document 127: 4 candidates vs 4 references
+  Document 128: 4 candidates vs 4 references
+  Document 129: 5 candidates vs 5 references
+  Document 130: 4 candidates vs 4 references
+  Document 131: 4 candidates vs 4 references
+  Document 132: 4 candidates vs 4 references
+  Document 133: 6 candidates vs 6 references
+  Document 134: 5 candidates vs 5 references
+  Document 135: 12 candidates vs 12 references
+  Document 136: 6 candidates vs 6 references
+  Document 137: 4 candidates vs 4 references
+  Document 138: 4 candidates vs 4 references
+  Document 139: 5 candidates vs 5 references
+  Document 140: 7 candidates vs 7 references
+  Document 141: 5 candidates vs 5 references
+  Document 142: 5 candidates vs 5 references
+  Document 143: 5 candidates vs 5 references
+  Document 144: 5 candidates vs 5 references
+  Document 145: 5 candidates vs 5 references
+  Document 146: 4 candidates vs 4 references
+  Document 147: 7 candidates vs 7 references
+  Document 148: 5 candidates vs 5 references
+  Document 149: 4 candidates vs 4 references
+  Document 150: 7 candidates vs 7 references
+  Document 151: 7 candidates vs 7 references
+  Document 152: 11 candidates vs 11 references
+  Document 153: 10 candidates vs 10 references
+  Document 154: 7 candidates vs 7 references
+  Document 155: 6 candidates vs 6 references
+  Document 156: 4 candidates vs 4 references
+  Document 157: 7 candidates vs 7 references
+  Document 158: 6 candidates vs 6 references
+  Document 159: 9 candidates vs 9 references
+  Document 160: 6 candidates vs 6 references
+  Document 161: 6 candidates vs 6 references
+  Document 162: 5 candidates vs 5 references
+  Document 163: 8 candidates vs 8 references
+  Document 164: 5 candidates vs 5 references
+  Document 165: 5 candidates vs 5 references
+  Document 166: 5 candidates vs 5 references
+  Document 167: 8 candidates vs 8 references
+  Document 168: 6 candidates vs 6 references
+  Document 169: 8 candidates vs 8 references
+  Document 170: 5 candidates vs 5 references
+  Document 171: 5 candidates vs 5 references
+  Document 172: 4 candidates vs 4 references
+  Document 173: 5 candidates vs 5 references
+  Document 174: 4 candidates vs 4 references
+  Document 175: 4 candidates vs 4 references
+  Document 176: 6 candidates vs 6 references
+  Document 177: 6 candidates vs 6 references
+  Document 178: 5 candidates vs 5 references
+  Document 179: 4 candidates vs 4 references
+  Document 180: 7 candidates vs 7 references
+  Document 181: 8 candidates vs 8 references
+  Document 182: 7 candidates vs 7 references
+  Document 183: 4 candidates vs 4 references
+  Document 184: 4 candidates vs 4 references
+  Document 185: 7 candidates vs 7 references
+  Document 186: 7 candidates vs 7 references
+  Document 187: 5 candidates vs 5 references
+  Document 188: 4 candidates vs 4 references
+  Document 189: 6 candidates vs 6 references
+  Document 190: 5 candidates vs 5 references
+  Document 191: 6 candidates vs 6 references
+  Document 192: 5 candidates vs 5 references
+  Document 193: 7 candidates vs 7 references
+  Document 194: 4 candidates vs 4 references
+  Document 195: 4 candidates vs 4 references
+  Document 196: 6 candidates vs 6 references
+  Document 197: 5 candidates vs 5 references
+  Document 198: 6 candidates vs 6 references
+  Document 199: 5 candidates vs 5 references
+  Document 200: 4 candidates vs 4 references
+  Document 201: 7 candidates vs 7 references
+  Document 202: 9 candidates vs 9 references
+  Document 203: 4 candidates vs 4 references
+  Document 204: 4 candidates vs 4 references
+  Document 205: 8 candidates vs 8 references
+  Document 206: 7 candidates vs 7 references
+  Document 207: 4 candidates vs 4 references
+  Document 208: 5 candidates vs 5 references
+  Document 209: 8 candidates vs 8 references
+  Document 210: 8 candidates vs 8 references
+  Document 211: 7 candidates vs 7 references
+  Document 212: 9 candidates vs 9 references
+  Document 213: 5 candidates vs 5 references
+  Document 214: 4 candidates vs 4 references
+  Document 215: 6 candidates vs 6 references
+  Document 216: 8 candidates vs 8 references
+  Document 217: 5 candidates vs 5 references
+  Document 218: 10 candidates vs 10 references
+  Document 219: 6 candidates vs 6 references
+  Document 220: 4 candidates vs 4 references
+  Document 221: 4 candidates vs 4 references
+  Document 222: 7 candidates vs 7 references
+  Document 223: 5 candidates vs 5 references
+  Document 224: 4 candidates vs 4 references
+  Document 225: 5 candidates vs 5 references
+  Document 226: 11 candidates vs 11 references
+  Document 227: 5 candidates vs 5 references
+  Document 228: 5 candidates vs 5 references
+  Document 229: 9 candidates vs 9 references
+  Document 230: 7 candidates vs 7 references
+  Document 231: 8 candidates vs 8 references
+  Document 232: 5 candidates vs 5 references
+  Document 233: 9 candidates vs 9 references
+  Document 234: 7 candidates vs 7 references
+  Document 235: 7 candidates vs 7 references
+  Document 236: 11 candidates vs 11 references
+  Document 237: 5 candidates vs 5 references
+  Document 238: 4 candidates vs 4 references
+  Document 239: 6 candidates vs 6 references
+  Document 240: 9 candidates vs 9 references
+  Document 241: 6 candidates vs 6 references
+  Document 242: 7 candidates vs 7 references
+  Document 243: 6 candidates vs 6 references
+  Document 244: 6 candidates vs 6 references
+  Document 245: 6 candidates vs 6 references
+  Document 246: 4 candidates vs 4 references
+  Document 247: 5 candidates vs 5 references
+  Document 248: 9 candidates vs 9 references
+  Document 249: 8 candidates vs 8 references
+  Document 250: 7 candidates vs 7 references
+  Document 251: 5 candidates vs 5 references
+  Document 252: 6 candidates vs 6 references
+  Document 253: 7 candidates vs 7 references
+  Document 254: 6 candidates vs 6 references
+  Document 255: 7 candidates vs 7 references
+  Document 256: 5 candidates vs 5 references
+  Document 257: 7 candidates vs 7 references
+  Document 258: 4 candidates vs 4 references
+  Document 259: 4 candidates vs 4 references
+  Document 260: 7 candidates vs 7 references
+  Document 261: 4 candidates vs 4 references
+  Document 262: 4 candidates vs 4 references
+  Document 263: 9 candidates vs 9 references
+  Document 264: 5 candidates vs 5 references
+  Document 265: 4 candidates vs 4 references
+  Document 266: 4 candidates vs 4 references
+  Document 267: 5 candidates vs 5 references
+  Document 268: 6 candidates vs 6 references
+  Document 269: 6 candidates vs 6 references
+  Document 270: 7 candidates vs 7 references
+  Document 271: 5 candidates vs 5 references
+  Document 272: 8 candidates vs 8 references
+  Document 273: 5 candidates vs 5 references
+  Document 274: 5 candidates vs 5 references
+  Document 275: 7 candidates vs 7 references
+  Document 276: 5 candidates vs 5 references
+  Document 277: 8 candidates vs 8 references
+  Document 278: 7 candidates vs 7 references
+  Document 279: 7 candidates vs 7 references
+  Document 280: 8 candidates vs 8 references
+  Document 281: 5 candidates vs 5 references
+  Document 282: 4 candidates vs 4 references
+  Document 283: 5 candidates vs 5 references
+  Document 284: 9 candidates vs 9 references
+  Document 285: 6 candidates vs 6 references
+  Document 286: 5 candidates vs 5 references
+  Document 287: 4 candidates vs 4 references
+  Document 288: 4 candidates vs 4 references
+  Document 289: 5 candidates vs 5 references
+  Document 290: 8 candidates vs 8 references
+  Document 291: 4 candidates vs 4 references
+  Document 292: 5 candidates vs 5 references
+  Document 293: 5 candidates vs 5 references
+  Document 294: 9 candidates vs 9 references
+  Document 295: 5 candidates vs 5 references
+  Document 296: 6 candidates vs 6 references
+  Document 297: 4 candidates vs 4 references
+  Document 298: 6 candidates vs 6 references
+  Document 299: 4 candidates vs 4 references
+  Document 300: 7 candidates vs 7 references
+  Document 301: 4 candidates vs 4 references
+  Document 302: 6 candidates vs 6 references
+  Document 303: 7 candidates vs 7 references
+  Document 304: 7 candidates vs 7 references
+  Document 305: 8 candidates vs 8 references
+  Document 306: 4 candidates vs 4 references
+  Document 307: 10 candidates vs 10 references
+  Document 308: 4 candidates vs 4 references
+  Document 309: 7 candidates vs 7 references
+  Document 310: 4 candidates vs 4 references
+  Document 311: 10 candidates vs 10 references
+  Document 312: 10 candidates vs 10 references
+  Document 313: 8 candidates vs 8 references
+  Document 314: 11 candidates vs 11 references
+  Document 315: 9 candidates vs 9 references
+  Document 316: 4 candidates vs 4 references
+  Document 317: 6 candidates vs 6 references
+  Document 318: 7 candidates vs 7 references
+  Document 319: 7 candidates vs 7 references
+  Document 320: 5 candidates vs 5 references
+  Document 321: 5 candidates vs 5 references
+  Document 322: 5 candidates vs 5 references
+  Document 323: 11 candidates vs 11 references
+  Document 324: 4 candidates vs 4 references
+  Document 325: 4 candidates vs 4 references
+  Document 326: 6 candidates vs 6 references
+  Document 327: 4 candidates vs 4 references
+  Document 328: 4 candidates vs 4 references
+  Document 329: 5 candidates vs 5 references
+  Document 330: 4 candidates vs 4 references
+  Document 331: 4 candidates vs 4 references
+  Document 332: 6 candidates vs 6 references
+  Document 333: 5 candidates vs 5 references
+  Document 334: 6 candidates vs 6 references
+  Document 335: 6 candidates vs 6 references
+  Document 336: 4 candidates vs 4 references
+  Document 337: 5 candidates vs 5 references
+  Document 338: 8 candidates vs 8 references
+  Document 339: 10 candidates vs 10 references
+  Document 340: 4 candidates vs 4 references
+  Document 341: 5 candidates vs 5 references
+  Document 342: 8 candidates vs 8 references
+  Document 343: 9 candidates vs 9 references
+  Document 344: 5 candidates vs 5 references
+  Document 345: 6 candidates vs 6 references
+  Document 346: 5 candidates vs 5 references
+  Document 347: 7 candidates vs 7 references
+  Document 348: 7 candidates vs 7 references
+  Document 349: 5 candidates vs 5 references
+  Document 350: 4 candidates vs 4 references
+  Document 351: 5 candidates vs 5 references
+  Document 352: 6 candidates vs 6 references
+  Document 353: 5 candidates vs 5 references
+  Document 354: 6 candidates vs 6 references
+  Document 355: 5 candidates vs 5 references
+  Document 356: 6 candidates vs 6 references
+  Document 357: 4 candidates vs 4 references
+  Document 358: 4 candidates vs 4 references
+  Document 359: 4 candidates vs 4 references
+  Document 360: 7 candidates vs 7 references
+  Document 361: 4 candidates vs 4 references
+  Document 362: 8 candidates vs 8 references
+  Document 363: 5 candidates vs 5 references
+  Document 364: 6 candidates vs 6 references
+  Document 365: 4 candidates vs 4 references
+  Document 366: 5 candidates vs 5 references
+  Document 367: 6 candidates vs 6 references
+  Document 368: 5 candidates vs 5 references
+  Document 369: 9 candidates vs 9 references
+  Document 370: 4 candidates vs 4 references
+  Document 371: 5 candidates vs 5 references
+  Document 372: 4 candidates vs 4 references
+  Document 373: 4 candidates vs 4 references
+  Document 374: 8 candidates vs 8 references
+  Document 375: 6 candidates vs 6 references
+  Document 376: 6 candidates vs 6 references
+  Document 377: 5 candidates vs 5 references
+  Document 378: 6 candidates vs 6 references
+  Document 379: 4 candidates vs 4 references
+  Document 380: 6 candidates vs 6 references
+  Document 381: 5 candidates vs 5 references
+  Document 382: 5 candidates vs 5 references
+  Document 383: 8 candidates vs 8 references
+  Document 384: 5 candidates vs 5 references
+  Document 385: 6 candidates vs 6 references
+  Document 386: 6 candidates vs 6 references
+  Document 387: 4 candidates vs 4 references
+  Document 388: 6 candidates vs 6 references
+  Document 389: 5 candidates vs 5 references
+  Document 390: 6 candidates vs 6 references
+  Document 391: 4 candidates vs 4 references
+  Document 392: 7 candidates vs 7 references
+  Document 393: 8 candidates vs 8 references
+  Document 394: 6 candidates vs 6 references
+  Document 395: 4 candidates vs 4 references
+  Document 396: 8 candidates vs 8 references
+  Document 397: 8 candidates vs 8 references
+  Document 398: 7 candidates vs 7 references
+  Document 399: 4 candidates vs 4 references
+  Document 400: 4 candidates vs 4 references
+  Document 401: 6 candidates vs 6 references
+  Document 402: 5 candidates vs 5 references
+  Document 403: 9 candidates vs 9 references
+  Document 404: 5 candidates vs 5 references
+  Document 405: 4 candidates vs 4 references
+  Document 406: 7 candidates vs 7 references
+  Document 407: 7 candidates vs 7 references
+  Document 408: 5 candidates vs 5 references
+  Document 409: 8 candidates vs 8 references
+  Document 410: 6 candidates vs 6 references
+  Document 411: 5 candidates vs 5 references
+  Document 412: 5 candidates vs 5 references
+  Document 413: 4 candidates vs 4 references
+  Document 414: 5 candidates vs 5 references
+  Document 415: 5 candidates vs 5 references
+  Document 416: 4 candidates vs 4 references
+  Document 417: 9 candidates vs 9 references
+  Document 418: 6 candidates vs 6 references
+  Document 419: 6 candidates vs 6 references
+  Document 420: 4 candidates vs 4 references
+  Document 421: 5 candidates vs 5 references
+  Document 422: 5 candidates vs 5 references
+  Document 423: 4 candidates vs 4 references
+  Document 424: 4 candidates vs 4 references
+  Document 425: 5 candidates vs 5 references
+  Document 426: 4 candidates vs 4 references
+  Document 427: 5 candidates vs 5 references
+  Document 428: 6 candidates vs 6 references
+  Document 429: 4 candidates vs 4 references
+  Document 430: 6 candidates vs 6 references
+  Document 431: 4 candidates vs 4 references
+  Document 432: 4 candidates vs 4 references
+  Document 433: 5 candidates vs 5 references
+  Document 434: 9 candidates vs 9 references
+  Document 435: 7 candidates vs 7 references
+  Document 436: 5 candidates vs 5 references
+  Document 437: 5 candidates vs 5 references
+  Document 438: 6 candidates vs 6 references
+  Document 439: 4 candidates vs 4 references
+  Document 440: 4 candidates vs 4 references
+  Document 441: 5 candidates vs 5 references
+  Document 442: 4 candidates vs 4 references
+  Document 443: 4 candidates vs 4 references
+  Document 444: 4 candidates vs 4 references
+  Document 445: 5 candidates vs 5 references
+  Document 446: 8 candidates vs 8 references
+  Document 447: 6 candidates vs 6 references
+  Document 448: 4 candidates vs 4 references
+  Document 449: 4 candidates vs 4 references
+  Document 450: 5 candidates vs 5 references
+  Document 451: 4 candidates vs 4 references
+  Document 452: 7 candidates vs 7 references
+  Document 453: 5 candidates vs 5 references
+  Document 454: 9 candidates vs 9 references
+  Document 455: 8 candidates vs 8 references
+  Document 456: 4 candidates vs 4 references
+  Document 457: 4 candidates vs 4 references
+  Document 458: 5 candidates vs 5 references
+  Document 459: 4 candidates vs 4 references
+  Document 460: 6 candidates vs 6 references
+  Document 461: 5 candidates vs 5 references
+  Document 462: 6 candidates vs 6 references
+  Document 463: 5 candidates vs 5 references
+  Document 464: 4 candidates vs 4 references
+  Document 465: 4 candidates vs 4 references
+  Document 466: 6 candidates vs 6 references
+  Document 467: 4 candidates vs 4 references
+  Document 468: 6 candidates vs 6 references
+  Document 469: 4 candidates vs 4 references
+  Document 470: 7 candidates vs 7 references
+  Document 471: 4 candidates vs 4 references
+  Document 472: 5 candidates vs 5 references
+  Document 473: 5 candidates vs 5 references
+  Document 474: 5 candidates vs 5 references
+  Document 475: 6 candidates vs 6 references
+  Document 476: 7 candidates vs 7 references
+  Document 477: 4 candidates vs 4 references
+  Document 478: 4 candidates vs 4 references
+  Document 479: 4 candidates vs 4 references
+  Document 480: 7 candidates vs 7 references
+  Document 481: 6 candidates vs 6 references
+  Document 482: 6 candidates vs 6 references
+  Document 483: 5 candidates vs 5 references
+  Document 484: 4 candidates vs 4 references
+  Document 485: 4 candidates vs 4 references
+  Document 486: 4 candidates vs 4 references
+  Document 487: 8 candidates vs 8 references
+  Document 488: 5 candidates vs 5 references
+  Document 489: 7 candidates vs 7 references
+  Document 490: 8 candidates vs 8 references
+  Document 491: 5 candidates vs 5 references
+  Document 492: 8 candidates vs 8 references
+  Document 493: 6 candidates vs 6 references
+  Document 494: 8 candidates vs 8 references
+  Document 495: 6 candidates vs 6 references
+  Document 496: 4 candidates vs 4 references
+  Document 497: 6 candidates vs 6 references
+  Document 498: 6 candidates vs 6 references
+  Document 499: 6 candidates vs 6 references
+  Document 500: 6 candidates vs 6 references
+  Document 501: 4 candidates vs 4 references
+  Document 502: 6 candidates vs 6 references
+  Document 503: 9 candidates vs 9 references
+  Document 504: 10 candidates vs 10 references
+  Document 505: 6 candidates vs 6 references
+  Document 506: 5 candidates vs 5 references
+  Document 507: 4 candidates vs 4 references
+  Document 508: 9 candidates vs 9 references
+  Document 509: 7 candidates vs 7 references
+  Document 510: 4 candidates vs 4 references
+  Document 511: 4 candidates vs 4 references
+  Document 512: 4 candidates vs 4 references
+  Document 513: 4 candidates vs 4 references
+  Document 514: 4 candidates vs 4 references
+  Document 515: 4 candidates vs 4 references
+  Document 516: 4 candidates vs 4 references
+  Document 517: 4 candidates vs 4 references
+  Document 518: 4 candidates vs 4 references
+  Document 519: 4 candidates vs 4 references
+  Document 520: 4 candidates vs 4 references
+  Document 521: 6 candidates vs 6 references
+  Document 522: 4 candidates vs 4 references
+  Document 523: 7 candidates vs 7 references
+  Document 524: 6 candidates vs 6 references
+  Document 525: 4 candidates vs 4 references
+  Document 526: 4 candidates vs 4 references
+  Document 527: 4 candidates vs 4 references
+  Document 528: 5 candidates vs 5 references
+  Document 529: 9 candidates vs 9 references
+  Document 530: 10 candidates vs 10 references
+  Document 531: 6 candidates vs 6 references
+  Document 532: 6 candidates vs 6 references
+  Document 533: 5 candidates vs 5 references
+  Document 534: 4 candidates vs 4 references
+  Document 535: 6 candidates vs 6 references
+  Document 536: 5 candidates vs 5 references
+  Document 537: 7 candidates vs 7 references
+  Document 538: 7 candidates vs 7 references
+  Document 539: 5 candidates vs 5 references
+  Document 540: 6 candidates vs 6 references
+  Document 541: 9 candidates vs 9 references
+  Document 542: 4 candidates vs 4 references
+  Document 543: 4 candidates vs 4 references
+  Document 544: 11 candidates vs 11 references
+  Document 545: 5 candidates vs 5 references
+  Document 546: 8 candidates vs 8 references
+  Document 547: 5 candidates vs 5 references
+  Document 548: 6 candidates vs 6 references
+  Document 549: 7 candidates vs 7 references
+  Document 550: 7 candidates vs 7 references
+  Document 551: 7 candidates vs 7 references
+  Document 552: 10 candidates vs 10 references
+  Document 553: 4 candidates vs 4 references
+  Document 554: 6 candidates vs 6 references
+  Document 555: 6 candidates vs 6 references
+  Document 556: 7 candidates vs 7 references
+  Document 557: 6 candidates vs 6 references
+  Document 558: 7 candidates vs 7 references
+  Document 559: 6 candidates vs 6 references
+  Document 560: 4 candidates vs 4 references
+  Document 561: 4 candidates vs 4 references
+  Document 562: 6 candidates vs 6 references
+  Document 563: 4 candidates vs 4 references
+  Document 564: 4 candidates vs 4 references
+  Document 565: 4 candidates vs 4 references
+  Document 566: 8 candidates vs 8 references
+  Document 567: 4 candidates vs 4 references
+  Document 568: 6 candidates vs 6 references
+  Document 569: 7 candidates vs 7 references
+  Document 570: 5 candidates vs 5 references
+  Document 571: 5 candidates vs 5 references
+  Document 572: 6 candidates vs 6 references
+  Document 573: 6 candidates vs 6 references
+  Document 574: 4 candidates vs 4 references
+  Document 575: 4 candidates vs 4 references
+  Document 576: 4 candidates vs 4 references
+  Document 577: 4 candidates vs 4 references
+  Document 578: 4 candidates vs 4 references
+  Document 579: 5 candidates vs 5 references
+  Document 580: 4 candidates vs 4 references
+  Document 581: 4 candidates vs 4 references
+  Document 582: 6 candidates vs 6 references
+  Document 583: 6 candidates vs 6 references
+  Document 584: 8 candidates vs 8 references
+  Document 585: 4 candidates vs 4 references
+  Document 586: 6 candidates vs 6 references
+  Document 587: 7 candidates vs 7 references
+  Document 588: 6 candidates vs 6 references
+  Document 589: 6 candidates vs 6 references
+  Document 590: 6 candidates vs 6 references
+  Document 591: 4 candidates vs 4 references
+  Document 592: 4 candidates vs 4 references
+  Document 593: 6 candidates vs 6 references
+  Document 594: 7 candidates vs 7 references
+  Document 595: 10 candidates vs 10 references
+  Document 596: 5 candidates vs 5 references
+  Document 597: 4 candidates vs 4 references
+  Document 598: 6 candidates vs 6 references
+  Document 599: 6 candidates vs 6 references
+  Document 600: 4 candidates vs 4 references
+  Document 601: 5 candidates vs 5 references
+  Document 602: 6 candidates vs 6 references
+  Document 603: 4 candidates vs 4 references
+  Document 604: 8 candidates vs 8 references
+  Document 605: 7 candidates vs 7 references
+  Document 606: 5 candidates vs 5 references
+  Document 607: 4 candidates vs 4 references
+  Document 608: 4 candidates vs 4 references
+  Document 609: 7 candidates vs 7 references
+  Document 610: 7 candidates vs 7 references
+  Document 611: 7 candidates vs 7 references
+  Document 612: 7 candidates vs 7 references
+  Document 613: 9 candidates vs 9 references
+  Document 614: 5 candidates vs 5 references
+  Document 615: 5 candidates vs 5 references
+  Document 616: 8 candidates vs 8 references
+  Document 617: 5 candidates vs 5 references
+  Document 618: 6 candidates vs 6 references
+  Document 619: 4 candidates vs 4 references
+  Document 620: 7 candidates vs 7 references
+  Document 621: 4 candidates vs 4 references
+  Document 622: 5 candidates vs 5 references
+  Document 623: 8 candidates vs 8 references
+  Document 624: 6 candidates vs 6 references
+  Document 625: 6 candidates vs 6 references
+  Document 626: 6 candidates vs 6 references
+  Document 627: 5 candidates vs 5 references
+  Document 628: 13 candidates vs 13 references
+  Document 629: 4 candidates vs 4 references
+  Document 630: 6 candidates vs 6 references
+  Document 631: 5 candidates vs 5 references
+  Document 632: 5 candidates vs 5 references
+  Document 633: 6 candidates vs 6 references
+  Document 634: 6 candidates vs 6 references
+  Document 635: 4 candidates vs 4 references
+  Document 636: 9 candidates vs 9 references
+  Document 637: 5 candidates vs 5 references
+  Document 638: 5 candidates vs 5 references
+  Document 639: 6 candidates vs 6 references
+  Document 640: 5 candidates vs 5 references
+  Document 641: 4 candidates vs 4 references
+  Document 642: 5 candidates vs 5 references
+  Document 643: 9 candidates vs 9 references
+  Document 644: 7 candidates vs 7 references
+  Document 645: 9 candidates vs 9 references
+  Document 646: 4 candidates vs 4 references
+  Document 647: 6 candidates vs 6 references
+  Document 648: 5 candidates vs 5 references
+  Document 649: 8 candidates vs 8 references
+  Document 650: 6 candidates vs 6 references
+  Document 651: 7 candidates vs 7 references
+  Document 652: 5 candidates vs 5 references
+  Document 653: 5 candidates vs 5 references
+  Document 654: 10 candidates vs 10 references
+  Document 655: 5 candidates vs 5 references
+  Document 656: 5 candidates vs 5 references
+  Document 657: 5 candidates vs 5 references
+  Document 658: 4 candidates vs 4 references
+  Document 659: 4 candidates vs 4 references
+  Document 660: 6 candidates vs 6 references
+  Document 661: 7 candidates vs 7 references
+  Document 662: 6 candidates vs 6 references
+  Document 663: 6 candidates vs 6 references
+  Document 664: 4 candidates vs 4 references
+  Document 665: 6 candidates vs 6 references
+  Document 666: 4 candidates vs 4 references
+  Document 667: 7 candidates vs 7 references
+  Document 668: 4 candidates vs 4 references
+  Document 669: 4 candidates vs 4 references
+  Document 670: 6 candidates vs 6 references
+  Document 671: 4 candidates vs 4 references
+  Document 672: 5 candidates vs 5 references
+  Document 673: 4 candidates vs 4 references
+  Document 674: 4 candidates vs 4 references
+  Document 675: 7 candidates vs 7 references
+  Document 676: 4 candidates vs 4 references
+  Document 677: 4 candidates vs 4 references
+  Document 678: 4 candidates vs 4 references
+  Document 679: 5 candidates vs 5 references
+  Document 680: 4 candidates vs 4 references
+  Document 681: 8 candidates vs 8 references
+  Document 682: 5 candidates vs 5 references
+  Document 683: 6 candidates vs 6 references
+  Document 684: 5 candidates vs 5 references
+  Document 685: 4 candidates vs 4 references
+  Document 686: 4 candidates vs 4 references
+  Document 687: 6 candidates vs 6 references
+  Document 688: 5 candidates vs 5 references
+  Document 689: 7 candidates vs 7 references
+  Document 690: 7 candidates vs 7 references
+  Document 691: 5 candidates vs 5 references
+  Document 692: 9 candidates vs 9 references
+  Document 693: 7 candidates vs 7 references
+  Document 694: 5 candidates vs 5 references
+  Document 695: 4 candidates vs 4 references
+  Document 696: 6 candidates vs 6 references
+  Document 697: 6 candidates vs 6 references
+  Document 698: 4 candidates vs 4 references
+  Document 699: 5 candidates vs 5 references
+  Document 700: 11 candidates vs 11 references
+  Document 701: 8 candidates vs 8 references
+  Document 702: 7 candidates vs 7 references
+  Document 703: 4 candidates vs 4 references
+  Document 704: 6 candidates vs 6 references
+  Document 705: 4 candidates vs 4 references
+  Document 706: 5 candidates vs 5 references
+  Document 707: 4 candidates vs 4 references
+  Document 708: 11 candidates vs 11 references
+  Document 709: 6 candidates vs 6 references
+  Document 710: 4 candidates vs 4 references
+  Document 711: 7 candidates vs 7 references
+  Document 712: 5 candidates vs 5 references
+  Document 713: 8 candidates vs 8 references
+  Document 714: 7 candidates vs 7 references
+  Document 715: 5 candidates vs 5 references
+  Document 716: 6 candidates vs 6 references
+  Document 717: 9 candidates vs 9 references
+  Document 718: 4 candidates vs 4 references
+  Document 719: 7 candidates vs 7 references
+  Document 720: 6 candidates vs 6 references
+  Document 721: 8 candidates vs 8 references
+  Document 722: 8 candidates vs 8 references
+  Document 723: 6 candidates vs 6 references
+  Document 724: 9 candidates vs 9 references
+  Document 725: 4 candidates vs 4 references
+  Document 726: 5 candidates vs 5 references
+  Document 727: 5 candidates vs 5 references
+  Document 728: 6 candidates vs 6 references
+  Document 729: 5 candidates vs 5 references
+  Document 730: 6 candidates vs 6 references
+  Document 731: 8 candidates vs 8 references
+  Document 732: 6 candidates vs 6 references
+  Document 733: 6 candidates vs 6 references
+  Document 734: 4 candidates vs 4 references
+  Document 735: 7 candidates vs 7 references
+  Document 736: 6 candidates vs 6 references
+  Document 737: 6 candidates vs 6 references
+  Document 738: 4 candidates vs 4 references
+  Document 739: 4 candidates vs 4 references
+  Document 740: 6 candidates vs 6 references
+  Document 741: 7 candidates vs 7 references
+  Document 742: 4 candidates vs 4 references
+  Document 743: 11 candidates vs 11 references
+  Document 744: 6 candidates vs 6 references
+  Document 745: 8 candidates vs 8 references
+  Document 746: 7 candidates vs 7 references
+  Document 747: 5 candidates vs 5 references
+  Document 748: 4 candidates vs 4 references
+  Document 749: 5 candidates vs 5 references
+  Document 750: 9 candidates vs 9 references
+  Document 751: 5 candidates vs 5 references
+  Document 752: 6 candidates vs 6 references
+  Document 753: 8 candidates vs 8 references
+  Document 754: 7 candidates vs 7 references
+  Document 755: 9 candidates vs 9 references
+  Document 756: 4 candidates vs 4 references
+  Document 757: 4 candidates vs 4 references
+  Document 758: 7 candidates vs 7 references
+  Document 759: 4 candidates vs 4 references
+  Document 760: 4 candidates vs 4 references
+  Document 761: 6 candidates vs 6 references
+  Document 762: 6 candidates vs 6 references
+  Document 763: 6 candidates vs 6 references
+  Document 764: 4 candidates vs 4 references
+  Document 765: 7 candidates vs 7 references
+  Document 766: 8 candidates vs 8 references
+  Document 767: 7 candidates vs 7 references
+  Document 768: 5 candidates vs 5 references
+  Document 769: 5 candidates vs 5 references
+  Document 770: 7 candidates vs 7 references
+  Document 771: 4 candidates vs 4 references
+  Document 772: 5 candidates vs 5 references
+  Document 773: 10 candidates vs 10 references
+  Document 774: 7 candidates vs 7 references
+  Document 775: 6 candidates vs 6 references
+  Document 776: 8 candidates vs 8 references
+  Document 777: 7 candidates vs 7 references
+  Document 778: 7 candidates vs 7 references
+  Document 779: 8 candidates vs 8 references
+  Document 780: 5 candidates vs 5 references
+  Document 781: 7 candidates vs 7 references
+  Document 782: 6 candidates vs 6 references
+  Document 783: 4 candidates vs 4 references
+  Document 784: 4 candidates vs 4 references
+  Document 785: 6 candidates vs 6 references
+  Document 786: 9 candidates vs 9 references
+  Document 787: 4 candidates vs 4 references
+  Document 788: 7 candidates vs 7 references
+  Document 789: 10 candidates vs 10 references
+  Document 790: 5 candidates vs 5 references
+  Document 791: 5 candidates vs 5 references
+  Document 792: 4 candidates vs 4 references
+  Document 793: 5 candidates vs 5 references
+  Document 794: 6 candidates vs 6 references
+  Document 795: 9 candidates vs 9 references
+  Document 796: 5 candidates vs 5 references
+  Document 797: 4 candidates vs 4 references
+  Document 798: 6 candidates vs 6 references
+  Document 799: 4 candidates vs 4 references
+  Document 800: 8 candidates vs 8 references
+  Document 801: 4 candidates vs 4 references
+  Document 802: 7 candidates vs 7 references
+  Document 803: 7 candidates vs 7 references
+  Document 804: 6 candidates vs 6 references
+  Document 805: 7 candidates vs 7 references
+  Document 806: 8 candidates vs 8 references
+  Document 807: 4 candidates vs 4 references
+  Document 808: 6 candidates vs 6 references
+  Document 809: 6 candidates vs 6 references
+  Document 810: 7 candidates vs 7 references
+  Document 811: 6 candidates vs 6 references
+  Document 812: 7 candidates vs 7 references
+  Document 813: 5 candidates vs 5 references
+  Document 814: 6 candidates vs 6 references
+  Document 815: 5 candidates vs 5 references
+  Document 816: 4 candidates vs 4 references
+  Document 817: 7 candidates vs 7 references
+  Document 818: 4 candidates vs 4 references
+  Document 819: 7 candidates vs 7 references
+  Document 820: 4 candidates vs 4 references
+  Document 821: 7 candidates vs 7 references
+  Document 822: 6 candidates vs 6 references
+  Document 823: 6 candidates vs 6 references
+  Document 824: 7 candidates vs 7 references
+  Document 825: 4 candidates vs 4 references
+  Document 826: 6 candidates vs 6 references
+  Document 827: 5 candidates vs 5 references
+  Document 828: 5 candidates vs 5 references
+  Document 829: 4 candidates vs 4 references
+  Document 830: 7 candidates vs 7 references
+  Document 831: 7 candidates vs 7 references
+  Document 832: 4 candidates vs 4 references
+  Document 833: 9 candidates vs 9 references
+  Document 834: 5 candidates vs 5 references
+  Document 835: 4 candidates vs 4 references
+  Document 836: 7 candidates vs 7 references
+  Document 837: 9 candidates vs 9 references
+  Document 838: 6 candidates vs 6 references
+  Document 839: 5 candidates vs 5 references
+  Document 840: 4 candidates vs 4 references
+  Document 841: 6 candidates vs 6 references
+  Document 842: 11 candidates vs 11 references
+  Document 843: 5 candidates vs 5 references
+  Document 844: 5 candidates vs 5 references
+  Document 845: 11 candidates vs 11 references
+  Document 846: 5 candidates vs 5 references
+  Document 847: 6 candidates vs 6 references
+  Document 848: 7 candidates vs 7 references
+  Document 849: 5 candidates vs 5 references
+  Document 850: 7 candidates vs 7 references
+  Document 851: 4 candidates vs 4 references
+  Document 852: 7 candidates vs 7 references
+  Document 853: 7 candidates vs 7 references
+  Document 854: 4 candidates vs 4 references
+  Document 855: 4 candidates vs 4 references
+  Document 856: 8 candidates vs 8 references
+  Document 857: 4 candidates vs 4 references
+  Document 858: 7 candidates vs 7 references
+  Document 859: 6 candidates vs 6 references
+  Document 860: 4 candidates vs 4 references
+  Document 861: 4 candidates vs 4 references
+  Document 862: 5 candidates vs 5 references
+  Document 863: 6 candidates vs 6 references
+  Document 864: 6 candidates vs 6 references
+  Document 865: 10 candidates vs 10 references
+  Document 866: 5 candidates vs 5 references
+  Document 867: 6 candidates vs 6 references
+  Document 868: 6 candidates vs 6 references
+  Document 869: 13 candidates vs 13 references
+  Document 870: 5 candidates vs 5 references
+  Document 871: 8 candidates vs 8 references
+  Document 872: 5 candidates vs 5 references
+  Document 873: 6 candidates vs 6 references
+  Document 874: 7 candidates vs 7 references
+  Document 875: 4 candidates vs 4 references
+  Document 876: 5 candidates vs 5 references
+  Document 877: 4 candidates vs 4 references
+  Document 878: 4 candidates vs 4 references
+  Document 879: 8 candidates vs 8 references
+  Document 880: 5 candidates vs 5 references
+  Document 881: 6 candidates vs 6 references
+  Document 882: 7 candidates vs 7 references
+  Document 883: 4 candidates vs 4 references
+  Document 884: 4 candidates vs 4 references
+  Document 885: 4 candidates vs 4 references
+  Document 886: 5 candidates vs 5 references
+  Document 887: 5 candidates vs 5 references
+  Document 888: 4 candidates vs 4 references
+  Document 889: 4 candidates vs 4 references
+  Document 890: 4 candidates vs 4 references
+  Document 891: 6 candidates vs 6 references
+  Document 892: 7 candidates vs 7 references
+  Document 893: 5 candidates vs 5 references
+  Document 894: 4 candidates vs 4 references
+  Document 895: 7 candidates vs 7 references
+  Document 896: 4 candidates vs 4 references
+  Document 897: 4 candidates vs 4 references
+  Document 898: 5 candidates vs 5 references
+  Document 899: 6 candidates vs 6 references
+  Document 900: 4 candidates vs 4 references
+  Document 901: 5 candidates vs 5 references
+  Document 902: 5 candidates vs 5 references
+  Document 903: 7 candidates vs 7 references
+  Document 904: 4 candidates vs 4 references
+  Document 905: 6 candidates vs 6 references
+  Document 906: 4 candidates vs 4 references
+  Document 907: 6 candidates vs 6 references
+  Document 908: 6 candidates vs 6 references
+  Document 909: 4 candidates vs 4 references
+  Document 910: 6 candidates vs 6 references
+  Document 911: 9 candidates vs 9 references
+  Document 912: 5 candidates vs 5 references
+  Document 913: 5 candidates vs 5 references
+  Document 914: 4 candidates vs 4 references
+  Document 915: 5 candidates vs 5 references
+  Document 916: 4 candidates vs 4 references
+  Document 917: 4 candidates vs 4 references
+  Document 918: 7 candidates vs 7 references
+  Document 919: 5 candidates vs 5 references
+  Document 920: 6 candidates vs 6 references
+  Document 921: 4 candidates vs 4 references
+  Document 922: 6 candidates vs 6 references
+  Document 923: 7 candidates vs 7 references
+  Document 924: 6 candidates vs 6 references
+  Document 925: 6 candidates vs 6 references
+  Document 926: 7 candidates vs 7 references
+  Document 927: 6 candidates vs 6 references
+  Document 928: 4 candidates vs 4 references
+  Document 929: 4 candidates vs 4 references
+  Document 930: 4 candidates vs 4 references
+  Document 931: 4 candidates vs 4 references
+  Document 932: 6 candidates vs 6 references
+  Document 933: 4 candidates vs 4 references
+  Document 934: 4 candidates vs 4 references
+  Document 935: 7 candidates vs 7 references
+  Document 936: 7 candidates vs 7 references
+  Document 937: 4 candidates vs 4 references
+  Document 938: 6 candidates vs 6 references
+  Document 939: 10 candidates vs 10 references
+  Document 940: 6 candidates vs 6 references
+  Document 941: 7 candidates vs 7 references
+  Document 942: 7 candidates vs 7 references
+  Document 943: 6 candidates vs 6 references
+  Document 944: 7 candidates vs 7 references
+  Document 945: 8 candidates vs 8 references
+  Document 946: 5 candidates vs 5 references
+  Document 947: 9 candidates vs 9 references
+  Document 948: 5 candidates vs 5 references
+  Document 949: 5 candidates vs 5 references
+  Document 950: 8 candidates vs 8 references
+  Document 951: 4 candidates vs 4 references
+  Document 952: 5 candidates vs 5 references
+  Document 953: 4 candidates vs 4 references
+  Document 954: 5 candidates vs 5 references
+  Document 955: 4 candidates vs 4 references
+  Document 956: 4 candidates vs 4 references
+  Document 957: 6 candidates vs 6 references
+  Document 958: 4 candidates vs 4 references
+  Document 959: 6 candidates vs 6 references
+  Document 960: 4 candidates vs 4 references
+  Document 961: 7 candidates vs 7 references
+  Document 962: 9 candidates vs 9 references
+  Document 963: 5 candidates vs 5 references
+  Document 964: 6 candidates vs 6 references
+  Document 965: 6 candidates vs 6 references
+  Document 966: 5 candidates vs 5 references
+  Document 967: 5 candidates vs 5 references
+  Document 968: 5 candidates vs 5 references
+  Document 969: 4 candidates vs 4 references
+  Document 970: 4 candidates vs 4 references
+  Document 971: 5 candidates vs 5 references
+  Document 972: 5 candidates vs 5 references
+  Document 973: 4 candidates vs 4 references
+  Document 974: 5 candidates vs 5 references
+  Document 975: 4 candidates vs 4 references
+  Document 976: 5 candidates vs 5 references
+  Document 977: 6 candidates vs 6 references
+  Document 978: 7 candidates vs 7 references
+  Document 979: 5 candidates vs 5 references
+  Document 980: 7 candidates vs 7 references
+  Document 981: 5 candidates vs 5 references
+  Document 982: 6 candidates vs 6 references
+  Document 983: 5 candidates vs 5 references
+  Document 984: 5 candidates vs 5 references
+  Document 985: 5 candidates vs 5 references
+  Document 986: 6 candidates vs 6 references
+  Document 987: 7 candidates vs 7 references
+  Document 988: 6 candidates vs 6 references
+  Document 989: 7 candidates vs 7 references
+  Document 990: 5 candidates vs 5 references
+  Document 991: 6 candidates vs 6 references
+  Document 992: 8 candidates vs 8 references
+  Document 993: 4 candidates vs 4 references
+  Document 994: 4 candidates vs 4 references
+  Document 995: 4 candidates vs 4 references
+  Document 996: 7 candidates vs 7 references
+  Document 997: 6 candidates vs 6 references
+Completed evaluation of all 998 documents.
+Calculating system scores with Hungarian algorithm...
+  Processing document 0/998...
+  Processing document 10/998...
+  Processing document 20/998...
+  Processing document 30/998...
+  Processing document 40/998...
+  Processing document 50/998...
+  Processing document 60/998...
+  Processing document 70/998...
+  Processing document 80/998...
+  Processing document 90/998...
+  Processing document 100/998...
+  Processing document 110/998...
+  Processing document 120/998...
+  Processing document 130/998...
+  Processing document 140/998...
+  Processing document 150/998...
+  Processing document 160/998...
+  Processing document 170/998...
+  Processing document 180/998...
+  Processing document 190/998...
+  Processing document 200/998...
+  Processing document 210/998...
+  Processing document 220/998...
+  Processing document 230/998...
+  Processing document 240/998...
+  Processing document 250/998...
+  Processing document 260/998...
+  Processing document 270/998...
+  Processing document 280/998...
+  Processing document 290/998...
+  Processing document 300/998...
+  Processing document 310/998...
+  Processing document 320/998...
+  Processing document 330/998...
+  Processing document 340/998...
+  Processing document 350/998...
+  Processing document 360/998...
+  Processing document 370/998...
+  Processing document 380/998...
+  Processing document 390/998...
+  Processing document 400/998...
+  Processing document 410/998...
+  Processing document 420/998...
+  Processing document 430/998...
+  Processing document 440/998...
+  Processing document 450/998...
+  Processing document 460/998...
+  Processing document 470/998...
+  Processing document 480/998...
+  Processing document 490/998...
+  Processing document 500/998...
+  Processing document 510/998...
+  Processing document 520/998...
+  Processing document 530/998...
+  Processing document 540/998...
+  Processing document 550/998...
+  Processing document 560/998...
+  Processing document 570/998...
+  Processing document 580/998...
+  Processing document 590/998...
+  Processing document 600/998...
+  Processing document 610/998...
+  Processing document 620/998...
+  Processing document 630/998...
+  Processing document 640/998...
+  Processing document 650/998...
+  Processing document 660/998...
+  Processing document 670/998...
+  Processing document 680/998...
+  Processing document 690/998...
+  Processing document 700/998...
+  Processing document 710/998...
+  Processing document 720/998...
+  Processing document 730/998...
+  Processing document 740/998...
+  Processing document 750/998...
+  Processing document 760/998...
+  Processing document 770/998...
+  Processing document 780/998...
+  Processing document 790/998...
+  Processing document 800/998...
+  Processing document 810/998...
+  Processing document 820/998...
+  Processing document 830/998...
+  Processing document 840/998...
+  Processing document 850/998...
+  Processing document 860/998...
+  Processing document 870/998...
+  Processing document 880/998...
+  Processing document 890/998...
+  Processing document 900/998...
+  Processing document 910/998...
+  Processing document 920/998...
+  Processing document 930/998...
+  Processing document 940/998...
+  Processing document 950/998...
+  Processing document 960/998...
+  Processing document 970/998...
+  Processing document 980/998...
+  Processing document 990/998...
+-----------------------------------------------------------------
+Total scores
+-----------------------------------------------------------------
+Ent_type
+Correct: 8732 Incorrect: 421 Partial: 0 Missed: 2812
+Spurious: 8399 Possible: 11965 Actual: 17552
+Precision: 0.49149501891339337 Recall: 0.5057022114160009
+F1: 0.49669312490604606
+-----------------------------------------------------------------
+Partial
+Correct: 8045 Incorrect: 0 Partial: 1108 Missed: 2812
+Spurious: 8399 Possible: 11965 Actual: 17552
+Precision: 0.4873701442800957 Recall: 0.49843695727683224
+F1: 0.49129306348392837
+-----------------------------------------------------------------
+Strict
+Correct: 7733 Incorrect: 1420 Partial: 0 Missed: 2812
+Spurious: 8399 Possible: 11965 Actual: 17552
+Precision: 0.4410673687201996 Recall: 0.44786963065879354
+F1: 0.44355823925987176
+-----------------------------------------------------------------
+Exact
+Correct: 8045 Incorrect: 1108 Partial: 0 Missed: 2812
+Spurious: 8399 Possible: 11965 Actual: 17552
+Precision: 0.4593276773591119 Recall: 0.4663656362162788
+F1: 0.46178877565643806
+-----------------------------------------------------------------
+Scores per tag
+-----------------------------------------------------------------
+Subjects
+-----------------------------------------------------------------
+Ent_type
+Correct: 2987 Incorrect: 0 Partial: 0 Missed: 1222
+Spurious: 6331 Possible: 4209 Actual: 9318
+Precision: 0.5123366661704626 Recall: 0.5187565126780131
+F1: 0.5139757245957316
+-----------------------------------------------------------------
+Partial
+Correct: 2667 Incorrect: 0 Partial: 320 Missed: 1222
+Spurious: 6331 Possible: 4209 Actual: 9318
+Precision: 0.48775916323458873 Recall: 0.490969086488364
+F1: 0.4885786924472232
+-----------------------------------------------------------------
+Strict
+Correct: 2667 Incorrect: 320 Partial: 0 Missed: 1222
+Spurious: 6331 Possible: 4209 Actual: 9318
+Precision: 0.4631816602987148 Recall: 0.4631816602987148
+F1: 0.4631816602987148
+-----------------------------------------------------------------
+Exact
+Correct: 2667 Incorrect: 320 Partial: 0 Missed: 1222
+Spurious: 6331 Possible: 4209 Actual: 9318
+Precision: 0.4631816602987148 Recall: 0.4631816602987148
+F1: 0.4631816602987148
+-----------------------------------------------------------------
+Predicates
+-----------------------------------------------------------------
+Ent_type
+Correct: 2764 Incorrect: 0 Partial: 0 Missed: 1450
+Spurious: 6809 Possible: 4214 Actual: 9573
+Precision: 0.4581591105818268 Recall: 0.4800277874261896
+F1: 0.4641409881076432
+-----------------------------------------------------------------
+Partial
+Correct: 2487 Incorrect: 0 Partial: 277 Missed: 1450
+Spurious: 6809 Possible: 4214 Actual: 9573
+Precision: 0.44503995820859316 Recall: 0.4559742966307746
+F1: 0.44803089697150134
+-----------------------------------------------------------------
+Strict
+Correct: 2487 Incorrect: 277 Partial: 0 Missed: 1450
+Spurious: 6809 Possible: 4214 Actual: 9573
+Precision: 0.4319208058353595 Recall: 0.4319208058353595
+F1: 0.4319208058353595
+-----------------------------------------------------------------
+Exact
+Correct: 2487 Incorrect: 277 Partial: 0 Missed: 1450
+Spurious: 6809 Possible: 4214 Actual: 9573
+Precision: 0.4319208058353595 Recall: 0.4319208058353595
+F1: 0.4319208058353595
+-----------------------------------------------------------------
+Objects
+-----------------------------------------------------------------
+Ent_type
+Correct: 2981 Incorrect: 0 Partial: 0 Missed: 1233
+Spurious: 6276 Possible: 4214 Actual: 9257
+Precision: 0.5142236887808267 Recall: 0.5177144841959014
+F1: 0.5151102399973536
+-----------------------------------------------------------------
+Partial
+Correct: 2579 Incorrect: 0 Partial: 402 Missed: 1233
+Spurious: 6276 Possible: 4214 Actual: 9257
+Precision: 0.4810611323376172 Recall: 0.48280653004515456
+F1: 0.4815044079458807
+-----------------------------------------------------------------
+Strict
+Correct: 2579 Incorrect: 402 Partial: 0 Missed: 1233
+Spurious: 6276 Possible: 4214 Actual: 9257
+Precision: 0.4478985758944078 Recall: 0.4478985758944078
+F1: 0.4478985758944078
+-----------------------------------------------------------------
+Exact
+Correct: 2579 Incorrect: 402 Partial: 0 Missed: 1233
+Spurious: 6276 Possible: 4214 Actual: 9257
+Precision: 0.4478985758944078 Recall: 0.4478985758944078
+F1: 0.4478985758944078
+-----------------------------------------------------------------
+Full triple scores
+-----------------------------------------------------------------
+Precision: 0.22820983606557377 Recall: 0.227975956284153
+F1: 0.22801092896174865

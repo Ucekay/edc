@@ -1,0 +1,144 @@
+=================================================================
+Evaluation Results: gpt-4.1-nano on REBEL Dataset
+=================================================================
+Dataset: REBEL
+Model: gpt-4.1-nano
+Configuration: target_alignment_with_refinement
+Iteration: 0
+Total Documents: 998
+Evaluation Method: Hungarian Algorithm (optimal assignment)
+
+=================================================================
+OVERALL SCORES
+=================================================================
+
+Entity Type Matching:
+  Correct:    8732
+  Incorrect:   421
+  Partial:       0
+  Missed:     2812
+  Spurious:   8399
+  Possible:  11965
+  Actual:    17552
+  Precision: 0.4915
+  Recall:    0.5057
+  F1:        0.4967
+
+Partial Matching:
+  Correct:    8045
+  Incorrect:     0
+  Partial:    1108
+  Missed:     2812
+  Spurious:   8399
+  Possible:  11965
+  Actual:    17552
+  Precision: 0.4874
+  Recall:    0.4984
+  F1:        0.4913
+
+Strict Matching:
+  Correct:    7733
+  Incorrect:  1420
+  Partial:       0
+  Missed:     2812
+  Spurious:   8399
+  Possible:  11965
+  Actual:    17552
+  Precision: 0.4411
+  Recall:    0.4479
+  F1:        0.4436
+
+Exact Matching:
+  Correct:    8045
+  Incorrect:  1108
+  Partial:       0
+  Missed:     2812
+  Spurious:   8399
+  Possible:  11965
+  Actual:    17552
+  Precision: 0.4593
+  Recall:    0.4664
+  F1:        0.4618
+
+=================================================================
+SCORES PER TRIPLE COMPONENT
+=================================================================
+
+SUBJECTS:
+-----------------------------------------------------------------
+Entity Type:
+  Correct: 2987  Missed: 1222  Spurious: 6331
+  Precision: 0.5123  Recall: 0.5188  F1: 0.5140
+
+Partial:
+  Correct: 2667  Partial: 320  Missed: 1222  Spurious: 6331
+  Precision: 0.4878  Recall: 0.4910  F1: 0.4886
+
+Strict:
+  Correct: 2667  Incorrect: 320  Missed: 1222  Spurious: 6331
+  Precision: 0.4632  Recall: 0.4632  F1: 0.4632
+
+Exact:
+  Correct: 2667  Incorrect: 320  Missed: 1222  Spurious: 6331
+  Precision: 0.4632  Recall: 0.4632  F1: 0.4632
+
+PREDICATES:
+-----------------------------------------------------------------
+Entity Type:
+  Correct: 2764  Missed: 1450  Spurious: 6809
+  Precision: 0.4582  Recall: 0.4800  F1: 0.4641
+
+Partial:
+  Correct: 2487  Partial: 277  Missed: 1450  Spurious: 6809
+  Precision: 0.4450  Recall: 0.4560  F1: 0.4480
+
+Strict:
+  Correct: 2487  Incorrect: 277  Missed: 1450  Spurious: 6809
+  Precision: 0.4319  Recall: 0.4319  F1: 0.4319
+
+Exact:
+  Correct: 2487  Incorrect: 277  Missed: 1450  Spurious: 6809
+  Precision: 0.4319  Recall: 0.4319  F1: 0.4319
+
+OBJECTS:
+-----------------------------------------------------------------
+Entity Type:
+  Correct: 2981  Missed: 1233  Spurious: 6276
+  Precision: 0.5142  Recall: 0.5177  F1: 0.5151
+
+Partial:
+  Correct: 2579  Partial: 402  Missed: 1233  Spurious: 6276
+  Precision: 0.4811  Recall: 0.4828  F1: 0.4815
+
+Strict:
+  Correct: 2579  Incorrect: 402  Missed: 1233  Spurious: 6276
+  Precision: 0.4479  Recall: 0.4479  F1: 0.4479
+
+Exact:
+  Correct: 2579  Incorrect: 402  Missed: 1233  Spurious: 6276
+  Precision: 0.4479  Recall: 0.4479  F1: 0.4479
+
+=================================================================
+FULL TRIPLE SCORES
+=================================================================
+Precision: 0.2282
+Recall:    0.2280
+F1:        0.2280
+
+=================================================================
+SUMMARY
+=================================================================
+The model achieves approximately 50% F1 score on entity type matching,
+indicating moderate performance in knowledge graph construction. The
+full triple F1 of 0.228 suggests that exact triple matching is more
+challenging, with only about 23% of complete triples correctly extracted.
+
+Performance is relatively balanced across subjects (F1: 0.514),
+predicates (F1: 0.464), and objects (F1: 0.515), with predicates
+showing slightly lower performance.
+
+The model generates significantly more triples (17,552) than the
+reference (11,965), resulting in a high number of spurious predictions
+(8,399), which impacts precision.
+
+=================================================================

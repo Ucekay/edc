@@ -1,0 +1,33 @@
+[
+    {
+        "index": 0,
+        "input_text": "John Doe is a student at National University of Singapore.",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "John_Doe",
+                "occupation",
+                "Student"
+            ],
+            [
+                "John_Doe",
+                "attends",
+                "National_University_of_Singapore"
+            ]
+        ],
+        "schema_definition": {
+            "occupation": "The subject entity has the role or job specified by the object entity.",
+            "attends": "The subject entity is enrolled in or regularly goes to the institution or place specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'contains settlement': np.float32(0.7610759), 'start time': np.float32(0.75251406), 'located in the administrative territorial entity': np.float32(0.7499893), 'contains administrative territorial entity': np.float32(0.7425436), 'date of birth': np.float32(0.74010015)}, {'student': np.float32(0.86034846), 'located in the administrative territorial entity': np.float32(0.7457708), 'country': np.float32(0.7246039), 'contains settlement': np.float32(0.7080153), 'place of birth': np.float32(0.7035903)}]",
+        "schema_canonicalizaiton": [
+            null,
+            [
+                "John_Doe",
+                "student",
+                "National_University_of_Singapore"
+            ]
+        ]
+    }
+]
