@@ -22,26 +22,35 @@ import random
 from pathlib import Path
 from typing import List, Optional
 
-import datasets
-import evaluate
 import torch
+
+# from loss import InfoNCE
+import torch.nn.functional as F
 import transformers
 from accelerate import Accelerator
 from accelerate.logging import get_logger
 from accelerate.utils import set_seed
-from datasets import DatasetDict, load_dataset, load_from_disk
 from huggingface_hub import Repository, create_repo
+from peft import LoraConfig, TaskType, get_peft_model
 from torch import nn
 from torch.utils.data import DataLoader
 from tqdm import tqdm
-from transformers import MistralPreTrainedModel, AutoTokenizer, SchedulerType, default_data_collator, get_scheduler, MistralModel
+from transformers import (
+    AutoTokenizer,
+    MistralModel,
+    MistralPreTrainedModel,
+    SchedulerType,
+    default_data_collator,
+    get_scheduler,
+)
 from transformers.utils import get_full_repo_name
 
-from peft import LoraConfig, TaskType, get_peft_model
-# from loss import InfoNCE
-import torch.nn.functional as F
+import datasets
+import evaluate
+from datasets import DatasetDict, load_dataset, load_from_disk
 
 logger = get_logger(__name__)
+
 
 class InfoNCE(nn.Module):
     """
@@ -85,44 +94,67 @@ class InfoNCE(nn.Module):
         >>> output = loss(query, positive_key, negative_keys)
     """
 
-    def __init__(self, temperature=0.1, reduction='mean', negative_mode='unpaired'):
+    def __init__(self, temperature=0.1, reduction="mean", negative_mode="unpaired"):
         super().__init__()
         self.temperature = temperature
         self.reduction = reduction
         self.negative_mode = negative_mode
 
     def forward(self, query, positive_key, negative_keys=None):
-        return info_nce(query, positive_key, negative_keys,
-                        temperature=self.temperature,
-                        reduction=self.reduction,
-                        negative_mode=self.negative_mode)
+        return info_nce(
+            query,
+            positive_key,
+            negative_keys,
+            temperature=self.temperature,
+            reduction=self.reduction,
+            negative_mode=self.negative_mode,
+        )
 
 
-def info_nce(query, positive_key, negative_keys=None, temperature=0.1, reduction='mean', negative_mode='unpaired'):
+def info_nce(
+    query,
+    positive_key,
+    negative_keys=None,
+    temperature=0.1,
+    reduction="mean",
+    negative_mode="unpaired",
+):
     # Check input dimensionality.
     if query.dim() != 2:
-        raise ValueError('<query> must have 2 dimensions.')
+        raise ValueError("<query> must have 2 dimensions.")
     if positive_key.dim() != 2:
-        raise ValueError('<positive_key> must have 2 dimensions.')
+        raise ValueError("<positive_key> must have 2 dimensions.")
     if negative_keys is not None:
-        if negative_mode == 'unpaired' and negative_keys.dim() != 2:
-            raise ValueError("<negative_keys> must have 2 dimensions if <negative_mode> == 'unpaired'.")
-        if negative_mode == 'paired' and negative_keys.dim() != 3:
-            raise ValueError("<negative_keys> must have 3 dimensions if <negative_mode> == 'paired'.")
+        if negative_mode == "unpaired" and negative_keys.dim() != 2:
+            raise ValueError(
+                "<negative_keys> must have 2 dimensions if <negative_mode> == 'unpaired'."
+            )
+        if negative_mode == "paired" and negative_keys.dim() != 3:
+            raise ValueError(
+                "<negative_keys> must have 3 dimensions if <negative_mode> == 'paired'."
+            )
 
     # Check matching number of samples.
     if len(query) != len(positive_key):
-        raise ValueError('<query> and <positive_key> must must have the same number of samples.')
+        raise ValueError(
+            "<query> and <positive_key> must must have the same number of samples."
+        )
     if negative_keys is not None:
-        if negative_mode == 'paired' and len(query) != len(negative_keys):
-            raise ValueError("If negative_mode == 'paired', then <negative_keys> must have the same number of samples as <query>.")
+        if negative_mode == "paired" and len(query) != len(negative_keys):
+            raise ValueError(
+                "If negative_mode == 'paired', then <negative_keys> must have the same number of samples as <query>."
+            )
 
     # Embedding vectors should have same number of components.
     if query.shape[-1] != positive_key.shape[-1]:
-        raise ValueError('Vectors of <query> and <positive_key> should have the same number of components.')
+        raise ValueError(
+            "Vectors of <query> and <positive_key> should have the same number of components."
+        )
     if negative_keys is not None:
         if query.shape[-1] != negative_keys.shape[-1]:
-            raise ValueError('Vectors of <query> and <negative_keys> should have the same number of components.')
+            raise ValueError(
+                "Vectors of <query> and <negative_keys> should have the same number of components."
+            )
 
     # Normalize to unit vectors
     query, positive_key, negative_keys = normalize(query, positive_key, negative_keys)
@@ -132,11 +164,11 @@ def info_nce(query, positive_key, negative_keys=None, temperature=0.1, reduction
         # Cosine between positive pairs
         positive_logit = torch.sum(query * positive_key, dim=1, keepdim=True)
 
-        if negative_mode == 'unpaired':
+        if negative_mode == "unpaired":
             # Cosine between all query-negative combinations
             negative_logits = query @ transpose(negative_keys)
 
-        elif negative_mode == 'paired':
+        elif negative_mode == "paired":
             query = query.unsqueeze(1)
             negative_logits = query @ transpose(negative_keys)
             negative_logits = negative_logits.squeeze(1)
@@ -163,9 +195,14 @@ def transpose(x):
 def normalize(*xs):
     return [None if x is None else F.normalize(x, dim=-1) for x in xs]
 
+
 def parse_args():
-    parser = argparse.ArgumentParser(description="Training a PEFT model for Sematic Search task")
-    parser.add_argument("--dataset_name", type=str, default=None, help="dataset name on HF hub")
+    parser = argparse.ArgumentParser(
+        description="Training a PEFT model for Sematic Search task"
+    )
+    parser.add_argument(
+        "--dataset_name", type=str, default=None, help="dataset name on HF hub"
+    )
     parser.add_argument(
         "--max_length",
         type=int,
@@ -199,8 +236,15 @@ def parse_args():
         default=5e-5,
         help="Initial learning rate (after the potential warmup period) to use.",
     )
-    parser.add_argument("--weight_decay", type=float, default=0.0, help="Weight decay to use.")
-    parser.add_argument("--num_train_epochs", type=int, default=3, help="Total number of training epochs to perform.")
+    parser.add_argument(
+        "--weight_decay", type=float, default=0.0, help="Weight decay to use."
+    )
+    parser.add_argument(
+        "--num_train_epochs",
+        type=int,
+        default=3,
+        help="Total number of training epochs to perform.",
+    )
     parser.add_argument(
         "--max_train_steps",
         type=int,
@@ -218,18 +262,40 @@ def parse_args():
         type=SchedulerType,
         default="linear",
         help="The scheduler type to use.",
-        choices=["linear", "cosine", "cosine_with_restarts", "polynomial", "constant", "constant_with_warmup"],
+        choices=[
+            "linear",
+            "cosine",
+            "cosine_with_restarts",
+            "polynomial",
+            "constant",
+            "constant_with_warmup",
+        ],
     )
     parser.add_argument(
-        "--num_warmup_steps", type=int, default=0, help="Number of steps for the warmup in the lr scheduler."
+        "--num_warmup_steps",
+        type=int,
+        default=0,
+        help="Number of steps for the warmup in the lr scheduler.",
     )
-    parser.add_argument("--output_dir", type=str, default=None, help="Where to store the final model.")
-    parser.add_argument("--seed", type=int, default=None, help="A seed for reproducible training.")
-    parser.add_argument("--push_to_hub", action="store_true", help="Whether or not to push the model to the Hub.")
     parser.add_argument(
-        "--hub_model_id", type=str, help="The name of the repository to keep in sync with the local `output_dir`."
+        "--output_dir", type=str, default=None, help="Where to store the final model."
     )
-    parser.add_argument("--hub_token", type=str, help="The token to use to push to the Model Hub.")
+    parser.add_argument(
+        "--seed", type=int, default=None, help="A seed for reproducible training."
+    )
+    parser.add_argument(
+        "--push_to_hub",
+        action="store_true",
+        help="Whether or not to push the model to the Hub.",
+    )
+    parser.add_argument(
+        "--hub_model_id",
+        type=str,
+        help="The name of the repository to keep in sync with the local `output_dir`.",
+    )
+    parser.add_argument(
+        "--hub_token", type=str, help="The token to use to push to the Model Hub."
+    )
     parser.add_argument(
         "--checkpointing_steps",
         type=str,
@@ -270,7 +336,9 @@ def parse_args():
     args = parser.parse_args()
 
     if args.push_to_hub:
-        assert args.output_dir is not None, "Need an `output_dir` to create a repo when `--push_to_hub` is passed."
+        assert args.output_dir is not None, (
+            "Need an `output_dir` to create a repo when `--push_to_hub` is passed."
+        )
 
     return args
 
@@ -323,7 +391,9 @@ class MistralForSequenceEmbedding(MistralPreTrainedModel):
             config.num_labels - 1]`. If `config.num_labels == 1` a regression loss is computed (Mean-Square loss), If
             `config.num_labels > 1` a classification loss is computed (Cross-Entropy).
         """
-        return_dict = return_dict if return_dict is not None else self.config.use_return_dict
+        return_dict = (
+            return_dict if return_dict is not None else self.config.use_return_dict
+        )
 
         transformer_outputs = self.model(
             input_ids,
@@ -344,23 +414,28 @@ class MistralForSequenceEmbedding(MistralPreTrainedModel):
         return embeddings
 
     def last_token_pool(self, last_hidden_states, attention_mask):
-        left_padding = (attention_mask[:, -1].sum() == attention_mask.shape[0])
+        left_padding = attention_mask[:, -1].sum() == attention_mask.shape[0]
         if left_padding:
             return last_hidden_states[:, -1]
         else:
             sequence_lengths = attention_mask.sum(dim=1) - 1
             batch_size = last_hidden_states.shape[0]
-            return last_hidden_states[torch.arange(batch_size, device=last_hidden_states.device), sequence_lengths]
+            return last_hidden_states[
+                torch.arange(batch_size, device=last_hidden_states.device),
+                sequence_lengths,
+            ]
 
 
 def get_detailed_instruct(task_description: str, queries: str) -> str:
-    return [f'Instruct: {task_description}\nQuery: {query}' for query in queries]
+    return [f"Instruct: {task_description}\nQuery: {query}" for query in queries]
 
 
 def main():
     args = parse_args()
 
-    accelerator_kwargs = {"gradient_accumulation_steps": args.gradient_accumulation_steps}
+    accelerator_kwargs = {
+        "gradient_accumulation_steps": args.gradient_accumulation_steps
+    }
     if args.with_tracking:
         accelerator_kwargs["log_with"] = args.report_to
         accelerator_kwargs["project_dir"] = args.output_dir
@@ -388,13 +463,19 @@ def main():
     if accelerator.is_main_process:
         if args.push_to_hub:
             if args.hub_model_id is None:
-                repo_name = get_full_repo_name(Path(args.output_dir).name, token=args.hub_token)
+                repo_name = get_full_repo_name(
+                    Path(args.output_dir).name, token=args.hub_token
+                )
             else:
                 repo_name = args.hub_model_id
             create_repo(repo_name, exist_ok=True, token=args.hub_token)
-            repo = Repository(args.output_dir, clone_from=repo_name, token=args.hub_token)
+            repo = Repository(
+                args.output_dir, clone_from=repo_name, token=args.hub_token
+            )
 
-            with open(os.path.join(args.output_dir, ".gitignore"), "w+") as gitignore:
+            with open(
+                os.path.join(args.output_dir, ".gitignore"), "w+", encoding="utf-8"
+            ) as gitignore:
                 if "step_*" not in gitignore:
                     gitignore.write("step_*\n")
                 if "epoch_*" not in gitignore:
@@ -418,32 +499,64 @@ def main():
     task = "Retrieve descriptions of relations that are present in the given text."
 
     def preprocess_function(examples):
-
         queries = examples["sentence"]
         queries = get_detailed_instruct(task, queries)
-        batch_dict = tokenizer(queries, max_length=args.max_length - 1, return_attention_mask=False, padding=False, truncation=True)
-        batch_dict['input_ids'] = [input_ids + [tokenizer.eos_token_id] for input_ids in batch_dict['input_ids']]
-        batch_dict = tokenizer.pad(batch_dict, padding=True, return_attention_mask=True, return_tensors='pt')
+        batch_dict = tokenizer(
+            queries,
+            max_length=args.max_length - 1,
+            return_attention_mask=False,
+            padding=False,
+            truncation=True,
+        )
+        batch_dict["input_ids"] = [
+            input_ids + [tokenizer.eos_token_id]
+            for input_ids in batch_dict["input_ids"]
+        ]
+        batch_dict = tokenizer.pad(
+            batch_dict, padding=True, return_attention_mask=True, return_tensors="pt"
+        )
 
         result = {f"sentence_{k}": v for k, v in batch_dict.items()}
 
         queries = examples["positive"]
-        batch_dict = tokenizer(queries, max_length=args.max_length - 1, return_attention_mask=False, padding=False, truncation=True)
-        batch_dict['input_ids'] = [input_ids + [tokenizer.eos_token_id] for input_ids in batch_dict['input_ids']]
-        batch_dict = tokenizer.pad(batch_dict, padding=True, return_attention_mask=True, return_tensors='pt')
+        batch_dict = tokenizer(
+            queries,
+            max_length=args.max_length - 1,
+            return_attention_mask=False,
+            padding=False,
+            truncation=True,
+        )
+        batch_dict["input_ids"] = [
+            input_ids + [tokenizer.eos_token_id]
+            for input_ids in batch_dict["input_ids"]
+        ]
+        batch_dict = tokenizer.pad(
+            batch_dict, padding=True, return_attention_mask=True, return_tensors="pt"
+        )
 
         for k, v in batch_dict.items():
             result[f"positive_{k}"] = v
-        
+
         queries = examples["negative"]
-        batch_dict = tokenizer(queries, max_length=args.max_length - 1, return_attention_mask=False, padding=False, truncation=True)
-        batch_dict['input_ids'] = [input_ids + [tokenizer.eos_token_id] for input_ids in batch_dict['input_ids']]
-        batch_dict = tokenizer.pad(batch_dict, padding=True, return_attention_mask=True, return_tensors='pt')
+        batch_dict = tokenizer(
+            queries,
+            max_length=args.max_length - 1,
+            return_attention_mask=False,
+            padding=False,
+            truncation=True,
+        )
+        batch_dict["input_ids"] = [
+            input_ids + [tokenizer.eos_token_id]
+            for input_ids in batch_dict["input_ids"]
+        ]
+        batch_dict = tokenizer.pad(
+            batch_dict, padding=True, return_attention_mask=True, return_tensors="pt"
+        )
 
         for k, v in batch_dict.items():
             result[f"negative_{k}"] = v
 
-        result["labels"] = [0] * len(examples["sentence"]) 
+        result["labels"] = [0] * len(examples["sentence"])
         return result
 
     processed_datasets = dataset.map(
@@ -455,14 +568,16 @@ def main():
 
     # Log a few random samples from the training set:
     for index in random.sample(range(len(processed_datasets["train"])), 3):
-        logger.info(f"Sample {index} of the training set: {processed_datasets['train'][index]}.")
+        logger.info(
+            f"Sample {index} of the training set: {processed_datasets['train'][index]}."
+        )
 
     # base model
     model = MistralForSequenceEmbedding.from_pretrained(args.model_name_or_path)
 
     if args.use_peft:
         # peft config and wrapping
-        peft_config = LoraConfig(**json.load(open("lora.json")))
+        peft_config = LoraConfig(**json.load(open("lora.json", encoding="utf-8")))
         model = get_peft_model(model, peft_config)
         model.print_trainable_parameters()
     # import ipdb;ipdb.set_trace()
@@ -489,7 +604,9 @@ def main():
 
     # Scheduler and math around the number of training steps.
     overrode_max_train_steps = False
-    num_update_steps_per_epoch = math.ceil(len(train_dataloader) / args.gradient_accumulation_steps)
+    num_update_steps_per_epoch = math.ceil(
+        len(train_dataloader) / args.gradient_accumulation_steps
+    )
     if args.max_train_steps is None:
         args.max_train_steps = args.num_train_epochs * num_update_steps_per_epoch
         overrode_max_train_steps = True
@@ -502,12 +619,16 @@ def main():
     )
 
     # Prepare everything with our `accelerator`.
-    model, optimizer, train_dataloader, eval_dataloader, lr_scheduler = accelerator.prepare(
-        model, optimizer, train_dataloader, eval_dataloader, lr_scheduler
+    model, optimizer, train_dataloader, eval_dataloader, lr_scheduler = (
+        accelerator.prepare(
+            model, optimizer, train_dataloader, eval_dataloader, lr_scheduler
+        )
     )
 
     # We need to recalculate our total training steps as the size of the training dataloader may have changed
-    num_update_steps_per_epoch = math.ceil(len(train_dataloader) / args.gradient_accumulation_steps)
+    num_update_steps_per_epoch = math.ceil(
+        len(train_dataloader) / args.gradient_accumulation_steps
+    )
     if overrode_max_train_steps:
         args.max_train_steps = args.num_train_epochs * num_update_steps_per_epoch
     # Afterwards we recalculate our number of training epochs
@@ -523,12 +644,18 @@ def main():
     if args.with_tracking:
         experiment_config = vars(args)
         # TensorBoard cannot log Enums, need the raw value
-        experiment_config["lr_scheduler_type"] = experiment_config["lr_scheduler_type"].value
+        experiment_config["lr_scheduler_type"] = experiment_config[
+            "lr_scheduler_type"
+        ].value
         accelerator.init_trackers("peft_semantic_search", experiment_config)
 
     metric = evaluate.load("accuracy")
 
-    total_batch_size = args.per_device_train_batch_size * accelerator.num_processes * args.gradient_accumulation_steps
+    total_batch_size = (
+        args.per_device_train_batch_size
+        * accelerator.num_processes
+        * args.gradient_accumulation_steps
+    )
 
     if args.use_peft:
         # saving and loading checkpoints for resuming training
@@ -538,13 +665,19 @@ def main():
     logger.info("***** Running training *****")
     logger.info(f"  Num examples = {len(processed_datasets['train'])}")
     logger.info(f"  Num Epochs = {args.num_train_epochs}")
-    logger.info(f"  Instantaneous batch size per device = {args.per_device_train_batch_size}")
-    logger.info(f"  Total train batch size (w. parallel, distributed & accumulation) = {total_batch_size}")
+    logger.info(
+        f"  Instantaneous batch size per device = {args.per_device_train_batch_size}"
+    )
+    logger.info(
+        f"  Total train batch size (w. parallel, distributed & accumulation) = {total_batch_size}"
+    )
     logger.info(f"  Gradient Accumulation steps = {args.gradient_accumulation_steps}")
     logger.info(f"  Total optimization steps = {args.max_train_steps}")
 
     # Only show the progress bar once on each machine.
-    progress_bar = tqdm(range(args.max_train_steps), disable=not accelerator.is_local_main_process)
+    progress_bar = tqdm(
+        range(args.max_train_steps), disable=not accelerator.is_local_main_process
+    )
     completed_steps = 0
     starting_epoch = 0
     # Potentially load in the weights and states from a previous save
@@ -557,7 +690,9 @@ def main():
             # Get the most recent checkpoint
             dirs = [f.name for f in os.scandir(os.getcwd()) if f.is_dir()]
             dirs.sort(key=os.path.getctime)
-            path = dirs[-1]  # Sorts folders by date modified, most recent checkpoint is the last
+            path = dirs[
+                -1
+            ]  # Sorts folders by date modified, most recent checkpoint is the last
         # Extract `epoch_{i}` or `step_{i}`
         training_difference = os.path.splitext(path)[0]
 
@@ -567,12 +702,15 @@ def main():
             completed_steps = starting_epoch * num_update_steps_per_epoch
         else:
             # need to multiply `gradient_accumulation_steps` to reflect real steps
-            resume_step = int(training_difference.replace("step_", "")) * args.gradient_accumulation_steps
+            resume_step = (
+                int(training_difference.replace("step_", ""))
+                * args.gradient_accumulation_steps
+            )
             starting_epoch = resume_step // len(train_dataloader)
             resume_step -= starting_epoch * len(train_dataloader)
             completed_steps = resume_step // args.gradient_accumulation_steps
 
-    loss_fn = InfoNCE(temperature=0.02, negative_mode='paired')
+    loss_fn = InfoNCE(temperature=0.02, negative_mode="paired")
 
     # update the progress_bar if load from checkpoint
     progress_bar.update(completed_steps)
@@ -581,17 +719,41 @@ def main():
         model.train()
         # if args.with_tracking:
         total_loss = 0
-        if args.resume_from_checkpoint and epoch == starting_epoch and resume_step is not None:
+        if (
+            args.resume_from_checkpoint
+            and epoch == starting_epoch
+            and resume_step is not None
+        ):
             # We skip the first `n` batches in the dataloader when resuming from a checkpoint
-            active_dataloader = accelerator.skip_first_batches(train_dataloader, resume_step)
+            active_dataloader = accelerator.skip_first_batches(
+                train_dataloader, resume_step
+            )
         else:
             active_dataloader = train_dataloader
         for step, batch in enumerate(active_dataloader):
             with accelerator.accumulate(model):
-                sentence_embs = model(**{k.replace("sentence_", ""): v for k, v in batch.items() if "sentence" in k})
-                positive_embs = model(**{k.replace("positive_", ""): v for k, v in batch.items() if "positive" in k})
-                negative_embs = model(**{k.replace("negative_", ""): v for k, v in batch.items() if "negative" in k})
-                negative_embs = torch.unsqueeze(negative_embs,1)
+                sentence_embs = model(
+                    **{
+                        k.replace("sentence_", ""): v
+                        for k, v in batch.items()
+                        if "sentence" in k
+                    }
+                )
+                positive_embs = model(
+                    **{
+                        k.replace("positive_", ""): v
+                        for k, v in batch.items()
+                        if "positive" in k
+                    }
+                )
+                negative_embs = model(
+                    **{
+                        k.replace("negative_", ""): v
+                        for k, v in batch.items()
+                        if "negative" in k
+                    }
+                )
+                negative_embs = torch.unsqueeze(negative_embs, 1)
                 loss = loss_fn(sentence_embs, positive_embs, negative_embs)
                 total_loss += accelerator.reduce(loss.detach().float(), reduction="sum")
                 accelerator.backward(loss)
@@ -605,13 +767,15 @@ def main():
                 completed_steps += 1
 
             if (step + 1) % 100 == 0:
-                logger.info(f"Step: {step+1}, Loss: {total_loss/(step+1)}")
+                logger.info(f"Step: {step + 1}, Loss: {total_loss / (step + 1)}")
                 if args.with_tracking:
-                    accelerator.log({"train/loss": total_loss / (step + 1)}, step=completed_steps)
+                    accelerator.log(
+                        {"train/loss": total_loss / (step + 1)}, step=completed_steps
+                    )
 
             if isinstance(checkpointing_steps, int):
                 if completed_steps % checkpointing_steps == 0:
-                    output_dir = f"step_{completed_steps }"
+                    output_dir = f"step_{completed_steps}"
                     if args.output_dir is not None:
                         output_dir = os.path.join(args.output_dir, output_dir)
                     accelerator.save_state(output_dir)
@@ -622,13 +786,35 @@ def main():
         model.eval()
         for step, batch in enumerate(eval_dataloader):
             with torch.no_grad():
-                sentence_embs = model(**{k.replace("sentence_", ""): v for k, v in batch.items() if "sentence" in k})
-                positive_embs = model(**{k.replace("positive_", ""): v for k, v in batch.items() if "positive" in k})
-                negative_embs = model(**{k.replace("negative_", ""): v for k, v in batch.items() if "negative" in k})
+                sentence_embs = model(
+                    **{
+                        k.replace("sentence_", ""): v
+                        for k, v in batch.items()
+                        if "sentence" in k
+                    }
+                )
+                positive_embs = model(
+                    **{
+                        k.replace("positive_", ""): v
+                        for k, v in batch.items()
+                        if "positive" in k
+                    }
+                )
+                negative_embs = model(
+                    **{
+                        k.replace("negative_", ""): v
+                        for k, v in batch.items()
+                        if "negative" in k
+                    }
+                )
                 p_scores = torch.diagonal(sentence_embs @ positive_embs.T, 0)
-                n_scores =  torch.diagonal(sentence_embs @ negative_embs.T, 0)
-                prediction_scores = torch.argmax(torch.stack([p_scores,n_scores],dim=1),dim=1).tolist()
-            prediction_scores, references = accelerator.gather_for_metrics((prediction_scores, batch["labels"]))
+                n_scores = torch.diagonal(sentence_embs @ negative_embs.T, 0)
+                prediction_scores = torch.argmax(
+                    torch.stack([p_scores, n_scores], dim=1), dim=1
+                ).tolist()
+            prediction_scores, references = accelerator.gather_for_metrics(
+                (prediction_scores, batch["labels"])
+            )
             metric.add_batch(
                 predictions=prediction_scores,
                 references=references,
@@ -646,7 +832,9 @@ def main():
             accelerator.wait_for_everyone()
             if accelerator.is_main_process:
                 if isinstance(checkpointing_steps, str):
-                    accelerator.save_state(os.path.join(args.output_dir, f"epoch_{epoch}"))
+                    accelerator.save_state(
+                        os.path.join(args.output_dir, f"epoch_{epoch}")
+                    )
                 # peft_model_id = f"{args.dataset_name}_{args.model_name_or_path}_{peft_config.peft_type}_{peft_config.task_type}".replace("/", "_")
                 model.save_pretrained(args.output_dir)
                 tokenizer.save_pretrained(args.output_dir)
@@ -656,7 +844,11 @@ def main():
                         if epoch < args.num_train_epochs - 1
                         else "End of training"
                     )
-                    repo.push_to_hub(commit_message=commit_message, blocking=False, auto_lfs_prune=True)
+                    repo.push_to_hub(
+                        commit_message=commit_message,
+                        blocking=False,
+                        auto_lfs_prune=True,
+                    )
             accelerator.wait_for_everyone()
     accelerator.end_training()
 

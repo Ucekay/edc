@@ -1,0 +1,3913 @@
+[
+    {
+        "index": 0,
+        "input_text": "Spodnje Ho\u010de () is a settlement in and the administrative centre of the Municipality of Ho\u010de\u2013Slivnica in northeastern Slovenia.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Spodnje Ho\u010de",
+                "located in the administrative territorial entity",
+                "Municipality of Ho\u010de\u2013Slivnica"
+            ],
+            [
+                "Municipality of Ho\u010de\u2013Slivnica",
+                "contains settlement",
+                "Spodnje Ho\u010de"
+            ],
+            [
+                "Municipality of Ho\u010de\u2013Slivnica",
+                "country",
+                "Slovenia"
+            ],
+            [
+                "Slovenia",
+                "contains administrative territorial entity",
+                "Municipality of Ho\u010de\u2013Slivnica"
+            ]
+        ],
+        "schema_definition": {
+            "country": "The subject entity is located within or associated with the country specified by the object entity.",
+            "contains administrative territorial entity": "The subject entity includes or encompasses the administrative territorial entity specified by the object entity.",
+            "located in the administrative territorial entity": "The subject entity is situated within or geographically part of the administrative territorial entity specified by the object entity.",
+            "contains settlement": "The subject entity includes or has as part of it the settlement specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Spodnje Ho\u010de",
+                "located in the administrative territorial entity",
+                "Municipality of Ho\u010de\u2013Slivnica"
+            ],
+            [
+                "Municipality of Ho\u010de\u2013Slivnica",
+                "contains settlement",
+                "Spodnje Ho\u010de"
+            ],
+            [
+                "Municipality of Ho\u010de\u2013Slivnica",
+                "country",
+                "Slovenia"
+            ],
+            [
+                "Slovenia",
+                "contains administrative territorial entity",
+                "Municipality of Ho\u010de\u2013Slivnica"
+            ]
+        ]
+    },
+    {
+        "index": 1,
+        "input_text": "Herbert Blankenhorn (15 December 1904 in M\u00fclhausen\u00a0\u2001E10 August 1991 in Badenweiler) was a German diplomat.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Herbert Blankenhorn",
+                "date of birth",
+                "15 December 1904"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "place of birth",
+                "M\u00fclhausen"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "date of death",
+                "10 August 1991"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "place of death",
+                "Badenweiler"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "occupation",
+                "German diplomat"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Herbert Blankenhorn",
+                "date of birth",
+                "15 December 1904"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "place of birth",
+                "M\u00fclhausen"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "date of death",
+                "10 August 1991"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "place of death",
+                "Badenweiler"
+            ],
+            [
+                "Herbert Blankenhorn",
+                "occupation",
+                "German diplomat"
+            ]
+        ]
+    },
+    {
+        "index": 2,
+        "input_text": "Operation Dragon Strike was a NATO counter-insurgent mission in Kandahar province, Afghanistan, against Taliban forces, which started on September 15, 2010.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Operation Dragon Strike",
+                "type of",
+                "NATO counter-insurgent mission"
+            ],
+            [
+                "Operation Dragon Strike",
+                "location",
+                "Kandahar province"
+            ],
+            [
+                "Kandahar province",
+                "country",
+                "Afghanistan"
+            ],
+            [
+                "Operation Dragon Strike",
+                "against",
+                "Taliban forces"
+            ],
+            [
+                "Operation Dragon Strike",
+                "start date",
+                "September 15, 2010"
+            ]
+        ],
+        "schema_definition": {
+            "start date": "The subject entity began or was initiated on the date specified by the object entity.",
+            "type of": "The subject entity belongs to or is classified as the category or kind specified by the object entity.",
+            "country": "The location or area associated with the subject entity is within the country specified by the object entity.",
+            "location": "The subject entity is situated in or associated with the place specified by the object entity.",
+            "against": "The subject entity is directed towards, opposed to, or in conflict with the object entity."
+        },
+        "canonicalization_candidates": "[{'heritage designation': np.float32(0.8838471), 'taxonomic type': np.float32(0.87509906), 'subclass of': np.float32(0.8736619), 'is a list of': np.float32(0.86822903), 'instance of': np.float32(0.8645112)}, {}, {}, {'target': np.float32(0.8003918), 'different from': np.float32(0.7764394), 'facet of': np.float32(0.77113044), 'main subject': np.float32(0.7683108), 'director': np.float32(0.750156)}, {'start time': np.float32(0.9081099), 'inception': np.float32(0.8640498), 'work period (start)': np.float32(0.8535733), 'date of birth': np.float32(0.81504), 'point in time': np.float32(0.81378335)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Operation Dragon Strike",
+                "subclass of",
+                "NATO counter-insurgent mission"
+            ],
+            [
+                "Operation Dragon Strike",
+                "location",
+                "Kandahar province"
+            ],
+            [
+                "Kandahar province",
+                "country",
+                "Afghanistan"
+            ],
+            [
+                "Operation Dragon Strike",
+                "target",
+                "Taliban forces"
+            ],
+            [
+                "Operation Dragon Strike",
+                "start time",
+                "September 15, 2010"
+            ]
+        ]
+    },
+    {
+        "index": 3,
+        "input_text": "Saleem Safi (Urdu, ) is a Pakistani journalist, columnist, defence analyst and current affairs TV talk show anchorperson.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Saleem Safi",
+                "country of citizenship",
+                "Pakistan"
+            ],
+            [
+                "Urdu",
+                "language used",
+                "Pakistan"
+            ],
+            [
+                "Pakistan",
+                "language",
+                "Urdu"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "journalist"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "columnist"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "defence analyst"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "current affairs TV talk show anchorperson"
+            ]
+        ],
+        "schema_definition": {
+            "language used": "The subject entity uses or is associated with the language specified by the object entity.",
+            "country of citizenship": "The subject entity holds citizenship or nationality of the country specified by the object entity.",
+            "language": "The subject entity is a language that is associated with or identified as the language of the object entity.",
+            "occupation": "The subject entity has the profession or role specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'language of work or name': np.float32(0.8401151), 'language used': np.float32(0.8384999), 'original language of film or TV show': np.float32(0.8369442), 'writing language': np.float32(0.8071415), 'heritage designation': np.float32(0.7907835)}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Saleem Safi",
+                "country of citizenship",
+                "Pakistan"
+            ],
+            [
+                "Urdu",
+                "language used",
+                "Pakistan"
+            ],
+            [
+                "Pakistan",
+                "language used",
+                "Urdu"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "journalist"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "columnist"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "defence analyst"
+            ],
+            [
+                "Saleem Safi",
+                "occupation",
+                "current affairs TV talk show anchorperson"
+            ]
+        ]
+    },
+    {
+        "index": 4,
+        "input_text": "Los Trancos Creek (meaning \"barriers\" or \"cattle guards\" from the Spanish \"Las Trancas\") is a creek that flows northerly from Monte Bello Ridge on the northeast slope of the Santa Cruz Mountains to its confluence with San Francisquito Creek at Stanford University in California, United States.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Los Trancos Creek",
+                "meaning",
+                "\"barriers\" or \"cattle guards\""
+            ],
+            [
+                "Los Trancos Creek",
+                "originates from",
+                "Monte Bello Ridge"
+            ],
+            [
+                "Monte Bello Ridge",
+                "located in",
+                "Santa Cruz Mountains"
+            ],
+            [
+                "Santa Cruz Mountains",
+                "located in",
+                "California"
+            ],
+            [
+                "Los Trancos Creek",
+                "flows to",
+                "San Francisquito Creek"
+            ],
+            [
+                "San Francisquito Creek",
+                "located at",
+                "Stanford University"
+            ],
+            [
+                "Stanford University",
+                "located in",
+                "California"
+            ],
+            [
+                "California",
+                "located in",
+                "United States"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical or administrative boundaries of the object entity.",
+            "meaning": "The subject entity has the significance or definition specified by the object entity.",
+            "located at": "The subject entity is situated at the specific location or point specified by the object entity.",
+            "flows to": "The subject entity moves or directs its flow toward the location or entity specified by the object entity.",
+            "originates from": "The subject entity begins or has its source at the location or entity specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'heritage designation': np.float32(0.85390794), 'said to be the same as': np.float32(0.83903277), 'instance of': np.float32(0.8320737), 'facet of': np.float32(0.8313756), 'main subject': np.float32(0.8285702)}, {'start point': np.float32(0.8771998), 'location of formation': np.float32(0.8372698), 'start time': np.float32(0.83689773), 'location': np.float32(0.81450874), 'place of birth': np.float32(0.8106252)}, {'located in the administrative territorial entity': np.float32(0.90413547), 'located in present-day administrative territorial entity': np.float32(0.89191735), 'contains administrative territorial entity': np.float32(0.872444), 'location': np.float32(0.8687848), 'country': np.float32(0.84827375)}, {'located in the administrative territorial entity': np.float32(0.90413547), 'located in present-day administrative territorial entity': np.float32(0.89191735), 'contains administrative territorial entity': np.float32(0.872444), 'location': np.float32(0.8687848), 'country': np.float32(0.84827375)}, {'target': np.float32(0.78174496), 'start point': np.float32(0.78027755), 'mouth of the watercourse': np.float32(0.7751), 'terminus': np.float32(0.7748807), 'director': np.float32(0.76524425)}, {'location': np.float32(0.88684034), 'located on terrain feature': np.float32(0.84217536), 'residence': np.float32(0.8416374), 'terminus': np.float32(0.83736944), 'located in the administrative territorial entity': np.float32(0.83106387)}, {'located in the administrative territorial entity': np.float32(0.90413547), 'located in present-day administrative territorial entity': np.float32(0.89191735), 'contains administrative territorial entity': np.float32(0.872444), 'location': np.float32(0.8687848), 'country': np.float32(0.84827375)}, {'located in the administrative territorial entity': np.float32(0.90413547), 'located in present-day administrative territorial entity': np.float32(0.89191735), 'contains administrative territorial entity': np.float32(0.872444), 'location': np.float32(0.8687848), 'country': np.float32(0.84827375)}]",
+        "schema_canonicalizaiton": [
+            null,
+            [
+                "Los Trancos Creek",
+                "location of formation",
+                "Monte Bello Ridge"
+            ],
+            [
+                "Monte Bello Ridge",
+                "location",
+                "Santa Cruz Mountains"
+            ],
+            [
+                "Santa Cruz Mountains",
+                "location",
+                "California"
+            ],
+            [
+                "Los Trancos Creek",
+                "mouth of the watercourse",
+                "San Francisquito Creek"
+            ],
+            [
+                "San Francisquito Creek",
+                "location",
+                "Stanford University"
+            ],
+            [
+                "Stanford University",
+                "location",
+                "California"
+            ],
+            [
+                "California",
+                "country",
+                "United States"
+            ]
+        ]
+    },
+    {
+        "index": 5,
+        "input_text": "Peter Sainthill (8 July 1593 \u2001E12 August 1648) of Bradninch in Devon, England, was twice elected a Member of Parliament for Tiverton in Devon, in the Short Parliament 1640 and in the Long Parliament in November 1640.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Peter Sainthill",
+                "date of birth",
+                "8 July 1593"
+            ],
+            [
+                "Peter Sainthill",
+                "date of death",
+                "12 August 1648"
+            ],
+            [
+                "Peter Sainthill",
+                "place of residence",
+                "Bradninch"
+            ],
+            [
+                "Bradninch",
+                "located in the administrative territorial entity",
+                "Devon"
+            ],
+            [
+                "Devon",
+                "located in",
+                "England"
+            ],
+            [
+                "Peter Sainthill",
+                "position",
+                "Member of Parliament"
+            ],
+            [
+                "Member of Parliament",
+                "represents",
+                "Tiverton"
+            ],
+            [
+                "Peter Sainthill",
+                "elected in",
+                "Short Parliament"
+            ],
+            [
+                "Short Parliament",
+                "year",
+                "1640"
+            ],
+            [
+                "Peter Sainthill",
+                "elected in",
+                "Long Parliament"
+            ],
+            [
+                "Long Parliament",
+                "started in",
+                "November 1640"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical or administrative area specified by the object entity.",
+            "date of death": "The subject entity passed away on the date specified by the object entity.",
+            "represents": "The subject entity stands for or acts on behalf of the object entity, often in a formal or official capacity.",
+            "elected in": "The subject entity was chosen or appointed to a position during the specified event or time period.",
+            "place of residence": "The subject entity's home or habitual location is the place specified by the object entity.",
+            "located in the administrative territorial entity": "The subject entity is situated within the administrative division or jurisdiction specified by the object entity.",
+            "started in": "The event or period associated with the subject entity began at the time specified by the object entity.",
+            "position": "The role or office held by the subject entity within an organization or institution.",
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "year": "The specific calendar year associated with an event or period related to the subject entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'residence': np.float32(0.89747024), 'home venue': np.float32(0.8963573), 'location': np.float32(0.86995006), 'endemic to': np.float32(0.84550494), 'located in the administrative territorial entity': np.float32(0.8233142)}, {}, {'located in the administrative territorial entity': np.float32(0.9127656), 'located in present-day administrative territorial entity': np.float32(0.9004101), 'location': np.float32(0.88581514), 'contains administrative territorial entity': np.float32(0.86850005), 'country': np.float32(0.8604753)}, {'office held by head of the organization': np.float32(0.87070537), 'officeholder': np.float32(0.84722006), 'position held': np.float32(0.82591736), 'member of': np.float32(0.7861614), 'authority': np.float32(0.76532704)}, {'depicts': np.float32(0.80937326), 'authority': np.float32(0.75934786), 'officeholder': np.float32(0.75538087), 'facet of': np.float32(0.7519578), 'executive body': np.float32(0.750942)}, {'position held': np.float32(0.7969115), 'point in time': np.float32(0.7676301), 'heritage designation': np.float32(0.75704134), 'significant event': np.float32(0.75601065), 'start time': np.float32(0.7526307)}, {'point in time': np.float32(0.81683993), 'inception': np.float32(0.79547936), 'work period (start)': np.float32(0.7841395), 'start time': np.float32(0.7575759), 'floruit': np.float32(0.7524024)}, {'position held': np.float32(0.7969115), 'point in time': np.float32(0.7676301), 'heritage designation': np.float32(0.75704134), 'significant event': np.float32(0.75601065), 'start time': np.float32(0.7526307)}, {'start time': np.float32(0.8918463), 'point in time': np.float32(0.8461857), 'inception': np.float32(0.82534343), 'work period (start)': np.float32(0.81687224), 'floruit': np.float32(0.7891583)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Peter Sainthill",
+                "date of birth",
+                "8 July 1593"
+            ],
+            [
+                "Peter Sainthill",
+                "date of death",
+                "12 August 1648"
+            ],
+            [
+                "Peter Sainthill",
+                "residence",
+                "Bradninch"
+            ],
+            [
+                "Bradninch",
+                "located in the administrative territorial entity",
+                "Devon"
+            ],
+            [
+                "Devon",
+                "location",
+                "England"
+            ],
+            [
+                "Peter Sainthill",
+                "position held",
+                "Member of Parliament"
+            ],
+            [
+                "Member of Parliament",
+                "officeholder",
+                "Tiverton"
+            ],
+            [
+                "Peter Sainthill",
+                "position held",
+                "Short Parliament"
+            ],
+            [
+                "Short Parliament",
+                "floruit",
+                "1640"
+            ],
+            [
+                "Peter Sainthill",
+                "position held",
+                "Long Parliament"
+            ],
+            [
+                "Long Parliament",
+                "start time",
+                "November 1640"
+            ]
+        ]
+    },
+    {
+        "index": 6,
+        "input_text": "Romany Love is a 1931 British musical film directed by Fred Paul and starring Esmond Knight, Florence McHugh and Roy Travers.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Romany Love",
+                "release year",
+                "1931"
+            ],
+            [
+                "Romany Love",
+                "country of production",
+                "Britain"
+            ],
+            [
+                "Romany Love",
+                "genre",
+                "musical film"
+            ],
+            [
+                "Romany Love",
+                "directed by",
+                "Fred Paul"
+            ],
+            [
+                "Romany Love",
+                "stars",
+                "Esmond Knight"
+            ],
+            [
+                "Romany Love",
+                "stars",
+                "Florence McHugh"
+            ],
+            [
+                "Romany Love",
+                "stars",
+                "Roy Travers"
+            ]
+        ],
+        "schema_definition": {
+            "directed by": "The subject entity was directed by the person or entity specified by the object entity.",
+            "genre": "The subject entity belongs to the genre or category specified by the object entity.",
+            "stars": "The subject entity features or includes the person specified by the object entity as a performer or cast member.",
+            "country of production": "The subject entity was produced in or originates from the country specified by the object entity.",
+            "release year": "The subject entity was released or made available in the year specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'publication date': np.float32(0.87075365), 'inception': np.float32(0.82957333), 'work period (start)': np.float32(0.8227658), 'publisher': np.float32(0.80656147), 'start time': np.float32(0.799273)}, {'country of origin': np.float32(0.8822942), 'manufacturer': np.float32(0.84215766), 'producer': np.float32(0.83974516), 'production company': np.float32(0.83432573), 'product or material produced': np.float32(0.8231789)}, {}, {'director': np.float32(0.9414612), 'editor': np.float32(0.8511064), 'organizer': np.float32(0.8089809), 'creator': np.float32(0.80413616), 'developer': np.float32(0.7991419)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Romany Love",
+                "publication date",
+                "1931"
+            ],
+            [
+                "Romany Love",
+                "country of origin",
+                "Britain"
+            ],
+            [
+                "Romany Love",
+                "genre",
+                "musical film"
+            ],
+            [
+                "Romany Love",
+                "director",
+                "Fred Paul"
+            ],
+            [
+                "Romany Love",
+                "cast member",
+                "Esmond Knight"
+            ],
+            [
+                "Romany Love",
+                "cast member",
+                "Florence McHugh"
+            ],
+            [
+                "Romany Love",
+                "cast member",
+                "Roy Travers"
+            ]
+        ]
+    },
+    {
+        "index": 7,
+        "input_text": "Monopoly Star Wars is the 1997 Monopoly franchise Star Wars video game based on the board game and set in the Star Wars fictional universe.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Monopoly Star Wars",
+                "type of",
+                "video game"
+            ],
+            [
+                "Monopoly Star Wars",
+                "release year",
+                "1997"
+            ],
+            [
+                "Monopoly Star Wars",
+                "part of",
+                "Monopoly franchise"
+            ],
+            [
+                "Monopoly franchise",
+                "includes",
+                "Star Wars"
+            ],
+            [
+                "Star Wars",
+                "universe",
+                "fictional universe"
+            ],
+            [
+                "Star Wars",
+                "based on",
+                "board game"
+            ]
+        ],
+        "schema_definition": {
+            "part of": "The subject entity is a component or member of the object entity, which is a larger group, collection, or category.",
+            "type of": "The subject entity belongs to the category or classification specified by the object entity.",
+            "universe": "The subject entity exists within or is set in the fictional or real universe specified by the object entity.",
+            "based on": "The subject entity is derived from, inspired by, or adapted from the object entity.",
+            "release year": "The subject entity was made available to the public in the year specified by the object entity.",
+            "includes": "The subject entity contains or encompasses the object entity as part of its composition or content."
+        },
+        "canonicalization_candidates": "[{'heritage designation': np.float32(0.88497156), 'taxonomic type': np.float32(0.8741882), 'subclass of': np.float32(0.8721305), 'is a list of': np.float32(0.86622703), 'instance of': np.float32(0.85648656)}, {'publication date': np.float32(0.83604455), 'inception': np.float32(0.80898964), 'work period (start)': np.float32(0.80567545), 'start time': np.float32(0.7821324), 'publisher': np.float32(0.7731736)}, {}, {'contains': np.float32(0.8809284), 'characters': np.float32(0.8194832), 'collection': np.float32(0.8154744), 'part of': np.float32(0.8058741), 'has part': np.float32(0.7973026)}, {'narrative location': np.float32(0.8456157), 'present in work': np.float32(0.8048866), 'characters': np.float32(0.80033386), 'location': np.float32(0.7829399), 'foundational text': np.float32(0.78021604)}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Monopoly Star Wars",
+                "instance of",
+                "video game"
+            ],
+            [
+                "Monopoly Star Wars",
+                "publication date",
+                "1997"
+            ],
+            [
+                "Monopoly Star Wars",
+                "part of",
+                "Monopoly franchise"
+            ],
+            [
+                "Monopoly franchise",
+                "contains",
+                "Star Wars"
+            ],
+            [
+                "Star Wars",
+                "present in work",
+                "fictional universe"
+            ],
+            [
+                "Star Wars",
+                "based on",
+                "board game"
+            ]
+        ]
+    },
+    {
+        "index": 8,
+        "input_text": "Josef Sch\u00e4ffer (born July 2, 1891 in Moravia) was an Austrian track and field athlete who competed in the 1912 Summer Olympics.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Josef Sch\u00e4ffer",
+                "date of birth",
+                "July 2, 1891"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "place of birth",
+                "Moravia"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "nationality",
+                "Austrian"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "occupation",
+                "track and field athlete"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "participated in",
+                "1912 Summer Olympics"
+            ]
+        ],
+        "schema_definition": {
+            "nationality": "The subject entity has the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "participated in": "The subject entity took part in the event or activity specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'country of citizenship': np.float32(0.9012345), 'country of origin': np.float32(0.87378323), 'ethnic group': np.float32(0.842993), 'country': np.float32(0.8304597), 'place of birth': np.float32(0.82975495)}, {}, {'participant in': np.float32(0.9421097), 'participant': np.float32(0.93375564), 'significant event': np.float32(0.86925375), 'has cause': np.float32(0.8316764), 'target': np.float32(0.8244407)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Josef Sch\u00e4ffer",
+                "date of birth",
+                "July 2, 1891"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "place of birth",
+                "Moravia"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "country of citizenship",
+                "Austrian"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "occupation",
+                "track and field athlete"
+            ],
+            [
+                "Josef Sch\u00e4ffer",
+                "participant in",
+                "1912 Summer Olympics"
+            ]
+        ]
+    },
+    {
+        "index": 9,
+        "input_text": "Tekla Teresa \u0141ubie\u0144ska (born 6 June 1767 in Warsaw, died 15 August 1810 in Krak\u00f3w) \u2001Ewas a Polish playwright, poet and translator.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "date of birth",
+                "6 June 1767"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "place of birth",
+                "Warsaw"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "date of death",
+                "15 August 1810"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "place of death",
+                "Krak\u00f3w"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "playwright"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "translator"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "occupation": "The subject entity is engaged in or holds the profession or role specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "date of birth",
+                "6 June 1767"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "place of birth",
+                "Warsaw"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "date of death",
+                "15 August 1810"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "place of death",
+                "Krak\u00f3w"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "playwright"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Tekla Teresa \u0141ubie\u0144ska",
+                "occupation",
+                "translator"
+            ]
+        ]
+    },
+    {
+        "index": 10,
+        "input_text": "The 2014 Tasmanian state election was held on 15 March 2014 to elect all 25 members to the House of Assembly.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "2014 Tasmanian state election",
+                "date held",
+                "15 March 2014"
+            ],
+            [
+                "2014 Tasmanian state election",
+                "purpose",
+                "elect all 25 members to the House of Assembly"
+            ],
+            [
+                "House of Assembly",
+                "number of members",
+                "25"
+            ],
+            [
+                "House of Assembly",
+                "located in",
+                "Tasmania"
+            ],
+            [
+                "Tasmania",
+                "country",
+                "Australia"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical or administrative area specified by the object entity.",
+            "country": "The subject entity is located within the country specified by the object entity.",
+            "date held": "The event or occurrence represented by the subject entity took place on the date specified by the object entity.",
+            "purpose": "The purpose or goal of the event or entity represented by the subject is to achieve or accomplish the objective specified by the object entity.",
+            "number of members": "The entity represented by the subject has the specified number of members or components as indicated by the object entity."
+        },
+        "canonicalization_candidates": "[{'point in time': np.float32(0.8451034), 'has cause': np.float32(0.8034612), 'start time': np.float32(0.79910445), 'participant in': np.float32(0.7974326), 'participant': np.float32(0.7922468)}, {'target': np.float32(0.74883926), 'has cause': np.float32(0.7280998), 'facet of': np.float32(0.720822), 'terminus': np.float32(0.72066164), 'point in time': np.float32(0.7159606)}, {'collection': np.float32(0.807397), 'number of seats': np.float32(0.8005891), 'has part': np.float32(0.79875576), 'member of': np.float32(0.7958479), 'area': np.float32(0.7949371)}, {'located in the administrative territorial entity': np.float32(0.9127656), 'located in present-day administrative territorial entity': np.float32(0.9004101), 'location': np.float32(0.88581514), 'contains administrative territorial entity': np.float32(0.86850005), 'country': np.float32(0.8604753)}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "2014 Tasmanian state election",
+                "point in time",
+                "15 March 2014"
+            ],
+            null,
+            [
+                "House of Assembly",
+                "number of seats",
+                "25"
+            ],
+            [
+                "House of Assembly",
+                "location",
+                "Tasmania"
+            ],
+            [
+                "Tasmania",
+                "country",
+                "Australia"
+            ]
+        ]
+    },
+    {
+        "index": 11,
+        "input_text": "Franti\u0161ek C\u00edna Jel\u00ednek (6 June 1882, in Prague-Karl\u00edn \u2001E3 February 1961, in Prague) was a Czech landscape painter.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "date of birth",
+                "6 June 1882"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "place of birth",
+                "Prague-Karl\u00edn"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "date of death",
+                "E3 February 1961"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "place of death",
+                "Prague"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "occupation",
+                "landscape painter"
+            ],
+            [
+                "Prague",
+                "located in",
+                "Czech Republic"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "located in": "The subject entity is situated within or is part of the geographical or administrative area specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}, {'located in the administrative territorial entity': np.float32(0.89773846), 'located in present-day administrative territorial entity': np.float32(0.88567424), 'contains administrative territorial entity': np.float32(0.8721837), 'location': np.float32(0.86187184), 'authority': np.float32(0.8454709)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "date of birth",
+                "6 June 1882"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "place of birth",
+                "Prague-Karl\u00edn"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "date of death",
+                "E3 February 1961"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "place of death",
+                "Prague"
+            ],
+            [
+                "Franti\u0161ek C\u00edna Jel\u00ednek",
+                "occupation",
+                "landscape painter"
+            ],
+            null
+        ]
+    },
+    {
+        "index": 12,
+        "input_text": "Jos\u00e9 Gonz\u00e1lez Ganoza (10 July 1954 \u2001E8 December 1987) was a Peruvian international footballer who played as a goalkeeper.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "date of birth",
+                "10 July 1954"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "date of death",
+                "8 December 1987"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "occupation",
+                "international footballer"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "nationality",
+                "Peruvian"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "played as",
+                "goalkeeper"
+            ]
+        ],
+        "schema_definition": {
+            "played as": "The subject entity played the role or position specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "nationality": "The subject entity is associated with the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {'ethnic group': np.float32(0.87883735), 'country of citizenship': np.float32(0.8775083), 'country of origin': np.float32(0.86814904), 'historical region': np.float32(0.84350234), 'relative': np.float32(0.83982444)}, {'position held': np.float32(0.86475533), 'significant event': np.float32(0.84215975), 'depicts': np.float32(0.8180324), 'heritage designation': np.float32(0.8119856), 'participant in': np.float32(0.8118675)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "date of birth",
+                "10 July 1954"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "date of death",
+                "8 December 1987"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "occupation",
+                "international footballer"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "country of citizenship",
+                "Peruvian"
+            ],
+            [
+                "Jos\u00e9 Gonz\u00e1lez Ganoza",
+                "position held",
+                "goalkeeper"
+            ]
+        ]
+    },
+    {
+        "index": 13,
+        "input_text": "The Canadian Journal of Civil Engineering is a monthly peer-reviewed scientific journal established in 1974 and published by the NRC Research Press.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "The Canadian Journal of Civil Engineering",
+                "type of",
+                "scientific journal"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "frequency",
+                "monthly"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "review process",
+                "peer-reviewed"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "established in",
+                "1974"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "published by",
+                "NRC Research Press"
+            ]
+        ],
+        "schema_definition": {
+            "type of": "The subject entity belongs to or is a member of the category specified by the object entity.",
+            "published by": "The subject entity is produced, issued, or distributed by the person or organization specified by the object entity.",
+            "established in": "The subject entity was created, founded, or came into existence in the time or place specified by the object entity.",
+            "review process": "The subject entity undergoes or is subject to the process specified by the object entity, often related to evaluation or quality control.",
+            "frequency": "The subject entity occurs or is repeated at the regular interval specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'is a list of': np.float32(0.9015018), 'member of': np.float32(0.89249253), 'part of': np.float32(0.8830296), 'subclass of': np.float32(0.8667009), 'relative': np.float32(0.8639575)}, {'point in time': np.float32(0.8001586), 'start time': np.float32(0.7702546), 'heritage designation': np.float32(0.7691278), 'main subject': np.float32(0.76788247), 'instance of': np.float32(0.76376235)}, {'target': np.float32(0.7712494), 'uses': np.float32(0.7693967), 'facet of': np.float32(0.7505329), 'main subject': np.float32(0.7496306), 'heritage designation': np.float32(0.74903095)}, {'inception': np.float32(0.86396664), 'location of formation': np.float32(0.86090803), 'founded by': np.float32(0.8590728), 'start time': np.float32(0.85385275), 'work period (start)': np.float32(0.8184917)}, {'producer': np.float32(0.863428), 'product or material produced': np.float32(0.8563689), 'distributed by': np.float32(0.84720296), 'publisher': np.float32(0.84622467), 'production company': np.float32(0.8347875)}]",
+        "schema_canonicalizaiton": [
+            [
+                "The Canadian Journal of Civil Engineering",
+                "subclass of",
+                "scientific journal"
+            ],
+            null,
+            [
+                "The Canadian Journal of Civil Engineering",
+                "uses",
+                "peer-reviewed"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "inception",
+                "1974"
+            ],
+            [
+                "The Canadian Journal of Civil Engineering",
+                "publisher",
+                "NRC Research Press"
+            ]
+        ]
+    },
+    {
+        "index": 14,
+        "input_text": "Die Pleite was a German periodical founded and edited by George Grosz, Wieland Herzfelde, and John Heartfield, which ran from 1919 to 1924.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Die Pleite",
+                "type of",
+                "German periodical"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "George Grosz"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "Wieland Herzfelde"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "John Heartfield"
+            ],
+            [
+                "Die Pleite",
+                "operated from",
+                "1919"
+            ],
+            [
+                "Die Pleite",
+                "ceased in",
+                "1924"
+            ]
+        ],
+        "schema_definition": {
+            "founded by": "The subject entity was established or created by the person or entity specified by the object entity.",
+            "type of": "The subject entity belongs to the category or classification specified by the object entity.",
+            "operated from": "The subject entity was active or in operation starting from the point in time specified by the object entity.",
+            "ceased in": "The subject entity stopped or ended its activity in the point in time specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'heritage designation': np.float32(0.88497156), 'taxonomic type': np.float32(0.8741882), 'subclass of': np.float32(0.8721305), 'is a list of': np.float32(0.86622703), 'instance of': np.float32(0.85648656)}, {}, {}, {}, {'start time': np.float32(0.8748487), 'work period (start)': np.float32(0.833122), 'floruit': np.float32(0.8192555), 'inception': np.float32(0.80651486), 'point in time': np.float32(0.80121756)}, {'end time': np.float32(0.890336), 'discontinued date': np.float32(0.87572587), 'dissolved, abolished or demolished date': np.float32(0.83681965), 'point in time': np.float32(0.7928637), 'start time': np.float32(0.77080995)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Die Pleite",
+                "instance of",
+                "German periodical"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "George Grosz"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "Wieland Herzfelde"
+            ],
+            [
+                "Die Pleite",
+                "founded by",
+                "John Heartfield"
+            ],
+            [
+                "Die Pleite",
+                "work period (start)",
+                "1919"
+            ],
+            [
+                "Die Pleite",
+                "end time",
+                "1924"
+            ]
+        ]
+    },
+    {
+        "index": 15,
+        "input_text": "Soulstice is a downtempo/electronic soul band that is a part of the US based record label Om Records and later to Uno Recordings The band started after a collaboration between Gabriel Rene and Andy Caldwell in 1995.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Soulstice",
+                "genre",
+                "downtempo/electronic soul"
+            ],
+            [
+                "Soulstice",
+                "type of musical group",
+                "band"
+            ],
+            [
+                "Soulstice",
+                "associated record label",
+                "Om Records"
+            ],
+            [
+                "Soulstice",
+                "associated record label",
+                "Uno Recordings"
+            ],
+            [
+                "Soulstice",
+                "started after collaboration between",
+                "Gabriel Rene"
+            ],
+            [
+                "Soulstice",
+                "started after collaboration between",
+                "Andy Caldwell"
+            ],
+            [
+                "Gabriel Rene",
+                "collaborated with",
+                "Andy Caldwell"
+            ],
+            [
+                "Gabriel Rene",
+                "started collaboration in",
+                "1995"
+            ],
+            [
+                "Andy Caldwell",
+                "started collaboration in",
+                "1995"
+            ]
+        ],
+        "schema_definition": {
+            "type of musical group": "The subject entity is a specific kind or category of musical group as described by the object entity.",
+            "started after collaboration between": "The subject entity began or was formed following the collaboration between the entities specified by the object entities.",
+            "genre": "The subject entity belongs to the musical style or category specified by the object entity.",
+            "collaborated with": "The subject entity engaged in a collaborative activity with the entity specified by the object entity.",
+            "started collaboration in": "The collaboration between the entities involved began or was initiated in the specified time or year.",
+            "associated record label": "The subject entity is connected to or affiliated with the record label specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {'genre': np.float32(0.80852103), 'heritage designation': np.float32(0.76860964), 'subclass of': np.float32(0.76760703), 'instance of': np.float32(0.7607285), 'is a list of': np.float32(0.7558804)}, {'record label': np.float32(0.88575065), 'relative': np.float32(0.8056238), 'interested in': np.float32(0.80209297), 'genre': np.float32(0.79777074), 'allegiance': np.float32(0.7970393)}, {'record label': np.float32(0.88575065), 'relative': np.float32(0.8056238), 'interested in': np.float32(0.80209297), 'genre': np.float32(0.79777074), 'allegiance': np.float32(0.7970393)}, {'founded by': np.float32(0.8026795), 'organizer': np.float32(0.7965389), 'creator': np.float32(0.7661524), 'developer': np.float32(0.76396835), 'start time': np.float32(0.7583503)}, {'founded by': np.float32(0.8026795), 'organizer': np.float32(0.7965389), 'creator': np.float32(0.7661524), 'developer': np.float32(0.76396835), 'start time': np.float32(0.7583503)}, {'participant in': np.float32(0.77963436), 'participant': np.float32(0.77357596), 'organizer': np.float32(0.75734997), 'significant event': np.float32(0.7449509), 'performer': np.float32(0.74140966)}, {'work period (start)': np.float32(0.77850074), 'inception': np.float32(0.7611228), 'start time': np.float32(0.7543552), 'organizer': np.float32(0.6918348), 'founded by': np.float32(0.6744193)}, {'work period (start)': np.float32(0.77850074), 'inception': np.float32(0.7611228), 'start time': np.float32(0.7543552), 'organizer': np.float32(0.6918348), 'founded by': np.float32(0.6744193)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Soulstice",
+                "genre",
+                "downtempo/electronic soul"
+            ],
+            [
+                "Soulstice",
+                "subclass of",
+                "band"
+            ],
+            [
+                "Soulstice",
+                "relative",
+                "Om Records"
+            ],
+            [
+                "Soulstice",
+                "relative",
+                "Uno Recordings"
+            ],
+            null,
+            null,
+            [
+                "Gabriel Rene",
+                "participant in",
+                "Andy Caldwell"
+            ],
+            [
+                "Gabriel Rene",
+                "work period (start)",
+                "1995"
+            ],
+            [
+                "Andy Caldwell",
+                "work period (start)",
+                "1995"
+            ]
+        ]
+    },
+    {
+        "index": 16,
+        "input_text": "Innico Maria Guevara-Suardo (4 June 1744 in Naples \u2001E25 April 1814 in Catania) was a member and leader of the Order of Saint John (also known as the Sovereign Military Order of Malta).\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Innico Maria Guevara-Suardo",
+                "date of birth",
+                "4 June 1744"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "place of birth",
+                "Naples"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "date of death",
+                "E25 April 1814"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "place of death",
+                "Catania"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "member of",
+                "Order of Saint John"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "leader of",
+                "Order of Saint John"
+            ],
+            [
+                "Order of Saint John",
+                "also known as",
+                "Sovereign Military Order of Malta"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "leader of": "The subject entity held the position of leader within the specified organization or group.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "also known as": "The subject entity is alternatively called or referred to by the name specified by the object entity.",
+            "member of": "The subject entity was a member of the specified organization or group.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}, {'position held': np.float32(0.8447261), 'chairperson': np.float32(0.822716), 'office held by head of government': np.float32(0.82081026), 'editor': np.float32(0.7912588), 'office held by head of the organization': np.float32(0.79103947)}, {'named after': np.float32(0.8533557), 'said to be the same as': np.float32(0.8168031), 'heritage designation': np.float32(0.81624544), 'depicts': np.float32(0.79145026), 'language of work or name': np.float32(0.79115146)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Innico Maria Guevara-Suardo",
+                "date of birth",
+                "4 June 1744"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "place of birth",
+                "Naples"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "date of death",
+                "E25 April 1814"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "place of death",
+                "Catania"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "member of",
+                "Order of Saint John"
+            ],
+            [
+                "Innico Maria Guevara-Suardo",
+                "position held",
+                "Order of Saint John"
+            ],
+            [
+                "Order of Saint John",
+                "said to be the same as",
+                "Sovereign Military Order of Malta"
+            ]
+        ]
+    },
+    {
+        "index": 17,
+        "input_text": "Pati Patni Aur Tawaif [English: Husband, Wife and prostitute] is a 1990 Hindi-language Indian feature film directed by Rajkumar Kohli, starring Mithun Chakraborty, Salma Agha, Farha Naaz and Om Prakash.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Pati Patni Aur Tawaif",
+                "type of work",
+                "feature film"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "release year",
+                "1990"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "language",
+                "Hindi"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "country",
+                "India"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "director",
+                "Rajkumar Kohli"
+            ],
+            [
+                "Rajkumar Kohli",
+                "occupation",
+                "director"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "starring",
+                "Mithun Chakraborty"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "starring",
+                "Salma Agha"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "starring",
+                "Farha Naaz"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "starring",
+                "Om Prakash"
+            ]
+        ],
+        "schema_definition": {
+            "language": "The subject entity is associated with the language specified by the object entity.",
+            "director": "The subject entity was created or directed by the person or entity specified by the object entity.",
+            "country": "The subject entity is associated with or originates from the country specified by the object entity.",
+            "type of work": "The subject entity belongs to the category or genre specified by the object entity.",
+            "occupation": "The subject entity's role or profession is specified by the object entity.",
+            "release year": "The subject entity was released or published in the year specified by the object entity.",
+            "starring": "The subject entity features or includes the person specified by the object entity as a performer or cast member."
+        },
+        "canonicalization_candidates": "[{'genre': np.float32(0.92784274), 'heritage designation': np.float32(0.8713253), 'is a list of': np.float32(0.8637584), 'taxonomic type': np.float32(0.8574447), 'subclass of': np.float32(0.85703325)}, {'publication date': np.float32(0.91488504), 'publisher': np.float32(0.86290145), 'inception': np.float32(0.8258656), 'work period (start)': np.float32(0.8224193), 'record label': np.float32(0.795731)}, {'language used': np.float32(0.905527), 'original language of film or TV show': np.float32(0.9051479), 'language of work or name': np.float32(0.89133906), 'writing language': np.float32(0.87717956), 'writing system': np.float32(0.8446107)}, {}, {}, {}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}, {'cast member': np.float32(0.9130057), 'performer': np.float32(0.82709765), 'present in work': np.float32(0.81958413), 'presenter': np.float32(0.81113625), 'depicts': np.float32(0.8064159)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Pati Patni Aur Tawaif",
+                "genre",
+                "feature film"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "publication date",
+                "1990"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "original language of film or TV show",
+                "Hindi"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "country",
+                "India"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "director",
+                "Rajkumar Kohli"
+            ],
+            [
+                "Rajkumar Kohli",
+                "occupation",
+                "director"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "cast member",
+                "Mithun Chakraborty"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "cast member",
+                "Salma Agha"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "cast member",
+                "Farha Naaz"
+            ],
+            [
+                "Pati Patni Aur Tawaif",
+                "cast member",
+                "Om Prakash"
+            ]
+        ]
+    },
+    {
+        "index": 18,
+        "input_text": "Addio Alexandra is an Italian romantic drama film, released in 1969.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Addio Alexandra",
+                "genre",
+                "romantic drama"
+            ],
+            [
+                "Addio Alexandra",
+                "country of origin",
+                "Italy"
+            ],
+            [
+                "Addio Alexandra",
+                "release year",
+                "1969"
+            ]
+        ],
+        "schema_definition": {
+            "genre": "The subject entity belongs to the genre specified by the object entity.",
+            "release year": "The subject entity was released or made available in the year specified by the object entity.",
+            "country of origin": "The subject entity originates from or is associated with the country specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'publication date': np.float32(0.87075365), 'inception': np.float32(0.82957333), 'work period (start)': np.float32(0.8227658), 'publisher': np.float32(0.80656147), 'start time': np.float32(0.799273)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Addio Alexandra",
+                "genre",
+                "romantic drama"
+            ],
+            [
+                "Addio Alexandra",
+                "country of origin",
+                "Italy"
+            ],
+            [
+                "Addio Alexandra",
+                "publication date",
+                "1969"
+            ]
+        ]
+    },
+    {
+        "index": 19,
+        "input_text": "Andri Steinn Gu\u00f0j\u00f3nsson (born March 12, 1979, in Reykjav\u00edk, Iceland) is an Icelandic film editor.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "date of birth",
+                "March 12, 1979"
+            ],
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "place of birth",
+                "Reykjav\u00edk"
+            ],
+            [
+                "Reykjav\u00edk",
+                "country",
+                "Iceland"
+            ],
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "occupation",
+                "film editor"
+            ],
+            [
+                "Iceland",
+                "country",
+                "Iceland"
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "country": "The subject entity is located in or associated with the country specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "date of birth",
+                "March 12, 1979"
+            ],
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "place of birth",
+                "Reykjav\u00edk"
+            ],
+            [
+                "Reykjav\u00edk",
+                "country",
+                "Iceland"
+            ],
+            [
+                "Andri Steinn Gu\u00f0j\u00f3nsson",
+                "occupation",
+                "film editor"
+            ],
+            [
+                "Iceland",
+                "country",
+                "Iceland"
+            ]
+        ]
+    },
+    {
+        "index": 20,
+        "input_text": "The Order of Merit of the Bavarian Crown () was an order of merit of the Kingdom of Bavaria established by King Maximilian Joseph I on 19 March 1808.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Order of Merit of the Bavarian Crown",
+                "type of",
+                "order of merit"
+            ],
+            [
+                "Order of Merit of the Bavarian Crown",
+                "belonged to",
+                "Kingdom of Bavaria"
+            ],
+            [
+                "Order of Merit of the Bavarian Crown",
+                "established by",
+                "King Maximilian Joseph I"
+            ],
+            [
+                "King Maximilian Joseph I",
+                "date of establishment",
+                "19 March 1808"
+            ]
+        ],
+        "schema_definition": {
+            "established by": "The subject entity was created or founded by the person or entity specified by the object entity.",
+            "belonged to": "The subject entity was a part of or associated with the organization, group, or entity specified by the object entity.",
+            "type of": "The subject entity is a specific instance or example of the category or class specified by the object entity.",
+            "date of establishment": "The subject entity was founded or came into existence on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'instance of': np.float32(0.9078649), 'subclass of': np.float32(0.86438656), 'facet of': np.float32(0.84117967), 'heritage designation': np.float32(0.82389337), 'taxonomic type': np.float32(0.8034518)}, {'member of': np.float32(0.8721129), 'relative': np.float32(0.8486935), 'organizer': np.float32(0.83920026), 'interested in': np.float32(0.8364152), 'part of': np.float32(0.83578527)}, {'founded by': np.float32(0.9230215), 'creator': np.float32(0.8919196), 'developer': np.float32(0.87406176), 'performer': np.float32(0.85323167), 'organizer': np.float32(0.85276353)}, {'inception': np.float32(0.8884843), 'start time': np.float32(0.86889374), 'work period (start)': np.float32(0.8528216), 'founded by': np.float32(0.84510064), 'date of birth': np.float32(0.8384342)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Order of Merit of the Bavarian Crown",
+                "instance of",
+                "order of merit"
+            ],
+            [
+                "Order of Merit of the Bavarian Crown",
+                "part of",
+                "Kingdom of Bavaria"
+            ],
+            [
+                "Order of Merit of the Bavarian Crown",
+                "founded by",
+                "King Maximilian Joseph I"
+            ],
+            null
+        ]
+    },
+    {
+        "index": 21,
+        "input_text": "Mohamed Yaghni (born February 22, 1988 in Tiaret) is an Algerian footballer.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Mohamed Yaghni",
+                "date of birth",
+                "February 22, 1988"
+            ],
+            [
+                "Mohamed Yaghni",
+                "place of birth",
+                "Tiaret"
+            ],
+            [
+                "Mohamed Yaghni",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Mohamed Yaghni",
+                "nationality",
+                "Algerian"
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "nationality": "The subject entity's national identity or citizenship is specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {'country of citizenship': np.float32(0.90250754), 'country of origin': np.float32(0.8349761), 'heritage designation': np.float32(0.8090229), 'country': np.float32(0.80218434), 'ethnic group': np.float32(0.80104494)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Mohamed Yaghni",
+                "date of birth",
+                "February 22, 1988"
+            ],
+            [
+                "Mohamed Yaghni",
+                "place of birth",
+                "Tiaret"
+            ],
+            [
+                "Mohamed Yaghni",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Mohamed Yaghni",
+                "country of citizenship",
+                "Algerian"
+            ]
+        ]
+    },
+    {
+        "index": 22,
+        "input_text": "Marjanu Vella (1927\u2001E988) was a poet born in Tas-Sliema, Malta on 14 December 1927.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Marjanu Vella",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Marjanu Vella",
+                "date of birth",
+                "14 December 1927"
+            ],
+            [
+                "Marjanu Vella",
+                "place of birth",
+                "Tas-Sliema"
+            ],
+            [
+                "Tas-Sliema",
+                "located in",
+                "Malta"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated in the location specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {'location': np.float32(0.93506306), 'residence': np.float32(0.89601445), 'located in the administrative territorial entity': np.float32(0.88228726), 'country': np.float32(0.8742806), 'located in present-day administrative territorial entity': np.float32(0.87237775)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Marjanu Vella",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Marjanu Vella",
+                "date of birth",
+                "14 December 1927"
+            ],
+            [
+                "Marjanu Vella",
+                "place of birth",
+                "Tas-Sliema"
+            ],
+            [
+                "Tas-Sliema",
+                "location",
+                "Malta"
+            ]
+        ]
+    },
+    {
+        "index": 23,
+        "input_text": "Daniel Deribe Gebremichael (Amharic: \u12f3\u1295\u12a4\u1201E\u12f0\u122d\u1264), born 25 March 1983, is an Ethiopian footballer, who currently plays for Hawassa City S.C..\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Daniel Deribe Gebremichael",
+                "date of birth",
+                "25 March 1983"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "nationality",
+                "Ethiopian"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "current club",
+                "Hawassa City S.C."
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "nationality": "The subject entity has the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "current club": "The subject entity is currently associated with or plays for the club specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {'country of citizenship': np.float32(0.9012345), 'country of origin': np.float32(0.87378323), 'ethnic group': np.float32(0.842993), 'country': np.float32(0.8304597), 'place of birth': np.float32(0.82975495)}, {}, {'participating team': np.float32(0.8183426), 'league': np.float32(0.80426705), 'member of sports team': np.float32(0.80226994), 'sport': np.float32(0.7956506), 'member of': np.float32(0.79122025)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Daniel Deribe Gebremichael",
+                "date of birth",
+                "25 March 1983"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "country of citizenship",
+                "Ethiopian"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Daniel Deribe Gebremichael",
+                "participating team",
+                "Hawassa City S.C."
+            ]
+        ]
+    },
+    {
+        "index": 24,
+        "input_text": "Michael Linden (born 30 July 1948 in Simmern/Hunsr\u00fcck in Rheinland-Pfalz) is a German psychiatrist and professor of psychiatry, psychosomatic medicine and psychotherapy in the Charit\u00e9 University Hospital in Berlin.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Michael Linden",
+                "date of birth",
+                "30 July 1948"
+            ],
+            [
+                "Michael Linden",
+                "place of birth",
+                "Simmern/Hunsr\u00fcck"
+            ],
+            [
+                "Simmern/Hunsr\u00fcck",
+                "located in the administrative territorial entity",
+                "Rheinland-Pfalz"
+            ],
+            [
+                "Michael Linden",
+                "occupation",
+                "psychiatrist"
+            ],
+            [
+                "Michael Linden",
+                "title",
+                "professor"
+            ],
+            [
+                "Michael Linden",
+                "specializes in",
+                "psychiatry"
+            ],
+            [
+                "Michael Linden",
+                "specializes in",
+                "psychosomatic medicine"
+            ],
+            [
+                "Michael Linden",
+                "specializes in",
+                "psychotherapy"
+            ],
+            [
+                "Michael Linden",
+                "employed at",
+                "Charit\u00e9 University Hospital"
+            ],
+            [
+                "Charit\u00e9 University Hospital",
+                "located in",
+                "Berlin"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical or administrative area specified by the object entity.",
+            "employed at": "The subject entity works at the organization or institution specified by the object entity.",
+            "located in the administrative territorial entity": "The subject entity is situated within the administrative region or territory specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "occupation": "The subject entity's profession or job role is specified by the object entity.",
+            "title": "The subject entity holds the position or academic title specified by the object entity.",
+            "specializes in": "The subject entity has expertise or focuses on the field or subject specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {'position held': np.float32(0.86268675), 'officeholder': np.float32(0.85338163), 'office held by head of the organization': np.float32(0.8177396), 'chairperson': np.float32(0.79526174), 'heritage designation': np.float32(0.79191554)}, {'field of this occupation': np.float32(0.84006107), 'main subject': np.float32(0.8333032), 'practiced by': np.float32(0.82482296), 'field of work': np.float32(0.8162219), 'studied by': np.float32(0.8029828)}, {'field of this occupation': np.float32(0.84006107), 'main subject': np.float32(0.8333032), 'practiced by': np.float32(0.82482296), 'field of work': np.float32(0.8162219), 'studied by': np.float32(0.8029828)}, {'field of this occupation': np.float32(0.84006107), 'main subject': np.float32(0.8333032), 'practiced by': np.float32(0.82482296), 'field of work': np.float32(0.8162219), 'studied by': np.float32(0.8029828)}, {'employer': np.float32(0.8923104), 'field of this occupation': np.float32(0.86945283), 'work location': np.float32(0.86662424), 'occupation': np.float32(0.86301947), 'field of work': np.float32(0.8475852)}, {'located in the administrative territorial entity': np.float32(0.9127656), 'located in present-day administrative territorial entity': np.float32(0.9004101), 'location': np.float32(0.88581514), 'contains administrative territorial entity': np.float32(0.86850005), 'country': np.float32(0.8604753)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Michael Linden",
+                "date of birth",
+                "30 July 1948"
+            ],
+            [
+                "Michael Linden",
+                "place of birth",
+                "Simmern/Hunsr\u00fcck"
+            ],
+            [
+                "Simmern/Hunsr\u00fcck",
+                "located in the administrative territorial entity",
+                "Rheinland-Pfalz"
+            ],
+            [
+                "Michael Linden",
+                "occupation",
+                "psychiatrist"
+            ],
+            [
+                "Michael Linden",
+                "position held",
+                "professor"
+            ],
+            [
+                "Michael Linden",
+                "main subject",
+                "psychiatry"
+            ],
+            [
+                "Michael Linden",
+                "main subject",
+                "psychosomatic medicine"
+            ],
+            [
+                "Michael Linden",
+                "main subject",
+                "psychotherapy"
+            ],
+            [
+                "Michael Linden",
+                "field of this occupation",
+                "Charit\u00e9 University Hospital"
+            ],
+            [
+                "Charit\u00e9 University Hospital",
+                "location",
+                "Berlin"
+            ]
+        ]
+    },
+    {
+        "index": 25,
+        "input_text": "Konji\u0161ka Vas (; ) is a settlement in the Municipality of Slovenske Konjice in eastern Slovenia.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Konji\u0161ka Vas",
+                "located in the administrative territorial entity",
+                "Municipality of Slovenske Konjice"
+            ],
+            [
+                "Municipality of Slovenske Konjice",
+                "contains settlement",
+                "Konji\u0161ka Vas"
+            ],
+            [
+                "Municipality of Slovenske Konjice",
+                "country",
+                "Slovenia"
+            ],
+            [
+                "Slovenia",
+                "contains administrative territorial entity",
+                "Municipality of Slovenske Konjice"
+            ]
+        ],
+        "schema_definition": {
+            "located in the administrative territorial entity": "The subject entity is situated within the boundaries of the object entity, which is an administrative division.",
+            "contains settlement": "The subject entity includes or encompasses the settlement specified by the object entity.",
+            "country": "The subject entity is located within the country specified by the object entity.",
+            "contains administrative territorial entity": "The subject entity comprises or includes the administrative territorial entity specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Konji\u0161ka Vas",
+                "located in the administrative territorial entity",
+                "Municipality of Slovenske Konjice"
+            ],
+            [
+                "Municipality of Slovenske Konjice",
+                "contains settlement",
+                "Konji\u0161ka Vas"
+            ],
+            [
+                "Municipality of Slovenske Konjice",
+                "country",
+                "Slovenia"
+            ],
+            [
+                "Slovenia",
+                "contains administrative territorial entity",
+                "Municipality of Slovenske Konjice"
+            ]
+        ]
+    },
+    {
+        "index": 26,
+        "input_text": "Matea Samard\u017ei\u0101E(born 17 January 1995 in Split, Croatia) is a retired Croatian swimmer.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Matea Samard\u017ei\u0101E",
+                "date of birth",
+                "17 January 1995"
+            ],
+            [
+                "Matea Samard\u017ei\u0101E",
+                "place of birth",
+                "Split"
+            ],
+            [
+                "Split",
+                "country",
+                "Croatia"
+            ],
+            [
+                "Matea Samard\u017ei\u0101E",
+                "occupation",
+                "swimmer"
+            ],
+            [
+                "Matea Samard\u017ei\u0101E",
+                "status",
+                "retired"
+            ],
+            [
+                "Croatia",
+                "nationality",
+                "Croatian"
+            ]
+        ],
+        "schema_definition": {
+            "status": "The subject entity has the specified status or condition.",
+            "country": "The subject entity is located in or associated with the country specified by the object entity.",
+            "nationality": "The subject entity's national identity or citizenship is represented by the specified nationality.",
+            "occupation": "The subject entity's profession or role is described by the specified occupation.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {'heritage designation': np.float32(0.8471515), 'relative': np.float32(0.80842483), 'subclass of': np.float32(0.8045959), 'has part': np.float32(0.803465), 'instance of': np.float32(0.80184096)}, {'country of citizenship': np.float32(0.8695111), 'country of origin': np.float32(0.7995523), 'ethnic group': np.float32(0.78742015), 'country for sport': np.float32(0.7681916), 'heritage designation': np.float32(0.7672112)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Matea Samard\u017ei\u0101E",
+                "date of birth",
+                "17 January 1995"
+            ],
+            [
+                "Matea Samard\u017ei\u0101E",
+                "place of birth",
+                "Split"
+            ],
+            [
+                "Split",
+                "country",
+                "Croatia"
+            ],
+            [
+                "Matea Samard\u017ei\u0101E",
+                "occupation",
+                "swimmer"
+            ],
+            null,
+            [
+                "Croatia",
+                "country of citizenship",
+                "Croatian"
+            ]
+        ]
+    },
+    {
+        "index": 27,
+        "input_text": "Kirill Shreitor (; ; born 6 August 1986) is a Belarusian footballer, who plays for Baranovichi.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Kirill Shreitor",
+                "date of birth",
+                "6 August 1986"
+            ],
+            [
+                "Kirill Shreitor",
+                "nationality",
+                "Belarusian"
+            ],
+            [
+                "Kirill Shreitor",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Kirill Shreitor",
+                "plays for",
+                "Baranovichi"
+            ]
+        ],
+        "schema_definition": {
+            "plays for": "The subject entity is associated with the team, club, or organization specified by the object entity, indicating the entity the subject is currently part of or representing.",
+            "occupation": "The subject entity's professional role or job is specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "nationality": "The subject entity's national identity or citizenship is specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {'country of citizenship': np.float32(0.90250754), 'country of origin': np.float32(0.8349761), 'heritage designation': np.float32(0.8090229), 'country': np.float32(0.80218434), 'ethnic group': np.float32(0.80104494)}, {}, {'participating team': np.float32(0.8650478), 'member of': np.float32(0.83461374), 'league': np.float32(0.8162198), 'season of club or team': np.float32(0.8042218), 'allegiance': np.float32(0.8034158)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Kirill Shreitor",
+                "date of birth",
+                "6 August 1986"
+            ],
+            [
+                "Kirill Shreitor",
+                "country of citizenship",
+                "Belarusian"
+            ],
+            [
+                "Kirill Shreitor",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Kirill Shreitor",
+                "participating team",
+                "Baranovichi"
+            ]
+        ]
+    },
+    {
+        "index": 28,
+        "input_text": "Macaco Ti\u00e3o (\"Ti\u00e3o the Monkey\") (January 16, 1963 in Rio de Janeiro \u2001EDecember 23, 1996 in Rio de Janeiro) was a chimpanzee of the Rio de Janeiro Zoological Garden who was very popular with children and visitors.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Macaco Ti\u00e3o",
+                "date of birth",
+                "January 16, 1963"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "place of birth",
+                "Rio de Janeiro"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "date of death",
+                "December 23, 1996"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "place of death",
+                "Rio de Janeiro"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "species",
+                "chimpanzee"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "located in",
+                "Rio de Janeiro Zoological Garden"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "popularity with",
+                "children"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "popularity with",
+                "visitors"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "located in": "The subject entity is situated within or at the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "popularity with": "The subject entity is well-liked or favored by the group or individual specified by the object entity.",
+            "species": "The subject entity belongs to the species specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {'taxonomic type': np.float32(0.9069967), 'family': np.float32(0.86635494), 'subclass of': np.float32(0.8620466), 'heritage designation': np.float32(0.860418), 'relative': np.float32(0.85040355)}, {'location': np.float32(0.91462094), 'residence': np.float32(0.8760605), 'occupant': np.float32(0.860057), 'located in the administrative territorial entity': np.float32(0.85928553), 'located in present-day administrative territorial entity': np.float32(0.85259485)}, {'allegiance': np.float32(0.7522092), 'member of': np.float32(0.74002683), 'interested in': np.float32(0.7367164), 'relative': np.float32(0.73328537), 'named after': np.float32(0.72794247)}, {'allegiance': np.float32(0.7522092), 'member of': np.float32(0.74002683), 'interested in': np.float32(0.7367164), 'relative': np.float32(0.73328537), 'named after': np.float32(0.72794247)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Macaco Ti\u00e3o",
+                "date of birth",
+                "January 16, 1963"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "place of birth",
+                "Rio de Janeiro"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "date of death",
+                "December 23, 1996"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "place of death",
+                "Rio de Janeiro"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "taxonomic type",
+                "chimpanzee"
+            ],
+            [
+                "Macaco Ti\u00e3o",
+                "location",
+                "Rio de Janeiro Zoological Garden"
+            ],
+            null,
+            null
+        ]
+    },
+    {
+        "index": 29,
+        "input_text": "Niculae M. Popescu (February 10, 1881\u2013February 11, 1963) was a Romanian theologian, historian and priest of the Romanian Orthodox Church.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Niculae M. Popescu",
+                "date of birth",
+                "February 10, 1881"
+            ],
+            [
+                "Niculae M. Popescu",
+                "date of death",
+                "February 11, 1963"
+            ],
+            [
+                "Niculae M. Popescu",
+                "profession",
+                "theologian"
+            ],
+            [
+                "Niculae M. Popescu",
+                "profession",
+                "historian"
+            ],
+            [
+                "Niculae M. Popescu",
+                "occupation",
+                "priest"
+            ],
+            [
+                "Niculae M. Popescu",
+                "affiliation",
+                "Romanian Orthodox Church"
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "affiliation": "The subject entity is associated with or belongs to the organization or group specified by the object entity.",
+            "occupation": "The subject entity holds or performs the role or job specified by the object entity.",
+            "profession": "The subject entity is recognized as or works in the field or profession specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'field of this occupation': np.float32(0.9012196), 'occupation': np.float32(0.86974216), 'field of work': np.float32(0.8638825), 'notable work': np.float32(0.8498109), 'practiced by': np.float32(0.8420583)}, {'field of this occupation': np.float32(0.9012196), 'occupation': np.float32(0.86974216), 'field of work': np.float32(0.8638825), 'notable work': np.float32(0.8498109), 'practiced by': np.float32(0.8420583)}, {}, {'member of': np.float32(0.90783757), 'part of': np.float32(0.8636377), 'allegiance': np.float32(0.8621464), 'relative': np.float32(0.8550391), 'interested in': np.float32(0.8493775)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Niculae M. Popescu",
+                "date of birth",
+                "February 10, 1881"
+            ],
+            [
+                "Niculae M. Popescu",
+                "date of death",
+                "February 11, 1963"
+            ],
+            [
+                "Niculae M. Popescu",
+                "occupation",
+                "theologian"
+            ],
+            [
+                "Niculae M. Popescu",
+                "occupation",
+                "historian"
+            ],
+            [
+                "Niculae M. Popescu",
+                "occupation",
+                "priest"
+            ],
+            [
+                "Niculae M. Popescu",
+                "member of",
+                "Romanian Orthodox Church"
+            ]
+        ]
+    },
+    {
+        "index": 30,
+        "input_text": "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities is a UNESCO World Heritage Site located in south Iraq.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+                "type of",
+                "UNESCO World Heritage Site"
+            ],
+            [
+                "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+                "located in",
+                "south Iraq"
+            ]
+        ],
+        "schema_definition": {
+            "type of": "The subject entity belongs to or is classified as the category or type specified by the object entity.",
+            "located in": "The subject entity is situated within or at the geographical location specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'heritage designation': np.float32(0.8932967), 'taxonomic type': np.float32(0.87731874), 'subclass of': np.float32(0.876002), 'instance of': np.float32(0.87028223), 'is a list of': np.float32(0.8606672)}, {'location': np.float32(0.91130036), 'located in the administrative territorial entity': np.float32(0.87742436), 'residence': np.float32(0.8737984), 'located in present-day administrative territorial entity': np.float32(0.8725474), 'country': np.float32(0.8600215)}]",
+        "schema_canonicalizaiton": [
+            [
+                "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+                "instance of",
+                "UNESCO World Heritage Site"
+            ],
+            [
+                "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+                "location",
+                "south Iraq"
+            ]
+        ]
+    },
+    {
+        "index": 31,
+        "input_text": "Sam Cross (born 26 August 1992) is a Welsh rugby union player who plays for Wales and club rugby for the Ospreys as a flanker.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Sam Cross",
+                "date of birth",
+                "26 August 1992"
+            ],
+            [
+                "Sam Cross",
+                "nationality",
+                "Welsh"
+            ],
+            [
+                "Sam Cross",
+                "occupation",
+                "rugby union player"
+            ],
+            [
+                "Sam Cross",
+                "plays for",
+                "Wales"
+            ],
+            [
+                "Sam Cross",
+                "plays club rugby for",
+                "Ospreys"
+            ],
+            [
+                "Sam Cross",
+                "position",
+                "flanker"
+            ]
+        ],
+        "schema_definition": {
+            "plays club rugby for": "The subject entity participates in club rugby representing the object entity.",
+            "nationality": "The subject entity has the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "position": "The subject entity plays the specified position or role within a team or activity.",
+            "plays for": "The subject entity is a member of or represents the team or organization specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {'country of citizenship': np.float32(0.9012345), 'country of origin': np.float32(0.87378323), 'ethnic group': np.float32(0.842993), 'country': np.float32(0.8304597), 'place of birth': np.float32(0.82975495)}, {}, {'participating team': np.float32(0.908323), 'member of': np.float32(0.8964351), 'member of sports team': np.float32(0.8610568), 'league': np.float32(0.8513305), 'is a list of': np.float32(0.8393103)}, {'season of club or team': np.float32(0.74108744), 'member of sports team': np.float32(0.7383121), 'participating team': np.float32(0.7354256), 'league': np.float32(0.7286282), 'sport': np.float32(0.7253032)}, {'position played on team / speciality': np.float32(0.8971975), 'participating team': np.float32(0.8557639), 'member of sports team': np.float32(0.837072), 'sport': np.float32(0.8132354), 'member of': np.float32(0.8044328)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Sam Cross",
+                "date of birth",
+                "26 August 1992"
+            ],
+            [
+                "Sam Cross",
+                "country of citizenship",
+                "Welsh"
+            ],
+            [
+                "Sam Cross",
+                "occupation",
+                "rugby union player"
+            ],
+            [
+                "Sam Cross",
+                "member of",
+                "Wales"
+            ],
+            [
+                "Sam Cross",
+                "participating team",
+                "Ospreys"
+            ],
+            [
+                "Sam Cross",
+                "position played on team / speciality",
+                "flanker"
+            ]
+        ]
+    },
+    {
+        "index": 32,
+        "input_text": "Sergey Yakshin (born May 9, 1968 in Astana) is a Kazakhstani sport shooter.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Sergey Yakshin",
+                "date of birth",
+                "May 9, 1968"
+            ],
+            [
+                "Sergey Yakshin",
+                "place of birth",
+                "Astana"
+            ],
+            [
+                "Sergey Yakshin",
+                "occupation",
+                "sport shooter"
+            ],
+            [
+                "Astana",
+                "country",
+                "Kazakhstan"
+            ],
+            [
+                "Kazakhstan",
+                "contains administrative territorial entity",
+                "Astana"
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "occupation": "The subject entity is engaged in the activity or profession specified by the object entity.",
+            "country": "The location or entity specified by the subject entity is situated within or associated with the country specified by the object entity.",
+            "contains administrative territorial entity": "The subject entity includes or encompasses the administrative territorial entity specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Sergey Yakshin",
+                "date of birth",
+                "May 9, 1968"
+            ],
+            [
+                "Sergey Yakshin",
+                "place of birth",
+                "Astana"
+            ],
+            [
+                "Sergey Yakshin",
+                "occupation",
+                "sport shooter"
+            ],
+            [
+                "Astana",
+                "country",
+                "Kazakhstan"
+            ],
+            [
+                "Kazakhstan",
+                "contains administrative territorial entity",
+                "Astana"
+            ]
+        ]
+    },
+    {
+        "index": 33,
+        "input_text": "The Ichabods played their home games on Foster Field in Yager Stadium at Moore Bowl in Topeka, Kansas, as they have done since 1928.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "The Ichabods",
+                "played their home games on",
+                "Foster Field"
+            ],
+            [
+                "Foster Field",
+                "located in",
+                "Yager Stadium"
+            ],
+            [
+                "Yager Stadium",
+                "located at",
+                "Moore Bowl"
+            ],
+            [
+                "Moore Bowl",
+                "located in",
+                "Topeka"
+            ],
+            [
+                "Topeka",
+                "located in",
+                "Kansas"
+            ],
+            [
+                "The Ichabods",
+                "started playing at",
+                "1928"
+            ]
+        ],
+        "schema_definition": {
+            "started playing at": "The subject entity began participating or performing at the location specified by the object entity.",
+            "located at": "The subject entity is situated at the location specified by the object entity.",
+            "played their home games on": "The subject entity hosts or conducts its home games at the location specified by the object entity.",
+            "located in": "The subject entity is geographically situated within the boundaries of the location specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'home venue': np.float32(0.8461689), 'residence': np.float32(0.7661159), 'location': np.float32(0.7603742), 'headquarters location': np.float32(0.7409501), 'league system': np.float32(0.7406091)}, {'location': np.float32(0.88852334), 'located in the administrative territorial entity': np.float32(0.884928), 'located in present-day administrative territorial entity': np.float32(0.87911355), 'residence': np.float32(0.85965544), 'country': np.float32(0.85866994)}, {'location': np.float32(0.92987454), 'residence': np.float32(0.8908882), 'located in the administrative territorial entity': np.float32(0.87122), 'located on terrain feature': np.float32(0.8684505), 'located in present-day administrative territorial entity': np.float32(0.8629067)}, {'location': np.float32(0.88852334), 'located in the administrative territorial entity': np.float32(0.884928), 'located in present-day administrative territorial entity': np.float32(0.87911355), 'residence': np.float32(0.85965544), 'country': np.float32(0.85866994)}, {'location': np.float32(0.88852334), 'located in the administrative territorial entity': np.float32(0.884928), 'located in present-day administrative territorial entity': np.float32(0.87911355), 'residence': np.float32(0.85965544), 'country': np.float32(0.85866994)}, {'participant in': np.float32(0.82553434), 'participant': np.float32(0.8219088), 'start point': np.float32(0.7950778), 'start time': np.float32(0.7801397), 'location of formation': np.float32(0.77629936)}]",
+        "schema_canonicalizaiton": [
+            [
+                "The Ichabods",
+                "home venue",
+                "Foster Field"
+            ],
+            [
+                "Foster Field",
+                "location",
+                "Yager Stadium"
+            ],
+            [
+                "Yager Stadium",
+                "location",
+                "Moore Bowl"
+            ],
+            [
+                "Moore Bowl",
+                "location",
+                "Topeka"
+            ],
+            [
+                "Topeka",
+                "location",
+                "Kansas"
+            ],
+            [
+                "The Ichabods",
+                "start time",
+                "1928"
+            ]
+        ]
+    },
+    {
+        "index": 34,
+        "input_text": "Blam! Machinehead (released in the US as Machine Head) is a first-person shooter developed by Core Design and published by Virgin Interactive and Eidos Interactive, released for Sega Saturn, MS-DOS, and PlayStation in 1996.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Blam! Machinehead",
+                "alternative title",
+                "Machine Head"
+            ],
+            [
+                "Blam! Machinehead",
+                "genre",
+                "first-person shooter"
+            ],
+            [
+                "Blam! Machinehead",
+                "developer",
+                "Core Design"
+            ],
+            [
+                "Blam! Machinehead",
+                "publisher",
+                "Virgin Interactive"
+            ],
+            [
+                "Blam! Machinehead",
+                "publisher",
+                "Eidos Interactive"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "Sega Saturn"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "MS-DOS"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "PlayStation"
+            ],
+            [
+                "Blam! Machinehead",
+                "release year",
+                "1996"
+            ]
+        ],
+        "schema_definition": {
+            "alternative title": "The subject entity is also known by the title specified by the object entity.",
+            "genre": "The subject entity belongs to the genre specified by the object entity.",
+            "developer": "The subject entity was created or developed by the person or organization specified by the object entity.",
+            "publisher": "The subject entity was published or distributed by the person or organization specified by the object entity.",
+            "platform": "The subject entity is available or compatible on the platform specified by the object entity.",
+            "release year": "The subject entity was released or made available in the year specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'named after': np.float32(0.868116), 'heritage designation': np.float32(0.83747375), 'notable work': np.float32(0.8239948), 'relative': np.float32(0.82215846), 'said to be the same as': np.float32(0.8183993)}, {}, {}, {}, {}, {}, {}, {}, {'publication date': np.float32(0.87075365), 'inception': np.float32(0.82957333), 'work period (start)': np.float32(0.8227658), 'publisher': np.float32(0.80656147), 'start time': np.float32(0.799273)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Blam! Machinehead",
+                "said to be the same as",
+                "Machine Head"
+            ],
+            [
+                "Blam! Machinehead",
+                "genre",
+                "first-person shooter"
+            ],
+            [
+                "Blam! Machinehead",
+                "developer",
+                "Core Design"
+            ],
+            [
+                "Blam! Machinehead",
+                "publisher",
+                "Virgin Interactive"
+            ],
+            [
+                "Blam! Machinehead",
+                "publisher",
+                "Eidos Interactive"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "Sega Saturn"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "MS-DOS"
+            ],
+            [
+                "Blam! Machinehead",
+                "platform",
+                "PlayStation"
+            ],
+            [
+                "Blam! Machinehead",
+                "publication date",
+                "1996"
+            ]
+        ]
+    },
+    {
+        "index": 35,
+        "input_text": "She competed in the archery competition at the 2016 Summer Olympics in Rio de Janeiro, finishing in 52nd place in the recurve event.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "She",
+                "participated in",
+                "archery competition"
+            ],
+            [
+                "archery competition",
+                "event at",
+                "2016 Summer Olympics"
+            ],
+            [
+                "2016 Summer Olympics",
+                "location",
+                "Rio de Janeiro"
+            ],
+            [
+                "Rio de Janeiro",
+                "country",
+                "Brazil"
+            ],
+            [
+                "She",
+                "finished in",
+                "52nd place"
+            ],
+            [
+                "52nd place",
+                "in",
+                "recurve event"
+            ]
+        ],
+        "schema_definition": {
+            "event at": "The subject entity is an event that took place at the location or occasion specified by the object entity.",
+            "finished in": "The subject entity achieved or ended up in the position or place specified by the object entity.",
+            "in": "The subject entity is located within or is part of the area, place, or context specified by the object entity.",
+            "country": "The subject entity is situated within or associated with the country specified by the object entity.",
+            "location": "The subject entity is situated in or associated with the place specified by the object entity.",
+            "participated in": "The subject entity took part in or was involved in the event or activity specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'participant in': np.float32(0.91498435), 'participant': np.float32(0.9052838), 'significant event': np.float32(0.85675704), 'has cause': np.float32(0.8228808), 'target': np.float32(0.8152331)}, {'point in time': np.float32(0.836915), 'participant in': np.float32(0.82470006), 'participant': np.float32(0.822925), 'has cause': np.float32(0.81908315), 'significant event': np.float32(0.81344926)}, {}, {}, {'terminus': np.float32(0.8415578), 'location': np.float32(0.8039373), 'position held': np.float32(0.79402304), 'start point': np.float32(0.7873714), 'replaced by': np.float32(0.78426516)}, {'location': np.float32(0.87513745), 'located in the administrative territorial entity': np.float32(0.8427179), 'endemic to': np.float32(0.83859307), 'located in present-day administrative territorial entity': np.float32(0.8365439), 'residence': np.float32(0.83242357)}]",
+        "schema_canonicalizaiton": [
+            [
+                "She",
+                "participant in",
+                "archery competition"
+            ],
+            [
+                "archery competition",
+                "participant in",
+                "2016 Summer Olympics"
+            ],
+            [
+                "2016 Summer Olympics",
+                "location",
+                "Rio de Janeiro"
+            ],
+            [
+                "Rio de Janeiro",
+                "country",
+                "Brazil"
+            ],
+            [
+                "She",
+                "location",
+                "52nd place"
+            ],
+            [
+                "52nd place",
+                "location",
+                "recurve event"
+            ]
+        ]
+    },
+    {
+        "index": 36,
+        "input_text": "The Midnight Drives is a 2007 British comedy-drama film written and directed by Mark Jenkin, which revolves around a divorcee who takes his bored children on a series of mystical, dream-like excursions through the Cornish country-side after initially failing to connect with them.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "The Midnight Drives",
+                "release year",
+                "2007"
+            ],
+            [
+                "The Midnight Drives",
+                "country of origin",
+                "Britain"
+            ],
+            [
+                "The Midnight Drives",
+                "genre",
+                "comedy-drama"
+            ],
+            [
+                "The Midnight Drives",
+                "written by",
+                "Mark Jenkin"
+            ],
+            [
+                "The Midnight Drives",
+                "directed by",
+                "Mark Jenkin"
+            ],
+            [
+                "divorcee",
+                "characteristic",
+                "takes his children"
+            ],
+            [
+                "children",
+                "attribute",
+                "bored"
+            ],
+            [
+                "children",
+                "participate in",
+                "mystical, dream-like excursions"
+            ],
+            [
+                "excursions",
+                "location",
+                "Cornish countryside"
+            ],
+            [
+                "excursions",
+                "type",
+                "series of excursions"
+            ],
+            [
+                "initially",
+                "context",
+                "failing to connect with children"
+            ]
+        ],
+        "schema_definition": {
+            "release year": "The subject entity was released or came out in the year specified by the object entity.",
+            "country of origin": "The subject entity originates from or is associated with the country specified by the object entity.",
+            "genre": "The subject entity belongs to the genre or category specified by the object entity.",
+            "written by": "The subject entity was created or authored by the person or entity specified by the object entity.",
+            "directed by": "The subject entity was overseen or guided by the person or entity specified by the object entity during its creation.",
+            "participate in": "The subject entity takes part in or is involved in the activity or event specified by the object entity.",
+            "attribute": "The subject entity possesses or has the characteristic or quality specified by the object entity.",
+            "location": "The subject entity is situated in or associated with the place specified by the object entity.",
+            "type": "The subject entity is a specific kind or category represented by the object entity.",
+            "context": "The subject entity occurs or exists within the particular situation or background specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'publication date': np.float32(0.8817315), 'inception': np.float32(0.83100575), 'work period (start)': np.float32(0.8222362), 'publisher': np.float32(0.82128865), 'start time': np.float32(0.8001132)}, {}, {}, {'author': np.float32(0.93662924), 'creator': np.float32(0.92904353), 'performer': np.float32(0.91701704), 'screenwriter': np.float32(0.90930074), 'developer': np.float32(0.90520257)}, {'creator': np.float32(0.85173035), 'founded by': np.float32(0.8485484), 'developer': np.float32(0.84241664), 'performer': np.float32(0.82058376), 'director': np.float32(0.81765383)}, {}, {'has part': np.float32(0.8372547), 'heritage designation': np.float32(0.8304367), 'instance of': np.float32(0.82453954), 'contains': np.float32(0.82138085), 'facet of': np.float32(0.8188136)}, {'participant in': np.float32(0.88992), 'participant': np.float32(0.8832372), 'target': np.float32(0.8455263), 'significant event': np.float32(0.8297797), 'has cause': np.float32(0.80709314)}, {}, {'subclass of': np.float32(0.89442354), 'instance of': np.float32(0.89056945), 'facet of': np.float32(0.8891439), 'heritage designation': np.float32(0.88352144), 'depicts': np.float32(0.8654083)}, {'instance of': np.float32(0.8154811), 'target': np.float32(0.81234443), 'subclass of': np.float32(0.8029095), 'main subject': np.float32(0.8028534), 'facet of': np.float32(0.80121136)}]",
+        "schema_canonicalizaiton": [
+            [
+                "The Midnight Drives",
+                "publication date",
+                "2007"
+            ],
+            [
+                "The Midnight Drives",
+                "country of origin",
+                "Britain"
+            ],
+            [
+                "The Midnight Drives",
+                "genre",
+                "comedy-drama"
+            ],
+            [
+                "The Midnight Drives",
+                "screenwriter",
+                "Mark Jenkin"
+            ],
+            [
+                "The Midnight Drives",
+                "director",
+                "Mark Jenkin"
+            ],
+            null,
+            null,
+            [
+                "children",
+                "participant in",
+                "mystical, dream-like excursions"
+            ],
+            [
+                "excursions",
+                "location",
+                "Cornish countryside"
+            ],
+            [
+                "excursions",
+                "instance of",
+                "series of excursions"
+            ],
+            null
+        ]
+    },
+    {
+        "index": 37,
+        "input_text": "Wara Wara is a 1930 Bolivian feature film, directed by Jos\u00e9 Mar\u00eda Velasco Maidana, combining historical drama and romance.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Wara Wara",
+                "release year",
+                "1930"
+            ],
+            [
+                "Wara Wara",
+                "country of origin",
+                "Bolivia"
+            ],
+            [
+                "Wara Wara",
+                "genre",
+                "feature film"
+            ],
+            [
+                "Wara Wara",
+                "director",
+                "Jos\u00e9 Mar\u00eda Velasco Maidana"
+            ],
+            [
+                "Jos\u00e9 Mar\u00eda Velasco Maidana",
+                "profession",
+                "film director"
+            ],
+            [
+                "Wara Wara",
+                "combines",
+                "historical drama"
+            ],
+            [
+                "Wara Wara",
+                "combines",
+                "romance"
+            ]
+        ],
+        "schema_definition": {
+            "genre": "The subject entity belongs to the genre specified by the object entity.",
+            "director": "The subject entity was directed by the person or entity specified by the object entity.",
+            "combines": "The subject entity includes or integrates the elements or aspects specified by the object entities.",
+            "profession": "The subject entity is associated with the profession or role specified by the object entity.",
+            "release year": "The subject entity was released or came out in the year specified by the object entity.",
+            "country of origin": "The subject entity originates from or is associated with the country specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'publication date': np.float32(0.8817315), 'inception': np.float32(0.83100575), 'work period (start)': np.float32(0.8222362), 'publisher': np.float32(0.82128865), 'start time': np.float32(0.8001132)}, {}, {}, {}, {'occupation': np.float32(0.86445916), 'field of this occupation': np.float32(0.8621452), 'relative': np.float32(0.8420624), 'practiced by': np.float32(0.83656347), 'interested in': np.float32(0.83408695)}, {'contains': np.float32(0.8434784), 'facet of': np.float32(0.79073274), 'characters': np.float32(0.79011935), 'collection': np.float32(0.7771467), 'main subject': np.float32(0.7704091)}, {'contains': np.float32(0.8434784), 'facet of': np.float32(0.79073274), 'characters': np.float32(0.79011935), 'collection': np.float32(0.7771467), 'main subject': np.float32(0.7704091)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Wara Wara",
+                "publication date",
+                "1930"
+            ],
+            [
+                "Wara Wara",
+                "country of origin",
+                "Bolivia"
+            ],
+            [
+                "Wara Wara",
+                "genre",
+                "feature film"
+            ],
+            [
+                "Wara Wara",
+                "director",
+                "Jos\u00e9 Mar\u00eda Velasco Maidana"
+            ],
+            [
+                "Jos\u00e9 Mar\u00eda Velasco Maidana",
+                "occupation",
+                "film director"
+            ],
+            [
+                "Wara Wara",
+                "contains",
+                "historical drama"
+            ],
+            [
+                "Wara Wara",
+                "contains",
+                "romance"
+            ]
+        ]
+    },
+    {
+        "index": 38,
+        "input_text": "Wingfield Cromwell, 2nd Earl of Ardglass, DCL, (12 September 1624 \u2001E3 October 1668) was an English nobleman, son of Thomas Cromwell, 1st Earl of Ardglass and Elizabeth Meverell.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Wingfield Cromwell",
+                "title",
+                "2nd Earl of Ardglass"
+            ],
+            [
+                "Wingfield Cromwell",
+                "date of birth",
+                "12 September 1624"
+            ],
+            [
+                "Wingfield Cromwell",
+                "date of death",
+                "3 October 1668"
+            ],
+            [
+                "Wingfield Cromwell",
+                "occupation",
+                "English nobleman"
+            ],
+            [
+                "Wingfield Cromwell",
+                "child of",
+                "Thomas Cromwell"
+            ],
+            [
+                "Thomas Cromwell",
+                "title",
+                "1st Earl of Ardglass"
+            ],
+            [
+                "Wingfield Cromwell",
+                "child of",
+                "Elizabeth Meverell"
+            ]
+        ],
+        "schema_definition": {
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "child of": "The subject entity is a child or descendant of the person or entity specified by the object entity.",
+            "occupation": "The subject entity has the profession or role specified by the object entity.",
+            "title": "The subject entity holds or is associated with the title specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'interested in': np.float32(0.8502883), 'relative': np.float32(0.8494607), 'owner of': np.float32(0.8461512), 'owned by': np.float32(0.8388139), 'position held': np.float32(0.8346801)}, {}, {}, {}, {'child': np.float32(0.90209866), 'relative': np.float32(0.8577118), 'family': np.float32(0.8512002), 'subclass of': np.float32(0.8414444), 'sibling': np.float32(0.8156066)}, {'interested in': np.float32(0.8502883), 'relative': np.float32(0.8494607), 'owner of': np.float32(0.8461512), 'owned by': np.float32(0.8388139), 'position held': np.float32(0.8346801)}, {'child': np.float32(0.90209866), 'relative': np.float32(0.8577118), 'family': np.float32(0.8512002), 'subclass of': np.float32(0.8414444), 'sibling': np.float32(0.8156066)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Wingfield Cromwell",
+                "position held",
+                "2nd Earl of Ardglass"
+            ],
+            [
+                "Wingfield Cromwell",
+                "date of birth",
+                "12 September 1624"
+            ],
+            [
+                "Wingfield Cromwell",
+                "date of death",
+                "3 October 1668"
+            ],
+            [
+                "Wingfield Cromwell",
+                "occupation",
+                "English nobleman"
+            ],
+            [
+                "Wingfield Cromwell",
+                "child",
+                "Thomas Cromwell"
+            ],
+            [
+                "Thomas Cromwell",
+                "position held",
+                "1st Earl of Ardglass"
+            ],
+            [
+                "Wingfield Cromwell",
+                "child",
+                "Elizabeth Meverell"
+            ]
+        ]
+    },
+    {
+        "index": 39,
+        "input_text": "The village takes its name from the river Ohre, which rises near the village and empties into the Elbe north of Magdeburg.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "The village",
+                "takes its name from",
+                "river Ohre"
+            ],
+            [
+                "river Ohre",
+                "source near",
+                "the village"
+            ],
+            [
+                "river Ohre",
+                "empties into",
+                "Elbe"
+            ],
+            [
+                "Elbe",
+                "located north of",
+                "Magdeburg"
+            ]
+        ],
+        "schema_definition": {
+            "located north of": "The subject entity is positioned geographically to the north of the object entity.",
+            "empties into": "The subject entity flows or drains into the object entity, typically referring to bodies of water.",
+            "takes its name from": "The name of the subject entity is derived or originated from the object entity.",
+            "source near": "The source or origin of the subject entity is located close to or in proximity to the object entity."
+        },
+        "canonicalization_candidates": "[{'named after': np.float32(0.88310134), 'based on': np.float32(0.8387971), 'founded by': np.float32(0.825107), 'relative': np.float32(0.82338226), 'creator': np.float32(0.8178469)}, {'location': np.float32(0.7910738), 'endemic to': np.float32(0.78532267), 'start point': np.float32(0.7791913), 'relative': np.float32(0.77709895), 'connecting line': np.float32(0.7705778)}, {'mouth of the watercourse': np.float32(0.8288249), 'tributary': np.float32(0.80533063), 'inflows': np.float32(0.7222331), 'located in or next to body of water': np.float32(0.7181957), 'instance of': np.float32(0.7053814)}, {'location': np.float32(0.76535237), 'located on terrain feature': np.float32(0.7577939), 'located in the administrative territorial entity': np.float32(0.74906504), 'continent': np.float32(0.73763275), 'country': np.float32(0.7364113)}]",
+        "schema_canonicalizaiton": [
+            [
+                "The village",
+                "named after",
+                "river Ohre"
+            ],
+            [
+                "river Ohre",
+                "location",
+                "the village"
+            ],
+            [
+                "river Ohre",
+                "mouth of the watercourse",
+                "Elbe"
+            ],
+            null
+        ]
+    },
+    {
+        "index": 40,
+        "input_text": "Gabriel Obadin Aikhena (born 9 May 1986 in Iseyin) is a Singaporean-Nigerian footballer, who currently plays for Nay Pyi Taw F.C..\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Gabriel Obadin Aikhena",
+                "date of birth",
+                "9 May 1986"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "place of birth",
+                "Iseyin"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "nationality",
+                "Singaporean-Nigerian"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "currently plays for",
+                "Nay Pyi Taw F.C."
+            ]
+        ],
+        "schema_definition": {
+            "date of birth": "The subject entity was born on the date specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "nationality": "The subject entity holds the nationality or nationalities specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "currently plays for": "The subject entity is presently a member of the team or organization specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {'country of citizenship': np.float32(0.9051759), 'country of origin': np.float32(0.8333385), 'ethnic group': np.float32(0.8239955), 'owner of': np.float32(0.8085864), 'member of': np.float32(0.8021487)}, {}, {'participating team': np.float32(0.8736541), 'member of': np.float32(0.86838365), 'member of sports team': np.float32(0.8160578), 'is a list of': np.float32(0.8138474), 'league': np.float32(0.8125448)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Gabriel Obadin Aikhena",
+                "date of birth",
+                "9 May 1986"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "place of birth",
+                "Iseyin"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "country of citizenship",
+                "Singaporean-Nigerian"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Gabriel Obadin Aikhena",
+                "member of sports team",
+                "Nay Pyi Taw F.C."
+            ]
+        ]
+    },
+    {
+        "index": 41,
+        "input_text": "Olaf Kapagiannidis (born 11 June 1969 in Berlin-Spandau) is a former professional German footballer.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Olaf Kapagiannidis",
+                "date of birth",
+                "11 June 1969"
+            ],
+            [
+                "Olaf Kapagiannidis",
+                "place of birth",
+                "Berlin-Spandau"
+            ],
+            [
+                "Olaf Kapagiannidis",
+                "occupation",
+                "former professional German footballer"
+            ],
+            [
+                "Berlin-Spandau",
+                "located in",
+                "Berlin"
+            ],
+            [
+                "Berlin",
+                "country",
+                "Germany"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical area specified by the object entity.",
+            "country": "The subject entity is located within the country specified by the object entity.",
+            "occupation": "The subject entity holds or has the profession or role specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {'location': np.float32(0.9002819), 'located in the administrative territorial entity': np.float32(0.89093596), 'located in present-day administrative territorial entity': np.float32(0.8859034), 'country': np.float32(0.87056124), 'residence': np.float32(0.8679992)}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Olaf Kapagiannidis",
+                "date of birth",
+                "11 June 1969"
+            ],
+            [
+                "Olaf Kapagiannidis",
+                "place of birth",
+                "Berlin-Spandau"
+            ],
+            [
+                "Olaf Kapagiannidis",
+                "occupation",
+                "former professional German footballer"
+            ],
+            [
+                "Berlin-Spandau",
+                "location",
+                "Berlin"
+            ],
+            [
+                "Berlin",
+                "country",
+                "Germany"
+            ]
+        ]
+    },
+    {
+        "index": 42,
+        "input_text": "Len\u00edlson Porto Peixoto, shortly Len\u00edlson (born October 9, 1983) is a Brazilian footballer who currently plays for Uni\u00e3o Frederiquense.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Len\u00edlson Porto Peixoto",
+                "also known as",
+                "Len\u00edlson"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "date of birth",
+                "October 9, 1983"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "nationality",
+                "Brazilian"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "currently plays for",
+                "Uni\u00e3o Frederiquense"
+            ]
+        ],
+        "schema_definition": {
+            "nationality": "The subject entity has the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "also known as": "The subject entity is alternatively named or referred to by the name specified by the object entity.",
+            "currently plays for": "The subject entity is presently a member of or associated with the team or organization specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'named after': np.float32(0.87257576), 'said to be the same as': np.float32(0.83031905), 'heritage designation': np.float32(0.8293274), 'depicts': np.float32(0.8089609), 'language of work or name': np.float32(0.8040097)}, {}, {'country of citizenship': np.float32(0.9012345), 'country of origin': np.float32(0.87378323), 'ethnic group': np.float32(0.842993), 'country': np.float32(0.8304597), 'place of birth': np.float32(0.82975495)}, {}, {'participating team': np.float32(0.8672432), 'member of': np.float32(0.85962784), 'member of sports team': np.float32(0.8105991), 'league': np.float32(0.80899173), 'is a list of': np.float32(0.804689)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Len\u00edlson Porto Peixoto",
+                "said to be the same as",
+                "Len\u00edlson"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "date of birth",
+                "October 9, 1983"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "country of citizenship",
+                "Brazilian"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "occupation",
+                "footballer"
+            ],
+            [
+                "Len\u00edlson Porto Peixoto",
+                "member of sports team",
+                "Uni\u00e3o Frederiquense"
+            ]
+        ]
+    },
+    {
+        "index": 43,
+        "input_text": "The 2008 Oceania Athletics Championships was the 9th edition of the Oceania Athletics Championships, organised under the supervision of the Oceania Athletic Association, in Saipan, Northern Mariana Islands in June.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "2008 Oceania Athletics Championships",
+                "edition number",
+                "9th"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "event type",
+                "Oceania Athletics Championships"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "organised by",
+                "Oceania Athletic Association"
+            ],
+            [
+                "Oceania Athletic Association",
+                "supervises",
+                "2008 Oceania Athletics Championships"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "location",
+                "Saipan"
+            ],
+            [
+                "Saipan",
+                "located in",
+                "Northern Mariana Islands"
+            ],
+            [
+                "Northern Mariana Islands",
+                "region",
+                "Pacific Islands"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "date",
+                "June"
+            ]
+        ],
+        "schema_definition": {
+            "located in": "The subject entity is situated within the geographical area specified by the object entity.",
+            "date": "The subject entity occurs or is scheduled at the point or period specified by the object entity.",
+            "organised by": "The subject entity is arranged, managed, or conducted by the person or organization specified by the object entity.",
+            "event type": "The subject entity belongs to the category or kind of event specified by the object entity.",
+            "edition number": "The subject entity is identified as a specific edition or version number within a series or recurring event.",
+            "location": "The subject entity is situated at or in the place specified by the object entity.",
+            "region": "The subject entity is part of or associated with the larger geographical or administrative area specified by the object entity.",
+            "supervises": "The subject entity oversees, manages, or has authority over the activity or entity specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'part of the series': np.float32(0.8348028), 'point in time': np.float32(0.7688806), 'heritage designation': np.float32(0.76788604), 'instance of': np.float32(0.7539022), 'collection': np.float32(0.75136447)}, {'heritage designation': np.float32(0.85927737), 'instance of': np.float32(0.8470864), 'subclass of': np.float32(0.8414273), 'target': np.float32(0.84119844), 'has cause': np.float32(0.83806825)}, {'operator': np.float32(0.8659167), 'editor': np.float32(0.82908285), 'organizer': np.float32(0.82326746), 'maintained by': np.float32(0.80949336), 'authority': np.float32(0.80770314)}, {'authority': np.float32(0.83387005), 'editor': np.float32(0.83031607), 'operator': np.float32(0.8256999), 'owner of': np.float32(0.8151408), 'executive body': np.float32(0.78919697)}, {}, {'location': np.float32(0.9002819), 'located in the administrative territorial entity': np.float32(0.89093596), 'located in present-day administrative territorial entity': np.float32(0.8859034), 'country': np.float32(0.87056124), 'residence': np.float32(0.8679992)}, {'contains administrative territorial entity': np.float32(0.8648301), 'located in the administrative territorial entity': np.float32(0.86162794), 'located in present-day administrative territorial entity': np.float32(0.8410461), 'authority': np.float32(0.8308462), 'part of': np.float32(0.82721496)}, {'point in time': np.float32(0.86577684), 'start time': np.float32(0.8185122), 'target': np.float32(0.80601066), 'heritage designation': np.float32(0.79707015), 'instance of': np.float32(0.7883282)}]",
+        "schema_canonicalizaiton": [
+            [
+                "2008 Oceania Athletics Championships",
+                "part of the series",
+                "9th"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "instance of",
+                "Oceania Athletics Championships"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "organizer",
+                "Oceania Athletic Association"
+            ],
+            [
+                "Oceania Athletic Association",
+                "authority",
+                "2008 Oceania Athletics Championships"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "location",
+                "Saipan"
+            ],
+            [
+                "Saipan",
+                "location",
+                "Northern Mariana Islands"
+            ],
+            [
+                "Northern Mariana Islands",
+                "located in the administrative territorial entity",
+                "Pacific Islands"
+            ],
+            [
+                "2008 Oceania Athletics Championships",
+                "point in time",
+                "June"
+            ]
+        ]
+    },
+    {
+        "index": 44,
+        "input_text": "Edward Fulton Denison (December 18, 1915, Omaha \u2001EOctober 23, 1992, Washington D.C.) was an American economist.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Edward Fulton Denison",
+                "date of birth",
+                "December 18, 1915"
+            ],
+            [
+                "Edward Fulton Denison",
+                "place of birth",
+                "Omaha"
+            ],
+            [
+                "Edward Fulton Denison",
+                "date of death",
+                "October 23, 1992"
+            ],
+            [
+                "Edward Fulton Denison",
+                "place of death",
+                "Washington D.C."
+            ],
+            [
+                "Edward Fulton Denison",
+                "occupation",
+                "American economist"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Edward Fulton Denison",
+                "date of birth",
+                "December 18, 1915"
+            ],
+            [
+                "Edward Fulton Denison",
+                "place of birth",
+                "Omaha"
+            ],
+            [
+                "Edward Fulton Denison",
+                "date of death",
+                "October 23, 1992"
+            ],
+            [
+                "Edward Fulton Denison",
+                "place of death",
+                "Washington D.C."
+            ],
+            [
+                "Edward Fulton Denison",
+                "occupation",
+                "American economist"
+            ]
+        ]
+    },
+    {
+        "index": 45,
+        "input_text": "Yvonne Rozille, \"n\u00e9e\" Marie-Yvonne Gilberte Rouzille (5 January 1900, Commentry \u2001E1 December 1985, Grasse) was a French film actress.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Yvonne Rozille",
+                "birth name",
+                "Marie-Yvonne Gilberte Rouzille"
+            ],
+            [
+                "Yvonne Rozille",
+                "date of birth",
+                "5 January 1900"
+            ],
+            [
+                "Yvonne Rozille",
+                "place of birth",
+                "Commentry"
+            ],
+            [
+                "Yvonne Rozille",
+                "date of death",
+                "E1 December 1985"
+            ],
+            [
+                "Yvonne Rozille",
+                "place of death",
+                "Grasse"
+            ],
+            [
+                "Yvonne Rozille",
+                "occupation",
+                "film actress"
+            ],
+            [
+                "Yvonne Rozille",
+                "nationality",
+                "French"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "nationality": "The subject entity is associated with the nationality specified by the object entity.",
+            "occupation": "The subject entity's profession or role is specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "birth name": "The subject entity's original or given name is specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'named after': np.float32(0.8806876), 'heritage designation': np.float32(0.83694464), 'language of work or name': np.float32(0.8222748), 'relative': np.float32(0.8013573), 'instance of': np.float32(0.8006025)}, {}, {}, {}, {}, {}, {'ethnic group': np.float32(0.87883735), 'country of citizenship': np.float32(0.8775083), 'country of origin': np.float32(0.86814904), 'historical region': np.float32(0.84350234), 'relative': np.float32(0.83982444)}]",
+        "schema_canonicalizaiton": [
+            null,
+            [
+                "Yvonne Rozille",
+                "date of birth",
+                "5 January 1900"
+            ],
+            [
+                "Yvonne Rozille",
+                "place of birth",
+                "Commentry"
+            ],
+            [
+                "Yvonne Rozille",
+                "date of death",
+                "E1 December 1985"
+            ],
+            [
+                "Yvonne Rozille",
+                "place of death",
+                "Grasse"
+            ],
+            [
+                "Yvonne Rozille",
+                "occupation",
+                "film actress"
+            ],
+            [
+                "Yvonne Rozille",
+                "country of citizenship",
+                "French"
+            ]
+        ]
+    },
+    {
+        "index": 46,
+        "input_text": "Eug\u00e8ne Konopatzky (, ; born January 27, 1887 in Lutsk \u2001Eon October 19, 1962 in Paris) was Russian and Ukrainian painter and printmaker, known artist and modern art theoretician of Russian avant-garde (historically the term \"Russian Avant-garde\" refers to the art of all countries which were parts of Russia/USSR in the beginning of 20th century).\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Eug\u00e8ne Konopatzky",
+                "date of birth",
+                "January 27, 1887"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "place of birth",
+                "Lutsk"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "date of death",
+                "October 19, 1962"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "place of death",
+                "Paris"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "nationality",
+                "Russian"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "nationality",
+                "Ukrainian"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "occupation",
+                "painter"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "occupation",
+                "printmaker"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "known as",
+                "artist"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "known as",
+                "modern art theoretician"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "associated with",
+                "Russian avant-garde"
+            ],
+            [
+                "Russian avant-garde",
+                "refers to",
+                "art of all countries which were parts of Russia/USSR in the beginning of 20th century"
+            ]
+        ],
+        "schema_definition": {
+            "associated with": "The subject entity is connected or linked to the object entity through a specific relationship or context.",
+            "place of death": "The subject entity died at the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "refers to": "The subject entity or concept is defined or characterized by the information specified by the object entity.",
+            "nationality": "The subject entity has the nationality or national identities specified by the object entities.",
+            "known as": "The subject entity is recognized or identified by the name or title specified by the object entity.",
+            "occupation": "The subject entity is engaged in or holds the profession or role specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {'country of citizenship': np.float32(0.87402236), 'ethnic group': np.float32(0.84519327), 'country of origin': np.float32(0.8421178), 'heritage designation': np.float32(0.80794626), 'is a list of': np.float32(0.8028419)}, {'country of citizenship': np.float32(0.87402236), 'ethnic group': np.float32(0.84519327), 'country of origin': np.float32(0.8421178), 'heritage designation': np.float32(0.80794626), 'is a list of': np.float32(0.8028419)}, {}, {}, {'named after': np.float32(0.8491273), 'heritage designation': np.float32(0.8435759), 'said to be the same as': np.float32(0.80754375), 'instance of': np.float32(0.792686), 'language of work or name': np.float32(0.7905763)}, {'named after': np.float32(0.8491273), 'heritage designation': np.float32(0.8435759), 'said to be the same as': np.float32(0.80754375), 'instance of': np.float32(0.792686), 'language of work or name': np.float32(0.7905763)}, {'connecting line': np.float32(0.87403953), 'relative': np.float32(0.86538357), 'interested in': np.float32(0.8466604), 'facet of': np.float32(0.82208264), 'subclass of': np.float32(0.8149336)}, {'facet of': np.float32(0.818683), 'instance of': np.float32(0.8079753), 'heritage designation': np.float32(0.8074002), 'main subject': np.float32(0.7972871), 'subclass of': np.float32(0.79431766)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Eug\u00e8ne Konopatzky",
+                "date of birth",
+                "January 27, 1887"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "place of birth",
+                "Lutsk"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "date of death",
+                "October 19, 1962"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "place of death",
+                "Paris"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "country of citizenship",
+                "Russian"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "ethnic group",
+                "Ukrainian"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "occupation",
+                "painter"
+            ],
+            [
+                "Eug\u00e8ne Konopatzky",
+                "occupation",
+                "printmaker"
+            ],
+            null,
+            null,
+            [
+                "Eug\u00e8ne Konopatzky",
+                "interested in",
+                "Russian avant-garde"
+            ],
+            [
+                "Russian avant-garde",
+                "facet of",
+                "art of all countries which were parts of Russia/USSR in the beginning of 20th century"
+            ]
+        ]
+    },
+    {
+        "index": 47,
+        "input_text": "The Battle of Azcapotzalco, (), was fought on August 19, 1821, in the town of Azcapotzalco, near Mexico City.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Battle of Azcapotzalco",
+                "date of occurrence",
+                "August 19, 1821"
+            ],
+            [
+                "Battle of Azcapotzalco",
+                "location",
+                "Azcapotzalco"
+            ],
+            [
+                "Azcapotzalco",
+                "located in the administrative territorial entity",
+                "near Mexico City"
+            ],
+            [
+                "Mexico City",
+                "country",
+                "Mexico"
+            ]
+        ],
+        "schema_definition": {
+            "date of occurrence": "The subject entity took place or happened on the date specified by the object entity.",
+            "location": "The subject entity is situated in or at the place specified by the object entity.",
+            "located in the administrative territorial entity": "The place specified by the subject entity is situated within or part of the administrative territorial entity specified by the object entity.",
+            "country": "The place specified by the subject entity is located within the country specified by the object entity."
+        },
+        "canonicalization_candidates": "[{'point in time': np.float32(0.8624706), 'start time': np.float32(0.8407272), 'participant in': np.float32(0.8293518), 'participant': np.float32(0.8186419), 'has cause': np.float32(0.8149514)}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Battle of Azcapotzalco",
+                "point in time",
+                "August 19, 1821"
+            ],
+            [
+                "Battle of Azcapotzalco",
+                "location",
+                "Azcapotzalco"
+            ],
+            [
+                "Azcapotzalco",
+                "located in the administrative territorial entity",
+                "near Mexico City"
+            ],
+            [
+                "Mexico City",
+                "country",
+                "Mexico"
+            ]
+        ]
+    },
+    {
+        "index": 48,
+        "input_text": "Zs\u00f3fia Erd\u00e9lyi (born 10 December 1987 in Budapest) is a Hungarian long-distance runner.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "date of birth",
+                "10 December 1987"
+            ],
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "place of birth",
+                "Budapest"
+            ],
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "occupation",
+                "long-distance runner"
+            ],
+            [
+                "Budapest",
+                "country",
+                "Hungary"
+            ],
+            [
+                "Hungary",
+                "contains",
+                "long-distance runner"
+            ]
+        ],
+        "schema_definition": {
+            "contains": "The subject entity includes or encompasses the object entity as a part of it.",
+            "country": "The subject entity is located within or associated with the country specified by the object entity.",
+            "occupation": "The subject entity is engaged in or holds the profession or role specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}]",
+        "schema_canonicalizaiton": [
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "date of birth",
+                "10 December 1987"
+            ],
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "place of birth",
+                "Budapest"
+            ],
+            [
+                "Zs\u00f3fia Erd\u00e9lyi",
+                "occupation",
+                "long-distance runner"
+            ],
+            [
+                "Budapest",
+                "country",
+                "Hungary"
+            ],
+            [
+                "Hungary",
+                "contains",
+                "long-distance runner"
+            ]
+        ]
+    },
+    {
+        "index": 49,
+        "input_text": "Albert Knapp (25 July 1798, T\u00fcbingen - 18 June 1864, Stuttgart) was a German poet and animal welfare activist.\n",
+        "entity_hint": "",
+        "relation_hint": "",
+        "oie": [
+            [
+                "Albert Knapp",
+                "date of birth",
+                "25 July 1798"
+            ],
+            [
+                "Albert Knapp",
+                "place of birth",
+                "T\u00fcbingen"
+            ],
+            [
+                "Albert Knapp",
+                "date of death",
+                "18 June 1864"
+            ],
+            [
+                "Albert Knapp",
+                "place of death",
+                "Stuttgart"
+            ],
+            [
+                "Albert Knapp",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Albert Knapp",
+                "occupation",
+                "animal welfare activist"
+            ],
+            [
+                "Albert Knapp",
+                "nationality",
+                "German"
+            ]
+        ],
+        "schema_definition": {
+            "place of death": "The subject entity died in the location specified by the object entity.",
+            "date of death": "The subject entity died on the date specified by the object entity.",
+            "nationality": "The subject entity is associated with the nationality specified by the object entity.",
+            "occupation": "The subject entity has the profession or role specified by the object entity.",
+            "place of birth": "The subject entity was born in the location specified by the object entity.",
+            "date of birth": "The subject entity was born on the date specified by the object entity."
+        },
+        "canonicalization_candidates": "[{}, {}, {}, {}, {}, {}, {'ethnic group': np.float32(0.87883735), 'country of citizenship': np.float32(0.8775083), 'country of origin': np.float32(0.86814904), 'historical region': np.float32(0.84350234), 'relative': np.float32(0.83982444)}]",
+        "schema_canonicalizaiton": [
+            [
+                "Albert Knapp",
+                "date of birth",
+                "25 July 1798"
+            ],
+            [
+                "Albert Knapp",
+                "place of birth",
+                "T\u00fcbingen"
+            ],
+            [
+                "Albert Knapp",
+                "date of death",
+                "18 June 1864"
+            ],
+            [
+                "Albert Knapp",
+                "place of death",
+                "Stuttgart"
+            ],
+            [
+                "Albert Knapp",
+                "occupation",
+                "poet"
+            ],
+            [
+                "Albert Knapp",
+                "occupation",
+                "animal welfare activist"
+            ],
+            [
+                "Albert Knapp",
+                "country of citizenship",
+                "German"
+            ]
+        ]
+    }
+]
